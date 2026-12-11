@@ -27,116 +27,116 @@ keywords:
   - "white paper"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp01-multi-mah-pharmacovigilance_en"
+    value: "10.5281/zenodo.25089645"
     description: "White Paper No. 1 (EN): Pharmacovigilance Across Multiple Marketing Authorisation Holders"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp01-multi-mah-pharmacovigilance_de"
+    value: "10.5281/zenodo.25089651"
     description: "White Paper No. 1 (DE): Pharmakovigilanz über mehrere Zulassungsinhaber hinweg"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp02-ai-enabled-psmf_en"
+    value: "10.5281/zenodo.25089654"
     description: "White Paper No. 2 (EN): The AI-Enabled PSMF"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp02-ai-enabled-psmf_de"
+    value: "10.5281/zenodo.25089657"
     description: "White Paper No. 2 (DE): Die KI-gestützte PSMF"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp03-eu-uk-psmf-startups_en"
+    value: "10.5281/zenodo.25089659"
     description: "White Paper No. 3 (EN): EU PSMF and UK PSMF"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp03-eu-uk-psmf-startups_de"
+    value: "10.5281/zenodo.25089661"
     description: "White Paper No. 3 (DE): EU-PSMF und UK-PSMF"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp04-multi-entity-mah-pv_en"
+    value: "10.5281/zenodo.25089663"
     description: "White Paper No. 4 (EN): Pharmacovigilance in a Multi-Entity Marketing Authorisation Structure"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp04-multi-entity-mah-pv_de"
+    value: "10.5281/zenodo.25089667"
     description: "White Paper No. 4 (DE): Pharmakovigilanz in einer Zulassungsstruktur mit mehreren Gesellschaften"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp05-controlled-digital-intake_en"
+    value: "10.5281/zenodo.25089671"
     description: "White Paper No. 5 (EN): Controlled Digital Intake: From Social-Media Message to Controlled Action"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp05-controlled-digital-intake_de"
+    value: "10.5281/zenodo.25089673"
     description: "White Paper No. 5 (DE): Kontrollierte digitale Fallannahme: Von der Social-Media-Nachricht zur kontrollierten Bearbeitung"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp06-beyond-human-in-the-loop_en"
+    value: "10.5281/zenodo.25089675"
     description: "White Paper No. 6 (EN): Beyond \"Human in the Loop\""
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp06-beyond-human-in-the-loop_de"
+    value: "10.5281/zenodo.25089677"
     description: "White Paper No. 6 (DE): Mehr als \"Human in the Loop\""
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp07-ai-model-change-control_en"
+    value: "10.5281/zenodo.25089679"
     description: "White Paper No. 7 (EN): Changing the Engine While Flying"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp07-ai-model-change-control_de"
+    value: "10.5281/zenodo.25089681"
     description: "White Paper No. 7 (DE): Den Motor im Flug wechseln"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp08-qualifying-ai-pv-providers_en"
+    value: "10.5281/zenodo.25089683"
     description: "White Paper No. 8 (EN): Qualifying AI-Enabled Pharmacovigilance Service Providers"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp08-qualifying-ai-pv-providers_de"
+    value: "10.5281/zenodo.25089686"
     description: "White Paper No. 8 (DE): KI-gestützte Pharmakovigilanz-Dienstleister qualifizieren"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp09-pv-complaints-medinfo-interfaces_en"
+    value: "10.5281/zenodo.25089688"
     description: "White Paper No. 9 (EN): One Message, Three Processes"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp09-pv-complaints-medinfo-interfaces_de"
+    value: "10.5281/zenodo.25089692"
     description: "White Paper No. 9 (DE): Eine Nachricht, drei Prozesse"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp10-ai-pilot-to-gxp-production_en"
+    value: "10.5281/zenodo.25089694"
     description: "White Paper No. 10 (EN): From AI Pilot to GxP Production"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp10-ai-pilot-to-gxp-production_de"
+    value: "10.5281/zenodo.25089696"
     description: "White Paper No. 10 (DE): Vom KI-Pilot zur GxP-Produktion"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp12-ai-signal-detection_en"
+    value: "10.5281/zenodo.25089698"
     description: "White Paper No. 12 (EN): Signal Detection in the Age of Artificial Intelligence"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-09_wp12-ai-signal-detection_de"
+    value: "10.5281/zenodo.25089700"
     description: "White Paper No. 12 (DE): Signaldetektion im Zeitalter der künstlichen Intelligenz"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-10_wp13-inspection-ready-ai-pv_en"
+    value: "10.5281/zenodo.25089702"
     description: "White Paper No. 13 (EN): Inspection-Ready AI in Pharmacovigilance"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-10_wp13-inspection-ready-ai-pv_de"
+    value: "10.5281/zenodo.25089706"
     description: "White Paper No. 13 (DE): Inspektionsreife KI in der Pharmakovigilanz"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-12_wp14-validatable-patient-chatbot_en"
+    value: "10.5281/zenodo.25089710"
     description: "White Paper No. 14 (EN): Designing a Validatable Patient-Facing Chatbot"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-12_wp14-validatable-patient-chatbot_de"
+    value: "10.5281/zenodo.25089712"
     description: "White Paper No. 14 (DE): Patienten-Chatbots im GxP-Umfeld validierbar gestalten"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-12_wp15-ai-literature-screening_en"
+    value: "10.5281/zenodo.25089714"
     description: "White Paper No. 15 (EN): AI in Literature Screening for Pharmacovigilance"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-12_wp15-ai-literature-screening_de"
+    value: "10.5281/zenodo.25089717"
     description: "White Paper No. 15 (DE): KI im Literaturscreening der Pharmakovigilanz"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-12_wp16-sub-vendors-in-psmf_en"
+    value: "10.5281/zenodo.25089719"
     description: "White Paper No. 16 (EN): Sub-Vendors in the PSMF"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-12_wp16-sub-vendors-in-psmf_de"
+    value: "10.5281/zenodo.25089721"
     description: "White Paper No. 16 (DE): Unterauftragnehmer in der PSMF"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-12_wp17-eu-pharma-package-pv-check_en"
+    value: "10.5281/zenodo.25089723"
     description: "White Paper No. 17 (EN): EU Pharma Package & Regulation (EU) 2025/1466: Practical Check for PV Teams"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-12_wp17-eu-pharma-package-pv-check_de"
+    value: "10.5281/zenodo.25089726"
     description: "White Paper No. 17 (DE): EU-Pharmapaket & Verordnung (EU) 2025/1466: Praxischeck für PV-Teams"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-12_wp18-sdea-subcontractor-oversight_en"
+    value: "10.5281/zenodo.25089730"
     description: "White Paper No. 18 (EN): SDEA & Subcontractor Oversight in Practice"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-12_wp18-sdea-subcontractor-oversight_de"
+    value: "10.5281/zenodo.25089732"
     description: "White Paper No. 18 (DE): SDEA- und Unterauftragnehmer-Steuerung in der Praxis"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-12_wp19-partner-oversight-at-scale_en"
+    value: "10.5281/zenodo.25089734"
     description: "White Paper No. 19 (EN): Partner Oversight & PV System Integration at Scale"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-12_wp19-partner-oversight-at-scale_de"
+    value: "10.5281/zenodo.25089736"
     description: "White Paper No. 19 (DE): Partnersteuerung & Integration ins PV-System im großen Maßstab"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-12_wp20-ai-literacy-pv_en"
+    value: "10.5281/zenodo.25089738"
     description: "White Paper No. 20 (EN): AI Literacy in Pharmacovigilance"
   - type: doi
-    value: "10.5281/zenodo.PENDING_ID_2026-12_wp20-ai-literacy-pv_de"
+    value: "10.5281/zenodo.25089743"
     description: "White Paper No. 20 (DE): KI-Kompetenz in der Pharmakovigilanz"
