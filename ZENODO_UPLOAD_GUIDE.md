@@ -1,0 +1,998 @@
+# Zenodo Upload Guide
+
+Every PDF in this repository gets its **own Zenodo record and its own DOI**: 19 white papers × 2 languages = 38 uploads. Each block below holds the exact values for the Zenodo upload form (https://zenodo.org/uploads/new). Copy field by field.
+
+## Workflow
+
+1. Sign in to Zenodo with ORCID (or link ORCID in your Zenodo profile) so the records are attached to your ORCID iD.
+2. Upload the English and the German edition of one paper one after the other. In each form, click **Get a DOI now!** ("Reserve DOI") before publishing and note the reserved DOI.
+3. Enter the reserved DOIs in `dois.json` (see below). If you already know both DOIs of a pair, replace the `PENDING_ID` placeholder in the partner reference of the description field before you publish.
+4. Under **Related works**, link the two language editions to each other: in the German record add the English DOI with relation *Is variant form of*; in the English record add the German DOI with relation *Is original form of*. Resource type of the related work: *Publication / Working paper*.
+5. Optional: add both records to a Zenodo community, e.g. one called *Schilling Vigilance White Paper Series*.
+6. Publish. A published DOI cannot be deleted, only versioned, so check title, author and PDF before you click **Publish**.
+
+## After the uploads: insert the DOIs automatically
+
+`dois.json` in the repository root lists one key per PDF. Paste the DOI (e.g. `10.5281/zenodo.1234567`), the full `https://doi.org/...` link or only the record number (`1234567`) as the value:
+
+```json
+{
+  "2026-09_wp01-multi-mah-pharmacovigilance_en": "10.5281/zenodo.1234567",
+  "2026-09_wp01-multi-mah-pharmacovigilance_de": "1234568"
+}
+```
+
+Then run from the repository root:
+
+```bash
+python scripts/update_dois.py            # replaces all PENDING_ID placeholders that have a DOI
+python scripts/update_dois.py --check    # only lists which placeholders are still open
+git add README.md CITATION.cff ZENODO_UPLOAD_GUIDE.md dois.json
+git commit -m "docs: add Zenodo DOIs"
+git push
+```
+
+Keys with an empty value are skipped, so you can run the script after every batch of uploads.
+The script only needs Python 3.8 or newer, no extra packages.
+
+## Fields that are the same for every upload
+
+| Zenodo field | Value |
+|---|---|
+| Resource type | Publication → Working paper |
+| Creators | Family name: `Schilling` · Given names: `Reinhold J.` · ORCID: `0009-0007-7827-3286` · Affiliation: `Schilling Vigilance` · Role: (leave empty / author) |
+| License | Creative Commons Attribution 4.0 International (CC-BY-4.0) |
+| Access | Open |
+| Publisher | `Schilling Vigilance` (optional field; otherwise Zenodo) |
+
+---
+
+## White Paper 1: Pharmacovigilance Across Multiple Marketing Authorisation Holders
+
+### English edition · `en/2026-09_wp01-multi-mah-pharmacovigilance_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Pharmacovigilance Across Multiple Marketing Authorisation Holders: Five governance decisions that determine inspection readiness in the EU/EEA, the United Kingdom and Switzerland
+Publication date:  2026-09-01
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Rev. 0
+Keywords:          pharmacovigilance; marketing authorisation holder; QPPV; PSMF; inspection readiness; Day 0; United Kingdom; Switzerland
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+One medicinal product may have several marketing authorisation holders (MAHs), a shared safety database and several regulatory reporting routes across the EU/EEA, the United Kingdom and Switzerland. Each entity boundary has to be mapped, governed and evidenced, because an affiliate or contractor may receive a case before the central safety team does while the reporting clock and the MAH's accountability are already running. This white paper examines five governance decisions: the topology of the pharmacovigilance system, the authority and access of named persons such as the QPPV, Day 0 across organisational hand-offs, territorial reporting rules, and documented MAH oversight. The scope is post-marketing spontaneous individual case safety reports for human medicines. The paper closes with a twelve-question inspection-readiness check that MAHs, QPPVs and auditors can apply directly to their own multi-market set-up.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 1, Rev. 0). German edition: "Pharmakovigilanz über mehrere Zulassungsinhaber hinweg: Fünf Governance-Entscheidungen, die über die Inspektionsbereitschaft in EU/EWR, Vereinigtem Königreich und Schweiz entscheiden", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp01-multi-mah-pharmacovigilance_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp01-multi-mah-pharmacovigilance_de` · relation: *Is original form of*
+
+### German edition · `de/2026-09_wp01-multi-mah-pharmacovigilance_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Pharmakovigilanz über mehrere Zulassungsinhaber hinweg: Fünf Governance-Entscheidungen, die über die Inspektionsbereitschaft in EU/EWR, Vereinigtem Königreich und Schweiz entscheiden
+Publication date:  2026-09-01
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Rev. 0
+Keywords:          Pharmakovigilanz; Zulassungsinhaber; QPPV; PSMF; Inspektionsbereitschaft; Day 0; Vereinigtes Königreich; Schweiz
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Ein Arzneimittel kann mehrere Zulassungsinhaber, eine gemeinsame Sicherheitsdatenbank und mehrere regulatorische Meldewege in EU/EWR, Vereinigtem Königreich und Schweiz haben. Jede Grenze zwischen den Gesellschaften muss abgebildet, gesteuert und nachgewiesen werden, denn eine Tochtergesellschaft oder ein Dienstleister erhält einen Fall oft früher als das zentrale Safety-Team, während Meldefrist und Verantwortung des Zulassungsinhabers bereits laufen. Dieses Whitepaper untersucht fünf Governance-Entscheidungen: die Topologie des Pharmakovigilanz-Systems, Befugnisse und Zugriffsrechte benannter Personen wie der QPPV, Day 0 über organisatorische Übergaben hinweg, territoriale Melderegeln und die dokumentierte Aufsicht durch den Zulassungsinhaber. Betrachtet werden Spontanberichte (ICSRs) zu Humanarzneimitteln nach der Zulassung. Den Abschluss bildet ein Inspektionsbereitschafts-Check mit zwölf Fragen, den Zulassungsinhaber, QPPVs und Auditoren direkt auf ihre eigene Mehrländer-Struktur anwenden können.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 1, Rev. 0). Deutsche Fassung der englischen Originalausgabe "Pharmacovigilance Across Multiple Marketing Authorisation Holders: Five governance decisions that determine inspection readiness in the EU/EEA, the United Kingdom and Switzerland", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp01-multi-mah-pharmacovigilance_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp01-multi-mah-pharmacovigilance_en` · relation: *Is variant form of*
+
+---
+
+## White Paper 2: The AI-Enabled PSMF
+
+### English edition · `en/2026-09_wp02-ai-enabled-psmf_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             The AI-Enabled PSMF: From Periodic Document Maintenance to a Controlled Digital Representation of the Pharmacovigilance System
+Publication date:  2026-09-01
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Rev. 0
+Keywords:          PSMF; pharmacovigilance system master file; artificial intelligence; QPPV; data governance; inspection readiness; GVP Module II
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+The pharmacovigilance system master file (PSMF) must describe the pharmacovigilance system as it actually operates, yet it is usually maintained by periodic manual consolidation that lags behind organisational reality. This white paper argues that the PSMF should remain a controlled regulatory document while its maintenance moves to governed, effective-dated and evidence-linked system data. It introduces the PSMF Consistency Triangle, the PSMF Truth Chain and the Source-to-Statement Rule, defines PSMF information objects, temporal truth for historical reconstruction and a country PV profile, and sets clear boundaries for what AI may and may not do in PSMF maintenance. The paper closes with an operating model and a bounded pilot that marketing authorisation holders can use as a starting point. Scope: EU human-medicines pharmacovigilance, regulatory position as of 23 September 2026.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 2, Rev. 0). German edition: "Die KI-gestützte PSMF: Von der periodischen Dokumentpflege zur kontrollierten digitalen Abbildung des Pharmakovigilanz-Systems", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp02-ai-enabled-psmf_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp02-ai-enabled-psmf_de` · relation: *Is original form of*
+
+### German edition · `de/2026-09_wp02-ai-enabled-psmf_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Die KI-gestützte PSMF: Von der periodischen Dokumentpflege zur kontrollierten digitalen Abbildung des Pharmakovigilanz-Systems
+Publication date:  2026-09-01
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Rev. 0
+Keywords:          PSMF; Pharmakovigilanz-Stammdokumentation; künstliche Intelligenz; QPPV; Data Governance; Inspektionsbereitschaft; GVP-Modul II
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Die Pharmakovigilanz-Stammdokumentation (PSMF) muss das Pharmakovigilanz-System so beschreiben, wie es tatsächlich arbeitet. In der Praxis wird sie jedoch meist durch periodische manuelle Konsolidierung gepflegt und hinkt der Organisation hinterher. Dieses Whitepaper vertritt die Position, dass die PSMF ein kontrolliertes regulatorisches Dokument bleiben soll, ihre Pflege aber auf gesteuerte, stichtagsbezogene und mit Nachweisen verknüpfte Systemdaten umgestellt wird. Es führt das PSMF-Konsistenzdreieck, die PSMF-Wahrheitskette und die Quelle-zu-Aussage-Regel ein, definiert PSMF-Informationsobjekte, die zeitliche Gültigkeit für die historische Rekonstruktion sowie ein PV-Länderprofil und zieht klare Grenzen für den Einsatz von KI in der PSMF-Pflege. Abschließend werden ein Betriebsmodell und ein eng begrenzter Pilot vorgestellt, mit dem Zulassungsinhaber beginnen können. Geltungsbereich: EU-Pharmakovigilanz für Humanarzneimittel, regulatorischer Stand 23. September 2026.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 2, Rev. 0). Deutsche Fassung der englischen Originalausgabe "The AI-Enabled PSMF: From Periodic Document Maintenance to a Controlled Digital Representation of the Pharmacovigilance System", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp02-ai-enabled-psmf_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp02-ai-enabled-psmf_en` · relation: *Is variant form of*
+
+---
+
+## White Paper 3: EU PSMF and UK PSMF
+
+### English edition · `en/2026-09_wp03-eu-uk-psmf-startups_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             EU PSMF and UK PSMF: What start-ups really need to do
+Publication date:  2026-09-01
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Rev. 0
+Keywords:          PSMF; UK PSMF; MHRA; QPPV; start-ups; Regulation (EU) 2025/1466; pharmacovigilance
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Start-ups and small pharmaceutical companies preparing marketing authorisations in the EU, the United Kingdom or both need a pharmacovigilance system master file (PSMF) in each jurisdiction. This practical white paper explains the differences in plain language: an EU PSMF does not cover UK authorisations, the UK PSMF has its own MHRA number and must be electronically accessible in the UK, and one EU-based QPPV can cover both markets when a UK national contact person is nominated. It reflects the amended EU implementing rules under Regulation (EU) 2025/1466, fully applicable since 12 February 2026, and the current MHRA position. The paper recommends one pharmacovigilance system, one shared core text and two properly registered master files, and provides a seven-step action plan, a divergence register for requirements that drift apart, and a checklist for founders and regulatory or pharmacovigilance leads.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 3, Rev. 0). German edition: "EU-PSMF und UK-PSMF: Was Start-ups wirklich tun müssen", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp03-eu-uk-psmf-startups_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp03-eu-uk-psmf-startups_de` · relation: *Is original form of*
+
+### German edition · `de/2026-09_wp03-eu-uk-psmf-startups_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             EU-PSMF und UK-PSMF: Was Start-ups wirklich tun müssen
+Publication date:  2026-09-01
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Rev. 0
+Keywords:          PSMF; UK-PSMF; MHRA; QPPV; Start-ups; Verordnung (EU) 2025/1466; Pharmakovigilanz
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Start-ups und kleine pharmazeutische Unternehmen, die Zulassungen in der EU, im Vereinigten Königreich oder in beiden Märkten vorbereiten, benötigen in jedem Rechtsraum eine Pharmakovigilanz-Stammdokumentation (PSMF). Dieses praxisorientierte Whitepaper erklärt die Unterschiede in klarer Sprache: Eine EU-PSMF deckt keine britischen Zulassungen ab, die UK-PSMF hat eine eigene MHRA-Nummer und muss im Vereinigten Königreich elektronisch zugänglich sein, und eine in der EU ansässige QPPV kann beide Märkte abdecken, wenn zusätzlich eine nationale Kontaktperson im Vereinigten Königreich benannt wird. Berücksichtigt sind die durch die Verordnung (EU) 2025/1466 geänderten EU-Durchführungsvorschriften, die seit 12. Februar 2026 vollständig gelten, sowie die aktuelle Position der MHRA. Empfohlen werden ein Pharmakovigilanz-System, ein gemeinsamer Kerntext und zwei ordnungsgemäß registrierte Stammdokumentationen. Dazu gibt es einen Aktionsplan in sieben Schritten, ein Abweichungsregister und eine Checkliste.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 3, Rev. 0). Deutsche Fassung der englischen Originalausgabe "EU PSMF and UK PSMF: What start-ups really need to do", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp03-eu-uk-psmf-startups_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp03-eu-uk-psmf-startups_en` · relation: *Is variant form of*
+
+---
+
+## White Paper 4: Pharmacovigilance in a Multi-Entity Marketing Authorisation Structure
+
+### English edition · `en/2026-09_wp04-multi-entity-mah-pv_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Pharmacovigilance in a Multi-Entity Marketing Authorisation Structure: Five decisions that determine inspection readiness across the EU, the United Kingdom and Switzerland
+Publication date:  2026-09-01
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Rev. 0
+Keywords:          pharmacovigilance; marketing authorisation holder; QPPV; PSMF; Windsor Framework; Swissmedic; inspection readiness; safety data exchange agreements
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Where marketing authorisations in different markets are held by different legal entities of one group, pharmacovigilance responsibilities cross legal and operational boundaries. UK and Swiss establishment rules matter for authorisation but do not prescribe a single group operating model. Based on publicly available legislation, agency guidance and published inspection information, this white paper examines five decisions: system topology, named-person roles and access, Day 0 across delegated intake, local reporting and notification, and evidence of oversight. The organisational arrangements used are composite teaching examples, not an account of any specific company. The proposed twelve-question framework tests whether responsibilities, information flows and documentary evidence align, and it distinguishes recommended frequencies and controls from legal reporting obligations. The paper addresses QPPVs, heads of pharmacovigilance and auditors in groups operating under EU, Windsor Framework and Swissmedic requirements.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 4, Rev. 0). German edition: "Pharmakovigilanz in einer Zulassungsstruktur mit mehreren Gesellschaften: Fünf Entscheidungen, die über die Inspektionsbereitschaft in EU, Vereinigtem Königreich und Schweiz entscheiden", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp04-multi-entity-mah-pv_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp04-multi-entity-mah-pv_de` · relation: *Is original form of*
+
+### German edition · `de/2026-09_wp04-multi-entity-mah-pv_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Pharmakovigilanz in einer Zulassungsstruktur mit mehreren Gesellschaften: Fünf Entscheidungen, die über die Inspektionsbereitschaft in EU, Vereinigtem Königreich und Schweiz entscheiden
+Publication date:  2026-09-01
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Rev. 0
+Keywords:          Pharmakovigilanz; Zulassungsinhaber; QPPV; PSMF; Windsor-Rahmen; Swissmedic; Inspektionsbereitschaft; SDEA
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Wenn Zulassungen in verschiedenen Märkten von unterschiedlichen Gesellschaften einer Gruppe gehalten werden, überschreiten Pharmakovigilanz-Verantwortlichkeiten rechtliche und operative Grenzen. Die britischen und schweizerischen Niederlassungsregeln sind für die Zulassung relevant, schreiben aber kein einheitliches Betriebsmodell für die Gruppe vor. Auf Basis öffentlich zugänglicher Rechtsvorschriften, Behördenleitlinien und veröffentlichter Inspektionsinformationen untersucht dieses Whitepaper fünf Entscheidungen: Systemtopologie, Rollen und Zugriffsrechte benannter Personen, Day 0 bei delegierter Fallannahme, lokale Meldungen und Anzeigen sowie Nachweise der Aufsicht. Die verwendeten Organisationsbeispiele sind zusammengesetzte Lehrbeispiele und beschreiben kein bestimmtes Unternehmen. Das vorgeschlagene Prüfraster mit zwölf Fragen testet, ob Verantwortlichkeiten, Informationsflüsse und Dokumentation zusammenpassen, und trennt empfohlene Frequenzen und Kontrollen von gesetzlichen Meldepflichten. Zielgruppe sind QPPVs, PV-Leitungen und Auditoren in Unternehmensgruppen.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 4, Rev. 0). Deutsche Fassung der englischen Originalausgabe "Pharmacovigilance in a Multi-Entity Marketing Authorisation Structure: Five decisions that determine inspection readiness across the EU, the United Kingdom and Switzerland", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp04-multi-entity-mah-pv_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp04-multi-entity-mah-pv_en` · relation: *Is variant form of*
+
+---
+
+## White Paper 5: Controlled Digital Intake: From Social-Media Message to Controlled Action
+
+### English edition · `en/2026-09_wp05-controlled-digital-intake_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Controlled Digital Intake: From Social-Media Message to Controlled Action: An evidence-based pilot design for pharmacovigilance and product-quality intake using n8n and bounded AI
+Publication date:  2026-09-24
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Rev. 0
+Keywords:          pharmacovigilance; social media; ICH E2D(R1); product quality; n8n; artificial intelligence; reconciliation; human oversight
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Company-managed digital channels can contain suspected adverse reactions, exposure information, medication errors, quality defects and mixed safety-quality reports. The main failure mode is not a wrong AI label in isolation but an interaction that is never captured, accepted by a qualified function or reconciled. This white paper proposes an intended-use boundary, a source-to-disposition control chain and a risk-based silent-mode evaluation for an intake workflow orchestrated with n8n and bounded AI. It distinguishes routine channel surveillance from organised data collection under ICH E2D(R1), separates the time of posting from organisational awareness and ICSR reporting clocks, and treats urgent escalation and dual routing to pharmacovigilance and Quality as independent controls. Release decisions are taken separately for capture, routing, AI influence and customer-facing messages. The design is illustrative and is neither a validated deployment nor a legal classification.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 5, Rev. 0). German edition: "Kontrollierte digitale Fallannahme: Von der Social-Media-Nachricht zur kontrollierten Bearbeitung: Ein evidenzbasiertes Pilotdesign für die Annahme von Pharmakovigilanz- und Produktqualitätsmeldungen mit n8n und begrenzter KI", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp05-controlled-digital-intake_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp05-controlled-digital-intake_de` · relation: *Is original form of*
+
+### German edition · `de/2026-09_wp05-controlled-digital-intake_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Kontrollierte digitale Fallannahme: Von der Social-Media-Nachricht zur kontrollierten Bearbeitung: Ein evidenzbasiertes Pilotdesign für die Annahme von Pharmakovigilanz- und Produktqualitätsmeldungen mit n8n und begrenzter KI
+Publication date:  2026-09-24
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Rev. 0
+Keywords:          Pharmakovigilanz; Social Media; ICH E2D(R1); Produktqualität; n8n; künstliche Intelligenz; Abgleich; menschliche Aufsicht
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Unternehmenseigene digitale Kanäle können Verdachtsfälle von Nebenwirkungen, Expositionsinformationen, Medikationsfehler, Qualitätsmängel und gemischte Sicherheits- und Qualitätsmeldungen enthalten. Das Hauptrisiko ist nicht ein einzelnes falsches KI-Label, sondern eine Interaktion, die nie erfasst, von einer qualifizierten Funktion übernommen oder abgeglichen wird. Dieses Whitepaper schlägt eine Abgrenzung der Zweckbestimmung, eine Kontrollkette von der Quelle bis zur Erledigung und eine risikobasierte Silent-Mode-Evaluierung für einen mit n8n und begrenzter KI orchestrierten Annahmeprozess vor. Es unterscheidet die routinemäßige Kanalüberwachung von organisierter Datenerhebung nach ICH E2D(R1), trennt den Zeitpunkt des Postings von der Kenntnisnahme durch das Unternehmen und den ICSR-Meldefristen und behandelt dringende Eskalation sowie die parallele Weiterleitung an Pharmakovigilanz und Qualität als unabhängige Kontrollen. Freigaben erfolgen getrennt für Erfassung, Weiterleitung, KI-Einfluss und kundenseitige Nachrichten. Das Design ist beispielhaft und weder eine validierte Implementierung noch eine rechtliche Einordnung.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 5, Rev. 0). Deutsche Fassung der englischen Originalausgabe "Controlled Digital Intake: From Social-Media Message to Controlled Action: An evidence-based pilot design for pharmacovigilance and product-quality intake using n8n and bounded AI", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp05-controlled-digital-intake_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp05-controlled-digital-intake_en` · relation: *Is variant form of*
+
+---
+
+## White Paper 6: Beyond "Human in the Loop"
+
+### English edition · `en/2026-09_wp06-beyond-human-in-the-loop_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Beyond "Human in the Loop": Designing Effective Human Oversight in Pharmacovigilance AI
+Publication date:  2026-09-25
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Rev. 0
+Keywords:          human oversight; artificial intelligence; pharmacovigilance; human-in-the-loop; Human Correction Burden; CIOMS Working Group XIV; quality system
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+A reviewer's name on an AI-generated pharmacovigilance record does not establish an effective control. The reviewer may be unable to see an omitted fact, distinguish source evidence from generated text, act before a reporting deadline or stop an unsafe process, and may even override a correct result. This white paper therefore assesses oversight at the level of the combined human-AI workflow: important errors detected and corrected in time, errors missed, new errors introduced and resources consumed. It shows that EU pharmacovigilance law and GVP contain no universal rule that a human must inspect every AI-generated field, while task-specific expectations exist, for example for MedDRA coding. The paper proposes a reviewer evidence package, a decision framework for full, sampled and exception review, the Human Correction Burden metric, direct testing of human error detection and a six-stage oversight maturity model.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 6, Rev. 0). German edition: "Mehr als "Human in the Loop": Wirksame menschliche Aufsicht über KI in der Pharmakovigilanz gestalten", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp06-beyond-human-in-the-loop_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp06-beyond-human-in-the-loop_de` · relation: *Is original form of*
+
+### German edition · `de/2026-09_wp06-beyond-human-in-the-loop_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Mehr als "Human in the Loop": Wirksame menschliche Aufsicht über KI in der Pharmakovigilanz gestalten
+Publication date:  2026-09-25
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Rev. 0
+Keywords:          menschliche Aufsicht; künstliche Intelligenz; Pharmakovigilanz; Human in the Loop; Human Correction Burden; CIOMS-Arbeitsgruppe XIV; Qualitätssystem
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Der Name einer prüfenden Person auf einem KI-generierten Pharmakovigilanz-Datensatz belegt noch keine wirksame Kontrolle. Die Person erkennt möglicherweise keine ausgelassene Tatsache, kann Quellbelege nicht von generiertem Text unterscheiden, handelt nicht rechtzeitig vor einer Meldefrist oder stoppt keinen unsicheren Prozess und überschreibt im ungünstigen Fall sogar ein korrektes Ergebnis. Dieses Whitepaper bewertet Aufsicht deshalb auf der Ebene des gesamten Mensch-KI-Arbeitsablaufs: rechtzeitig erkannte und korrigierte wesentliche Fehler, übersehene Fehler, neu eingebrachte Fehler und eingesetzte Ressourcen. Es zeigt, dass EU-Pharmakovigilanzrecht und GVP keine generelle Pflicht enthalten, jedes KI-generierte Feld einzeln zu prüfen, wohl aber aufgabenspezifische Erwartungen, etwa bei der MedDRA-Kodierung. Vorgeschlagen werden ein Nachweispaket für Prüfende, ein Entscheidungsrahmen für Voll-, Stichproben- und Ausnahmeprüfung, die Kennzahl Human Correction Burden, direkte Tests der menschlichen Fehlererkennung und ein sechsstufiges Reifegradmodell.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 6, Rev. 0). Deutsche Fassung der englischen Originalausgabe "Beyond "Human in the Loop": Designing Effective Human Oversight in Pharmacovigilance AI", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp06-beyond-human-in-the-loop_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp06-beyond-human-in-the-loop_en` · relation: *Is variant form of*
+
+---
+
+## White Paper 7: Changing the Engine While Flying
+
+### English edition · `en/2026-09_wp07-ai-model-change-control_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Changing the Engine While Flying: Maintaining the Validated State When AI Models Change in Pharmaceutical GxP Systems
+Publication date:  2026-09-25
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Rev. 0
+Keywords:          artificial intelligence; GxP; validation; revalidation; change control; lifecycle assurance; pharmacovigilance
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+A pharmaceutical company may validate an AI-enabled system for a defined task and then find that its supplier updates the underlying model, sometimes behind an unchanged interface. Model weights are only part of the problem: prompts, retrieval sources, embeddings, guardrails, APIs and human workflows can also change system behaviour. This white paper argues that a model change is a change-control trigger, not automatically a full-revalidation trigger. GxP principles require relevant changes to be controlled and systems to stay fit for intended use; they do not require initial validation to be repeated after every update. The paper proposes a four-class change framework (non-impacting, bounded, material and fundamental) and a decision process for proportionate assurance, from documented assessment and focused regression testing to partial revalidation or a new validation baseline. The object of assurance is the complete AI-enabled system in its context of use.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 7, Rev. 0). German edition: "Den Motor im Flug wechseln: Den validierten Zustand erhalten, wenn sich KI-Modelle in pharmazeutischen GxP-Systemen ändern", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp07-ai-model-change-control_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp07-ai-model-change-control_de` · relation: *Is original form of*
+
+### German edition · `de/2026-09_wp07-ai-model-change-control_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Den Motor im Flug wechseln: Den validierten Zustand erhalten, wenn sich KI-Modelle in pharmazeutischen GxP-Systemen ändern
+Publication date:  2026-09-25
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Rev. 0
+Keywords:          künstliche Intelligenz; GxP; Validierung; Revalidierung; Änderungskontrolle; Lebenszyklus; Pharmakovigilanz
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Ein pharmazeutisches Unternehmen validiert ein KI-gestütztes System für eine definierte Aufgabe und stellt später fest, dass der Anbieter das zugrunde liegende Modell aktualisiert hat, manchmal hinter einer unveränderten Oberfläche. Die Modellgewichte sind dabei nur ein Teil des Problems: Auch Prompts, Retrieval-Quellen, Embeddings, Guardrails, Schnittstellen und menschliche Arbeitsabläufe können das Systemverhalten verändern. Dieses Whitepaper vertritt die Position, dass ein Modellwechsel eine Änderungskontrolle auslöst, aber nicht automatisch eine vollständige Revalidierung. GxP-Grundsätze verlangen, relevante Änderungen zu beherrschen und die Eignung für den vorgesehenen Zweck zu erhalten, nicht jedoch die Wiederholung der Erstvalidierung nach jedem Update. Vorgeschlagen werden ein Änderungsrahmen mit vier Klassen (nicht wirksam, begrenzt, wesentlich, grundlegend) und ein Entscheidungsprozess für angemessene Absicherung, von der dokumentierten Bewertung über gezielte Regressionstests bis zur Teilrevalidierung oder neuen Validierungsbasis.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 7, Rev. 0). Deutsche Fassung der englischen Originalausgabe "Changing the Engine While Flying: Maintaining the Validated State When AI Models Change in Pharmaceutical GxP Systems", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp07-ai-model-change-control_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp07-ai-model-change-control_en` · relation: *Is variant form of*
+
+---
+
+## White Paper 8: Qualifying AI-Enabled Pharmacovigilance Service Providers
+
+### English edition · `en/2026-09_wp08-qualifying-ai-pv-providers_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Qualifying AI-Enabled Pharmacovigilance Service Providers: A Practical Due-Diligence and Oversight Framework
+Publication date:  2026-09-25
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Rev. 0
+Keywords:          vendor qualification; due diligence; artificial intelligence; pharmacovigilance service providers; outsourcing; PSMF; QPPV oversight
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+A service provider may have a mature quality system and still operate a safety pathway that silently loses a report: an AI classifier rejects a contact before it reaches a reviewer, a model update alters a validated decision, or an interface fails without leaving an item in the PV queue. Conventional supplier qualification does not control these interactions. The central thesis of this white paper is to qualify the whole safety-information pathway, not the vendor's AI claim. The marketing authorisation holder may subcontract PV tasks but stays responsible for its PV quality system and PSMF. The paper proposes a qualification unit (Provider x Service x Technology x Context x Risk x Controls x Evidence), the Answer-Evidence-Risk-Action+ method for turning provider claims into owned MAH decisions, and eight concrete actions, from inventorying AI functions and silent-negative routes to testing the production configuration and mapping PV-task delegation.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 8, Rev. 0). German edition: "KI-gestützte Pharmakovigilanz-Dienstleister qualifizieren: Ein praktischer Rahmen für Due Diligence und Aufsicht", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp08-qualifying-ai-pv-providers_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp08-qualifying-ai-pv-providers_de` · relation: *Is original form of*
+
+### German edition · `de/2026-09_wp08-qualifying-ai-pv-providers_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             KI-gestützte Pharmakovigilanz-Dienstleister qualifizieren: Ein praktischer Rahmen für Due Diligence und Aufsicht
+Publication date:  2026-09-25
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Rev. 0
+Keywords:          Lieferantenqualifizierung; Due Diligence; künstliche Intelligenz; PV-Dienstleister; Outsourcing; PSMF; QPPV-Aufsicht
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Ein Dienstleister kann ein ausgereiftes Qualitätssystem haben und dennoch einen Sicherheitsweg betreiben, auf dem Meldungen unbemerkt verloren gehen: Ein KI-Klassifikator verwirft einen Kontakt, bevor ihn ein Mensch sieht, ein Modellupdate verändert eine validierte Entscheidung oder eine Schnittstelle fällt aus, ohne einen Eintrag in der PV-Warteschlange zu hinterlassen. Die klassische Lieferantenqualifizierung erfasst diese Wechselwirkungen nicht. Die zentrale These dieses Whitepapers lautet: den gesamten Weg der Sicherheitsinformation qualifizieren, nicht das KI-Versprechen des Anbieters. Der Zulassungsinhaber darf PV-Aufgaben auslagern, bleibt aber für sein PV-Qualitätssystem und die PSMF verantwortlich. Vorgeschlagen werden eine Qualifizierungseinheit (Anbieter x Leistung x Technologie x Kontext x Risiko x Kontrollen x Nachweise), die Methode Answer-Evidence-Risk-Action+, die Anbieteraussagen in verantwortete Entscheidungen überführt, sowie acht konkrete Maßnahmen bis hin zum Test der Produktivkonfiguration.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 8, Rev. 0). Deutsche Fassung der englischen Originalausgabe "Qualifying AI-Enabled Pharmacovigilance Service Providers: A Practical Due-Diligence and Oversight Framework", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp08-qualifying-ai-pv-providers_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp08-qualifying-ai-pv-providers_en` · relation: *Is variant form of*
+
+---
+
+## White Paper 9: One Message, Three Processes
+
+### English edition · `en/2026-09_wp09-pv-complaints-medinfo-interfaces_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             One Message, Three Processes: Managing the Interfaces Between Pharmacovigilance, Product Complaints and Medical Information
+Publication date:  2026-09-26
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Rev. 0
+Keywords:          pharmacovigilance; product complaints; medical information; Day Zero; source preservation; reconciliation; artificial intelligence
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+A single message can describe a possible adverse reaction, a suspected quality defect and a request for medical information at the same time. Assigning it an exclusive departmental label risks losing one or more of these matters. Drawing on EU pharmacovigilance law, current GVP, ICH E2D(R1), EU GMP and recognised Medical Information practice, this white paper proposes one preserved source interaction with independently owned functional records. Eight explicitly author-proposed frameworks and controls connect recognition, transfer, acknowledgement, follow-up, closure and reconciliation, while records, clocks, decisions and closure criteria stay separate for each function. The aim is coordinated processing, not a merger of Pharmacovigilance, Product Quality and Medical Information. Inspection readiness is demonstrated by reconstructing a real interaction from source to closure, not by presenting a flowchart. The paper also covers Day Zero, source preservation and the role of artificial intelligence at intake.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 9, Rev. 0). German edition: "Eine Nachricht, drei Prozesse: Die Schnittstellen zwischen Pharmakovigilanz, Produktbeanstandungen und Medizinischer Information steuern", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp09-pv-complaints-medinfo-interfaces_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp09-pv-complaints-medinfo-interfaces_de` · relation: *Is original form of*
+
+### German edition · `de/2026-09_wp09-pv-complaints-medinfo-interfaces_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Eine Nachricht, drei Prozesse: Die Schnittstellen zwischen Pharmakovigilanz, Produktbeanstandungen und Medizinischer Information steuern
+Publication date:  2026-09-26
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Rev. 0
+Keywords:          Pharmakovigilanz; Produktbeanstandungen; Medizinische Information; Day Zero; Quellsicherung; Abgleich; künstliche Intelligenz
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Eine einzige Nachricht kann gleichzeitig eine mögliche Nebenwirkung, einen vermuteten Qualitätsmangel und eine medizinische Anfrage enthalten. Wird sie exklusiv einer Abteilung zugeordnet, droht mindestens eines dieser Anliegen verloren zu gehen. Auf Grundlage des EU-Pharmakovigilanzrechts, der aktuellen GVP, ICH E2D(R1), des EU-GMP-Leitfadens und anerkannter Praxis der Medizinischen Information schlägt dieses Whitepaper eine einzige, unverändert gesicherte Quellinteraktion mit eigenständig verantworteten Fachdatensätzen vor. Acht ausdrücklich vom Autor vorgeschlagene Rahmen und Kontrollen verbinden Erkennung, Übergabe, Bestätigung, Nachverfolgung, Abschluss und Abgleich, während Datensätze, Fristen, Entscheidungen und Abschlusskriterien je Funktion getrennt bleiben. Ziel ist eine koordinierte Bearbeitung, keine Zusammenlegung von Pharmakovigilanz, Produktqualität und Medizinischer Information. Inspektionsbereitschaft zeigt sich darin, dass eine reale Interaktion von der Quelle bis zum Abschluss rekonstruiert werden kann, nicht in einem Flussdiagramm.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 9, Rev. 0). Deutsche Fassung der englischen Originalausgabe "One Message, Three Processes: Managing the Interfaces Between Pharmacovigilance, Product Complaints and Medical Information", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp09-pv-complaints-medinfo-interfaces_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp09-pv-complaints-medinfo-interfaces_en` · relation: *Is variant form of*
+
+---
+
+## White Paper 10: From AI Pilot to GxP Production
+
+### English edition · `en/2026-09_wp10-ai-pilot-to-gxp-production_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             From AI Pilot to GxP Production: A Stage-Gated Implementation Model for Pharmacovigilance
+Publication date:  2026-09-28
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Rev. 0
+Keywords:          artificial intelligence; GxP; implementation; silent mode; decision gates; Human Correction Burden; pharmacovigilance
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+A successful AI demonstration establishes possibility; GxP production requires evidence that the service protects patients, regulated records and reporting timelines, operates reliably, remains controllable through change and delivers measurable value. This white paper argues that the defensible release unit is the bounded human-AI service in its documented context of use, not the model or vendor tool alone, and that the marketing authorisation holder remains accountable for supplier-supported PV processes. It joins six author-proposed concepts into one decision architecture: the Controlled Scope Envelope, the Evidence Escalation Principle, the Five-Stage Production Path from feasibility prototype through silent mode to scaled routine operation, Six Decision Gates, the Stage Regression Rule and the Net Benefit Gate, which tests value after Human Correction Burden. The paper clearly separates these operational frameworks from binding legal and regulatory requirements in EU human-medicines pharmacovigilance.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 10, Rev. 0). German edition: "Vom KI-Pilot zur GxP-Produktion: Ein stufenweises Einführungsmodell für die Pharmakovigilanz", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp10-ai-pilot-to-gxp-production_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp10-ai-pilot-to-gxp-production_de` · relation: *Is original form of*
+
+### German edition · `de/2026-09_wp10-ai-pilot-to-gxp-production_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Vom KI-Pilot zur GxP-Produktion: Ein stufenweises Einführungsmodell für die Pharmakovigilanz
+Publication date:  2026-09-28
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Rev. 0
+Keywords:          künstliche Intelligenz; GxP; Einführung; Silent Mode; Entscheidungstore; Human Correction Burden; Pharmakovigilanz
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Eine erfolgreiche KI-Demonstration zeigt, was möglich ist. Für den GxP-Produktivbetrieb braucht es Nachweise, dass der Dienst Patienten, regulierte Aufzeichnungen und Meldefristen schützt, zuverlässig läuft, über Änderungen hinweg beherrschbar bleibt und messbaren Nutzen bringt. Dieses Whitepaper vertritt die Position, dass die vertretbare Freigabeeinheit der begrenzte Mensch-KI-Dienst in seinem dokumentierten Einsatzkontext ist und nicht das Modell oder das Anbieterwerkzeug allein. Der Zulassungsinhaber bleibt auch für von Dienstleistern unterstützte PV-Prozesse verantwortlich. Sechs vom Autor vorgeschlagene Konzepte werden zu einer Entscheidungsarchitektur verbunden: die kontrollierte Einsatzhülle, das Prinzip der Nachweis-Eskalation, der fünfstufige Produktionspfad vom Machbarkeitsprototyp über den Silent Mode bis zum skalierten Routinebetrieb, sechs Entscheidungstore, die Regel zur Stufenrückstufung und das Nettonutzen-Tor nach Human Correction Burden. Diese operativen Rahmen werden klar von verbindlichen Anforderungen abgegrenzt.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 10, Rev. 0). Deutsche Fassung der englischen Originalausgabe "From AI Pilot to GxP Production: A Stage-Gated Implementation Model for Pharmacovigilance", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp10-ai-pilot-to-gxp-production_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp10-ai-pilot-to-gxp-production_en` · relation: *Is variant form of*
+
+---
+
+## White Paper 12: Signal Detection in the Age of Artificial Intelligence
+
+### English edition · `en/2026-09_wp12-ai-signal-detection_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Signal Detection in the Age of Artificial Intelligence: From Disproportionality Screening to Human-Governed, AI-Augmented Signal Management
+Publication date:  2026-09-01
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Version 1.0
+Keywords:          signal detection; signal management; artificial intelligence; disproportionality analysis; machine learning; pharmacovigilance; human oversight
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Signal detection is entering a period of significant technological change. Pharmacovigilance organisations must evaluate growing volumes of individual case safety reports, literature, clinical and observational data, complaints, medication errors and digital sources. This white paper describes how machine learning, natural language processing, knowledge graphs and generative AI can support retrieval, data structuring, pattern recognition, alert prioritisation and evidence synthesis beyond conventional disproportionality screening. It also sets out the material risks: false positives and negatives, bias, data leakage, model drift, limited explainability, automation bias, alert fatigue, hallucinated content, prompt injection and unclear accountability. The central principle is that an AI-generated alert is not a validated signal. Retrospective model performance does not prove better decisions or earlier regulatory action, so the paper proposes a human-governed signal management process in which qualified experts validate, assess and remain accountable for every regulatory conclusion.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 12, Version 1.0). German edition: "Signaldetektion im Zeitalter der künstlichen Intelligenz: Vom Disproportionalitäts-Screening zum menschlich gesteuerten, KI-gestützten Signalmanagement", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp12-ai-signal-detection_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp12-ai-signal-detection_de` · relation: *Is original form of*
+
+### German edition · `de/2026-09_wp12-ai-signal-detection_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Signaldetektion im Zeitalter der künstlichen Intelligenz: Vom Disproportionalitäts-Screening zum menschlich gesteuerten, KI-gestützten Signalmanagement
+Publication date:  2026-09-01
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Version 1.0
+Keywords:          Signaldetektion; Signalmanagement; künstliche Intelligenz; Disproportionalitätsanalyse; maschinelles Lernen; Pharmakovigilanz; menschliche Aufsicht
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Die Signaldetektion steht vor einem tiefgreifenden technologischen Wandel. Pharmakovigilanz-Organisationen müssen wachsende Mengen an Einzelfallberichten, Literatur, klinischen und Beobachtungsdaten, Beanstandungen, Medikationsfehlern und digitalen Quellen auswerten. Dieses Whitepaper beschreibt, wie maschinelles Lernen, Verarbeitung natürlicher Sprache, Wissensgraphen und generative KI über das klassische Disproportionalitäts-Screening hinaus bei Recherche, Datenstrukturierung, Mustererkennung, Priorisierung von Alerts und Evidenzsynthese unterstützen können. Ebenso werden die wesentlichen Risiken dargestellt: falsch positive und falsch negative Ergebnisse, Verzerrungen, Datenabfluss, Modelldrift, eingeschränkte Erklärbarkeit, Automation Bias, Alert-Müdigkeit, halluzinierte Inhalte, Prompt Injection und unklare Verantwortlichkeiten. Leitprinzip ist: Ein KI-generierter Alert ist kein validiertes Signal. Da retrospektive Modellleistung keine besseren Entscheidungen belegt, schlägt das Papier ein menschlich gesteuertes Signalmanagement vor, in dem qualifizierte Fachleute jede regulatorische Schlussfolgerung validieren, bewerten und verantworten.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 12, Version 1.0). Deutsche Fassung der englischen Originalausgabe "Signal Detection in the Age of Artificial Intelligence: From Disproportionality Screening to Human-Governed, AI-Augmented Signal Management", https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp12-ai-signal-detection_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-09_wp12-ai-signal-detection_en` · relation: *Is variant form of*
+
+---
+
+## White Paper 13: Inspection-Ready AI in Pharmacovigilance
+
+### English edition · `en/2026-10_wp13-inspection-ready-ai-pv_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Inspection-Ready AI in Pharmacovigilance: Governance, lifecycle assurance and transaction-level traceability
+Publication date:  2026-10-01
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           1 October 2026
+Keywords:          artificial intelligence; inspection readiness; pharmacovigilance; QPPV; GVP; traceability; lifecycle assurance
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Artificial intelligence can improve the speed and consistency of pharmacovigilance, but it does not reduce the accountability of the marketing authorisation holder, including where activities are outsourced. The inspection question is whether AI-supported work can be understood, controlled, monitored and evidenced in practice. This concise white paper structures the answer in three connected levels of control: governance (is the use known, bounded, risk-classified and owned?), lifecycle (was the configured service assessed, tested, released, monitored and changed under control?) and transaction (can a real decision be traced from original source to final disposition?). Timely retrieval and explanation of records cut across all three levels. The paper recommends classifying AI-enabled services by what they do and the consequences of error rather than by labels such as "assistive", maintaining a broad AI inventory, and assuring the configured service and workflow instead of the model or a supplier demonstration alone.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 13). German edition: "Inspektionsreife KI in der Pharmakovigilanz: Governance, Absicherung über den Lebenszyklus und Rückverfolgbarkeit auf Transaktionsebene", https://doi.org/10.5281/zenodo.PENDING_ID_2026-10_wp13-inspection-ready-ai-pv_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-10_wp13-inspection-ready-ai-pv_de` · relation: *Is original form of*
+
+### German edition · `de/2026-10_wp13-inspection-ready-ai-pv_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Inspektionsreife KI in der Pharmakovigilanz: Governance, Absicherung über den Lebenszyklus und Rückverfolgbarkeit auf Transaktionsebene
+Publication date:  2026-10-01
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           1 October 2026
+Keywords:          künstliche Intelligenz; Inspektionsbereitschaft; Pharmakovigilanz; QPPV; GVP; Rückverfolgbarkeit; Lebenszyklus
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Künstliche Intelligenz kann Pharmakovigilanz schneller und einheitlicher machen, verringert aber nicht die Verantwortung des Zulassungsinhabers, auch nicht bei ausgelagerten Tätigkeiten. Die Inspektionsfrage lautet, ob KI-gestützte Arbeit in der Praxis nachvollzogen, gesteuert, überwacht und belegt werden kann. Dieses kompakte Whitepaper ordnet die Antwort in drei verbundene Kontrollebenen: Governance (ist der Einsatz bekannt, begrenzt, risikoklassifiziert und verantwortet?), Lebenszyklus (wurde der konfigurierte Dienst kontrolliert bewertet, getestet, freigegeben, überwacht und geändert?) und Transaktion (lässt sich eine reale Entscheidung von der Originalquelle bis zur Erledigung zurückverfolgen?). Zeitnahe Bereitstellung und Erläuterung der Aufzeichnungen ziehen sich durch alle drei Ebenen. Empfohlen wird, KI-gestützte Dienste nach ihrer Funktion und den Folgen von Fehlern zu klassifizieren statt nach Etiketten wie "assistierend", ein breites KI-Inventar zu führen und den konfigurierten Dienst samt Arbeitsablauf abzusichern statt nur das Modell.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 13). Deutsche Fassung der englischen Originalausgabe "Inspection-Ready AI in Pharmacovigilance: Governance, lifecycle assurance and transaction-level traceability", https://doi.org/10.5281/zenodo.PENDING_ID_2026-10_wp13-inspection-ready-ai-pv_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-10_wp13-inspection-ready-ai-pv_en` · relation: *Is variant form of*
+
+---
+
+## White Paper 14: Designing a Validatable Patient-Facing Chatbot
+
+### English edition · `en/2026-12_wp14-validatable-patient-chatbot_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Designing a Validatable Patient-Facing Chatbot: Architecture, risk management and statistical validation for Medical Information chatbots with pharmacovigilance and product quality interfaces
+Publication date:  2026-12-01
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Version 1.0
+Keywords:          chatbot; large language models; computer system validation; medical information; FMEA; pharmacovigilance; GxP; risk management
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Large language models make conversational Medical Information services possible, but a single patient conversation can contain an adverse event, a quality complaint and an emergency at once, which classical computer system validation does not handle well. This white paper presents a worked reference architecture whose central contribution is to separate what the chatbot may say to a patient from what the marketing authorisation holder must capture, screen and act upon for pharmacovigilance and product quality. Emergency triggers bypass the generative model, safety-critical product topics return verbatim approved leaflet or SmPC text, and trained staff screen every conversation independently of model flags. Validation combines scripted tests of deterministic controls with statistical testing of the LLM layer against a frozen reference set, using exact one-sided Clopper-Pearson bounds. The paper also shows formal residual-risk governance, an evidence-based FMEA and lifecycle controls. Scores and sample sizes are illustrative.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 14, Version 1.0). German edition: "Patienten-Chatbots im GxP-Umfeld validierbar gestalten: Ein Praxisleitfaden für Systemarchitektur, Risikomanagement und statistische Validierung an den Schnittstellen von Medical Information, Pharmakovigilanz und Qualitätssicherung", https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp14-validatable-patient-chatbot_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp14-validatable-patient-chatbot_de` · relation: *Is original form of*
+
+### German edition · `de/2026-12_wp14-validatable-patient-chatbot_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Patienten-Chatbots im GxP-Umfeld validierbar gestalten: Ein Praxisleitfaden für Systemarchitektur, Risikomanagement und statistische Validierung an den Schnittstellen von Medical Information, Pharmakovigilanz und Qualitätssicherung
+Publication date:  2026-12-01
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Version 1.0
+Keywords:          Chatbot; große Sprachmodelle; Computersystemvalidierung; Medical Information; FMEA; Pharmakovigilanz; GxP; Risikomanagement
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Große Sprachmodelle ermöglichen dialogbasierte Medical-Information-Dienste. Ein einziges Patientengespräch kann jedoch zugleich eine Nebenwirkung, eine Qualitätsbeanstandung und einen Notfall enthalten, und dafür ist die klassische Computersystemvalidierung kaum ausgelegt. Dieses Whitepaper stellt eine ausgearbeitete Referenzarchitektur vor. Ihr Kern ist die Trennung zwischen dem, was der Chatbot einem Patienten sagen darf, und dem, was der Zulassungsinhaber für Pharmakovigilanz und Produktqualität erfassen, prüfen und bearbeiten muss. Notfall-Trigger umgehen das Sprachmodell, sicherheitskritische Produktthemen erhalten ausschließlich wörtlich freigegebene Texte aus Packungsbeilage oder Fachinformation, und geschultes Personal screent jede Konversation unabhängig von Modell-Flags. Die Validierung kombiniert skriptbasierte Tests der deterministischen Schicht mit statistischen Tests der LLM-Schicht an einem eingefrorenen Referenzdatensatz mit exakten einseitigen Clopper-Pearson-Grenzen. Hinzu kommen Restrisiko-Governance, eine evidenzbasierte FMEA und Lebenszykluskontrollen. Bewertungen und Stichprobengrößen sind beispielhaft.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 14, Version 1.0). Deutsche Fassung der englischen Originalausgabe "Designing a Validatable Patient-Facing Chatbot: Architecture, risk management and statistical validation for Medical Information chatbots with pharmacovigilance and product quality interfaces", https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp14-validatable-patient-chatbot_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp14-validatable-patient-chatbot_en` · relation: *Is variant form of*
+
+---
+
+## White Paper 15: AI in Literature Screening for Pharmacovigilance
+
+### English edition · `en/2026-12_wp15-ai-literature-screening_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             AI in Literature Screening for Pharmacovigilance: Risk assessment, validation and the AI tool landscape for weekly literature monitoring
+Publication date:  2026-12-01
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Version 1.0
+Keywords:          literature screening; artificial intelligence; validation; recall; ICSR; risk assessment; pharmacovigilance
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+AI can remove most of the reading work in weekly pharmacovigilance literature screening, but it introduces a new kind of error: an article the system excludes is never seen again by anyone. The paper explains why literature screening is a sensible AI use case, locates the main risk at relevance triage, and offers a method to rate each AI function by output influence and consequence, adding one class when errors are hard to detect. It describes twelve failure modes, from missed search terms to publisher licence breaches, and advises defining the context of use before testing candidate tools on the company's own historical hits. Validation must show recall at least as good as the current human process, with every missed ICSR investigated. The recommended starting point is ranking with full human review, moving towards exclusion only when data supports it.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 15, Version 1.0). German edition: "KI im Literaturscreening der Pharmakovigilanz: Risikobewertung, Validierung und KI-Werkzeuglandschaft für das wöchentliche Literaturmonitoring", https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp15-ai-literature-screening_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp15-ai-literature-screening_de` · relation: *Is original form of*
+
+### German edition · `de/2026-12_wp15-ai-literature-screening_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             KI im Literaturscreening der Pharmakovigilanz: Risikobewertung, Validierung und KI-Werkzeuglandschaft für das wöchentliche Literaturmonitoring
+Publication date:  2026-12-01
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Version 1.0
+Keywords:          Literaturscreening; künstliche Intelligenz; Validierung; Trefferquote; ICSR; Risikobewertung; Pharmakovigilanz
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+KI kann den größten Teil der Lesearbeit im wöchentlichen Literaturscreening der Pharmakovigilanz übernehmen, bringt aber eine neue Fehlerart mit sich: Ein Artikel, den das System ausschließt, wird von niemandem mehr gesehen. Alle Gestaltungs- und Validierungsentscheidungen in diesem Whitepaper folgen aus dieser Tatsache. Das Papier erläutert, warum Literaturscreening ein sinnvoller KI-Anwendungsfall ist, verortet das Hauptrisiko bei der Relevanz-Triage und bietet eine Methode, jede KI-Funktion nach Einfluss auf das Ergebnis und Tragweite zu bewerten, mit einer zusätzlichen Klasse, wenn Fehler schwer erkennbar sind. Es beschreibt zwölf Fehlerarten, von fehlenden Suchbegriffen bis zu Verstößen gegen Verlagslizenzen, und empfiehlt, zuerst den Einsatzkontext festzulegen und Werkzeuge dann an eigenen historischen Treffern zu testen. Die Validierung muss eine Trefferquote mindestens auf dem Niveau des bisherigen manuellen Prozesses zeigen, wobei jedes übersehene ICSR untersucht wird. Der empfohlene Einstieg ist Ranking mit vollständiger menschlicher Prüfung.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 15, Version 1.0). Deutsche Fassung der englischen Originalausgabe "AI in Literature Screening for Pharmacovigilance: Risk assessment, validation and the AI tool landscape for weekly literature monitoring", https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp15-ai-literature-screening_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp15-ai-literature-screening_en` · relation: *Is variant form of*
+
+---
+
+## White Paper 16: Sub-Vendors in the PSMF
+
+### English edition · `en/2026-12_wp16-sub-vendors-in-psmf_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Sub-Vendors in the PSMF: Why PV-relevant subcontractors belong in the pharmacovigilance system master file, and how MAHs can oversee them without auditing every tier
+Publication date:  2026-12-03
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Version 1.0
+Keywords:          PSMF; subcontractors; vendor oversight; outsourcing; Regulation (EU) No 520/2012; GVP Module II; pharmacovigilance agreements
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Since 12 February 2026, a pharmacovigilance service provider may only pass a PV task to a subcontractor with the written consent of the marketing authorisation holder (MAH). This white paper asks whether such sub-vendors must also appear in the pharmacovigilance system master file (PSMF) and answers yes for every PV-relevant subcontractor. No provision literally says "list your sub-vendors"; the case rests on how Articles 2, 6 and 13 of Implementing Regulation (EU) No 520/2012 and GVP Module II work together, because the PSMF describes the system that actually operates regardless of contract tier. The paper explains what counts as PV-relevant, why a separate Annex B row per entity is not mandatory when controlled, cross-referenced records serve the same purpose, which five clauses a PV agreement should contain, and why audits performed on behalf of the MAH can be relied upon when the evidence supports it.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 16, Version 1.0). German edition: "Unterauftragnehmer in der PSMF: Warum PV-relevante Unterauftragnehmer in die Pharmakovigilanz-Stammdokumentation gehören und wie Zulassungsinhaber sie beaufsichtigen, ohne jede Ebene selbst zu auditieren", https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp16-sub-vendors-in-psmf_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp16-sub-vendors-in-psmf_de` · relation: *Is original form of*
+
+### German edition · `de/2026-12_wp16-sub-vendors-in-psmf_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Unterauftragnehmer in der PSMF: Warum PV-relevante Unterauftragnehmer in die Pharmakovigilanz-Stammdokumentation gehören und wie Zulassungsinhaber sie beaufsichtigen, ohne jede Ebene selbst zu auditieren
+Publication date:  2026-12-03
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Version 1.0
+Keywords:          PSMF; Unterauftragnehmer; Dienstleistersteuerung; Outsourcing; Verordnung (EU) Nr. 520/2012; GVP-Modul II; PV-Vereinbarungen
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Seit 12. Februar 2026 darf ein Pharmakovigilanz-Dienstleister eine PV-Aufgabe nur noch mit schriftlicher Zustimmung des Zulassungsinhabers an einen Unterauftragnehmer weitergeben. Dieses Whitepaper prüft, ob solche Unterauftragnehmer auch in der Pharmakovigilanz-Stammdokumentation (PSMF) erscheinen müssen, und bejaht dies für jeden PV-relevanten Unterauftragnehmer. Keine Vorschrift verlangt wörtlich eine Liste der Unterauftragnehmer; die Begründung ergibt sich aus dem Zusammenspiel der Artikel 2, 6 und 13 der Durchführungsverordnung (EU) Nr. 520/2012 mit GVP-Modul II, denn die PSMF beschreibt das tatsächlich arbeitende System unabhängig von der Vertragsebene. Das Papier erläutert, was als PV-relevant gilt, warum eine eigene Annex-B-Zeile je Gesellschaft nicht zwingend ist, wenn gelenkte, querverwiesene Aufzeichnungen denselben Zweck erfüllen, welche fünf Klauseln eine PV-Vereinbarung enthalten sollte und wann Audits im Auftrag des Zulassungsinhabers ausreichen.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 16, Version 1.0). Deutsche Fassung der englischen Originalausgabe "Sub-Vendors in the PSMF: Why PV-relevant subcontractors belong in the pharmacovigilance system master file, and how MAHs can oversee them without auditing every tier", https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp16-sub-vendors-in-psmf_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp16-sub-vendors-in-psmf_en` · relation: *Is variant form of*
+
+---
+
+## White Paper 17: EU Pharma Package & Regulation (EU) 2025/1466: Practical Check for PV Teams
+
+### English edition · `en/2026-12_wp17-eu-pharma-package-pv-check_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             EU Pharma Package & Regulation (EU) 2025/1466: Practical Check for PV Teams: The five PV processes to bring in line in 2027, and how to start preparing for the 2028 transition
+Publication date:  2026-12-05
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Version 1.0
+Keywords:          EU Pharma Package; Regulation (EU) 2025/1466; pharmacovigilance; inspection readiness; SOP; PSMF; signal management; PSUR
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Many pharmacovigilance departments file the EU Pharma Package under 2028. For the new legislation that is correct, but the amendments that Regulation (EU) 2025/1466 made to Implementing Regulation (EU) No 520/2012 already apply, partly since August 2025 and fully since February 2026, and inspectors test them today. This white paper names the five processes where SOPs most often lag behind the amended text: vendor oversight and subcontracting, the risk-based PV audit programme, PSMF and deviation management, signal management and EudraVigilance, and literature ICSRs, PSURs and PASS. For each it states what usually needs to change and which evidence an inspector will expect, for example written consent for onward subcontracting, auditor independence, DOIs in literature cases or PASS register entries. A 90-day plan closes the gaps while starting the Pharma Package transition. Target readers are EU QPPVs, PV leads, QA auditors and regulatory affairs.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 17, Version 1.0). German edition: "EU-Pharmapaket & Verordnung (EU) 2025/1466: Praxischeck für PV-Teams: Die fünf PV-Prozesse, die 2027 angepasst werden müssen, und wie die Vorbereitung auf den Übergang 2028 beginnt", https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp17-eu-pharma-package-pv-check_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp17-eu-pharma-package-pv-check_de` · relation: *Is original form of*
+
+### German edition · `de/2026-12_wp17-eu-pharma-package-pv-check_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             EU-Pharmapaket & Verordnung (EU) 2025/1466: Praxischeck für PV-Teams: Die fünf PV-Prozesse, die 2027 angepasst werden müssen, und wie die Vorbereitung auf den Übergang 2028 beginnt
+Publication date:  2026-12-05
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Version 1.0
+Keywords:          EU-Pharmapaket; Verordnung (EU) 2025/1466; Pharmakovigilanz; Inspektionsbereitschaft; SOP; PSMF; Signalmanagement; PSUR
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Viele Pharmakovigilanz-Abteilungen legen das EU-Pharmapaket unter 2028 ab. Für die neue Gesetzgebung stimmt das, doch die Änderungen der Durchführungsverordnung (EU) Nr. 520/2012 durch die Verordnung (EU) 2025/1466 gelten bereits, teilweise seit August 2025 und vollständig seit Februar 2026, und Inspektoren prüfen sie schon heute. Dieses Whitepaper benennt die fünf Prozesse, in denen SOPs dem geänderten Text am häufigsten hinterherhinken: Dienstleistersteuerung und Unterbeauftragung, risikobasiertes PV-Auditprogramm, PSMF und Abweichungsmanagement, Signalmanagement und EudraVigilance sowie Literatur-ICSRs, PSURs und PASS. Für jeden Prozess wird beschrieben, was sich typischerweise ändern muss und welche Nachweise Inspektoren erwarten, etwa schriftliche Zustimmung zur Weitervergabe, Unabhängigkeit der Auditoren, DOIs in Literaturfällen oder PASS-Registereinträge. Ein 90-Tage-Plan schließt die Lücken und startet zugleich den Übergang zum Pharmapaket. Zielgruppe sind EU-QPPVs, PV-Leitungen, QA-Auditoren und Regulatory Affairs.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 17, Version 1.0). Deutsche Fassung der englischen Originalausgabe "EU Pharma Package & Regulation (EU) 2025/1466: Practical Check for PV Teams: The five PV processes to bring in line in 2027, and how to start preparing for the 2028 transition", https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp17-eu-pharma-package-pv-check_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp17-eu-pharma-package-pv-check_en` · relation: *Is variant form of*
+
+---
+
+## White Paper 18: SDEA & Subcontractor Oversight in Practice
+
+### English edition · `en/2026-12_wp18-sdea-subcontractor-oversight_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             SDEA & Subcontractor Oversight in Practice: Closing the SDEA blind spot: multi-tier vendor chains, reconciliation gaps and what inspectors check in the PSMF
+Publication date:  2026-12-06
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Version 1.0
+Keywords:          SDEA; subcontractor oversight; vendor oversight; PSMF; reconciliation; Regulation (EU) 2025/1466; GVP Module III; pharmacovigilance
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Most marketing authorisation holders have signed Safety Data Exchange Agreements (SDEAs) with their partners, and many treat that signature as the end of the job. Inspection findings arise in the space between the contract and daily work: unmapped subcontractors two or three tiers down, a Day 0 that drifts at every hand-over, reconciliations that stop when a partner has nothing to report, and a PSMF that still describes last year's vendor landscape. Since 12 February 2026, Regulation (EU) 2025/1466 has written much of this into law through Articles 6(3), 6(4) and 13(1a) of Regulation (EU) No 520/2012, and GVP Module III Rev. 2 describes how inspectors prepare. This white paper shows how to govern a chain from Tier 1 to Tier 3, which interface clauses need numbers instead of adjectives, how inspectors cross-check the PSMF against contracts and case data, and a 90-day plan to close the gaps.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 18, Version 1.0). German edition: "SDEA- und Unterauftragnehmer-Steuerung in der Praxis: Den blinden Fleck im SDEA schließen: mehrstufige Dienstleisterketten, Lücken im Abgleich und was Inspektoren in der PSMF prüfen", https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp18-sdea-subcontractor-oversight_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp18-sdea-subcontractor-oversight_de` · relation: *Is original form of*
+
+### German edition · `de/2026-12_wp18-sdea-subcontractor-oversight_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             SDEA- und Unterauftragnehmer-Steuerung in der Praxis: Den blinden Fleck im SDEA schließen: mehrstufige Dienstleisterketten, Lücken im Abgleich und was Inspektoren in der PSMF prüfen
+Publication date:  2026-12-06
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Version 1.0
+Keywords:          SDEA; Unterauftragnehmer; Dienstleistersteuerung; PSMF; Abgleich; Verordnung (EU) 2025/1466; GVP-Modul III; Pharmakovigilanz
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Kaum ein Pharmakovigilanz-System kommt ohne externe Partner aus, und die meisten Zulassungsinhaber haben mit ihnen Safety Data Exchange Agreements (SDEAs) abgeschlossen. Viele Unternehmen betrachten die Unterschrift als Abschluss der Arbeit. Inspektionsbefunde entstehen jedoch zwischen Vertrag und Tagesgeschäft: nicht erfasste Unterauftragnehmer zwei oder drei Ebenen tiefer, ein Day 0, der sich bei jeder Übergabe verschiebt, Abgleiche, die enden, sobald ein Partner nichts zu melden hat, und eine PSMF, die noch die Dienstleisterlandschaft des Vorjahres beschreibt. Seit 12. Februar 2026 hat die Verordnung (EU) 2025/1466 vieles davon über die Artikel 6(3), 6(4) und 13(1a) der Verordnung (EU) Nr. 520/2012 gesetzlich verankert, und GVP-Modul III Rev. 2 beschreibt die Inspektionsvorbereitung. Dieses Whitepaper zeigt, wie eine Kette von Ebene 1 bis Ebene 3 gesteuert wird, welche Schnittstellenklauseln Zahlen statt Adjektive brauchen, wie Inspektoren PSMF, Verträge und Falldaten abgleichen, und enthält einen 90-Tage-Plan.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 18, Version 1.0). Deutsche Fassung der englischen Originalausgabe "SDEA & Subcontractor Oversight in Practice: Closing the SDEA blind spot: multi-tier vendor chains, reconciliation gaps and what inspectors check in the PSMF", https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp18-sdea-subcontractor-oversight_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp18-sdea-subcontractor-oversight_en` · relation: *Is variant form of*
+
+---
+
+## White Paper 19: Partner Oversight & PV System Integration at Scale
+
+### English edition · `en/2026-12_wp19-partner-oversight-at-scale_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Partner Oversight & PV System Integration at Scale: Where a PVA ends and an MSA, SOW or IIR clause is enough: EU and MHRA expectations in complex organisations
+Publication date:  2026-12-06
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Version 1.0
+Keywords:          partner oversight; pharmacovigilance agreement; investigator-initiated research; MHRA; PSMF; vendor oversight; SDEA; pharmacovigilance
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+In a small marketing authorisation holder, partner oversight covers a handful of service providers and licence partners. In larger or fast-growing companies, hundreds of external agreements sit in Medical Affairs, Commercial, Market Access, Clinical Operations and Procurement: master service agreements, statements of work, investigator-initiated research grants, patient support programmes, market research and digital agencies, and regional distributors. EU and MHRA inspections find two opposite failures: under-integration, where safety information is generated without pharmacovigilance knowing, and over-engineering, where every low-risk vendor receives a full pharmacovigilance agreement and an Annex B entry. Both Implementing Regulation (EU) No 520/2012 as amended by Regulation (EU) 2025/1466 and the UK Human Medicines Regulations 2012 ask for a documented system proportionate to risk. This white paper offers a defensible way to decide where a PVA is needed, a governance model for IIRs and SOW-based vendors, an EU-MHRA comparison and a cross-functional operating model.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 19, Version 1.0). German edition: "Partnersteuerung & Integration ins PV-System im großen Maßstab: Wo eine PVA endet und eine Klausel in MSA, SOW oder IIR-Vertrag genügt: Erwartungen von EU-Behörden und MHRA in komplexen Organisationen", https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp19-partner-oversight-at-scale_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp19-partner-oversight-at-scale_de` · relation: *Is original form of*
+
+### German edition · `de/2026-12_wp19-partner-oversight-at-scale_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Partnersteuerung & Integration ins PV-System im großen Maßstab: Wo eine PVA endet und eine Klausel in MSA, SOW oder IIR-Vertrag genügt: Erwartungen von EU-Behörden und MHRA in komplexen Organisationen
+Publication date:  2026-12-06
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Version 1.0
+Keywords:          Partnersteuerung; PV-Vereinbarung; Investigator-Initiated Research; MHRA; PSMF; Dienstleistersteuerung; SDEA; Pharmakovigilanz
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Bei einem kleinen Zulassungsinhaber umfasst die Partnersteuerung eine Handvoll Dienstleister und Lizenzpartner. In größeren oder schnell wachsenden Unternehmen liegen hunderte externe Vereinbarungen in Medical Affairs, Vertrieb, Market Access, klinischer Entwicklung und Einkauf: Rahmenverträge, Leistungsbeschreibungen, Förderungen für Investigator-Initiated Research, Patientenunterstützungsprogramme, Marktforschungs- und Digitalagenturen sowie regionale Distributoren. Inspektionen von EU-Behörden und MHRA finden zwei entgegengesetzte Fehler: Unterintegration, bei der Sicherheitsinformationen entstehen, ohne dass die Pharmakovigilanz davon weiß, und Überregulierung, bei der jeder Dienstleister mit geringem Risiko eine vollständige PV-Vereinbarung und einen Annex-B-Eintrag erhält. Sowohl die Durchführungsverordnung (EU) Nr. 520/2012 in der Fassung der Verordnung (EU) 2025/1466 als auch die britischen Human Medicines Regulations 2012 verlangen ein risikoangemessenes, dokumentiertes System. Dieses Whitepaper bietet eine inspektionsfeste Abgrenzung, ein Governance-Modell für IIRs und SOW-Dienstleister, einen EU-MHRA-Vergleich und ein funktionsübergreifendes Betriebsmodell.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 19, Version 1.0). Deutsche Fassung der englischen Originalausgabe "Partner Oversight & PV System Integration at Scale: Where a PVA ends and an MSA, SOW or IIR clause is enough: EU and MHRA expectations in complex organisations", https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp19-partner-oversight-at-scale_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp19-partner-oversight-at-scale_en` · relation: *Is variant form of*
+
+---
+
+## White Paper 20: AI Literacy in Pharmacovigilance
+
+### English edition · `en/2026-12_wp20-ai-literacy-pv_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             AI Literacy in Pharmacovigilance: Operationalising EU AI Act Article 4 and GxP training obligations: task-based competency, human oversight safeguards and inspection-ready evidence
+Publication date:  2026-12-07
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Version 1.4
+Keywords:          AI literacy; EU AI Act; Article 4; training; competency assessment; human oversight; inspection readiness; pharmacovigilance
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Machine learning, natural language processing and large language models are now used across pharmacovigilance, from ICSR intake and MedDRA coding assistance to literature screening, narrative drafting and signal triage, which changes what operators need to know. This white paper proposes a risk-based framework for integrating AI literacy into the pharmacovigilance quality system. It distinguishes the EU AI Act duty to support AI literacy (Regulation (EU) 2024/1689, Article 4, as amended by Regulation (EU) 2026/1744) from existing personnel-training obligations under Implementing Regulation (EU) No 520/2012, Article 10, and GVP Module I. Rather than prescribing a single statutory compliance model, the framework shows how marketing authorisation holders can apply task-specific competency assessment, worked qualification exercises, independent source-to-output quality checks and change-controlled vendor oversight wherever probabilistic AI errors could affect safety decisions or expedited reporting, and how to keep inspection-ready evidence of it.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 20, Version 1.4). German edition: "KI-Kompetenz in der Pharmakovigilanz: Artikel 4 der EU-KI-Verordnung und GxP-Schulungspflichten umsetzen: aufgabenbezogene Kompetenzprüfung, Schutzmechanismen der menschlichen Aufsicht und inspektionsfeste Nachweise", https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp20-ai-literacy-pv_de
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp20-ai-literacy-pv_de` · relation: *Is original form of*
+
+### German edition · `de/2026-12_wp20-ai-literacy-pv_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             KI-Kompetenz in der Pharmakovigilanz: Artikel 4 der EU-KI-Verordnung und GxP-Schulungspflichten umsetzen: aufgabenbezogene Kompetenzprüfung, Schutzmechanismen der menschlichen Aufsicht und inspektionsfeste Nachweise
+Publication date:  2026-12-07
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Version 1.4
+Keywords:          KI-Kompetenz; EU-KI-Verordnung; Artikel 4; Schulung; Kompetenzprüfung; menschliche Aufsicht; Inspektionsbereitschaft; Pharmakovigilanz
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Maschinelles Lernen, Verarbeitung natürlicher Sprache und große Sprachmodelle werden inzwischen in der gesamten Pharmakovigilanz eingesetzt, von der ICSR-Annahme und MedDRA-Kodierhilfe über das Literaturscreening bis zum Entwurf von Narrativen und zur Signal-Triage. Damit ändert sich, was Mitarbeitende wissen müssen. Dieses Whitepaper schlägt ein risikobasiertes Rahmenwerk vor, um KI-Kompetenz in das Pharmakovigilanz-Qualitätssystem einzubinden. Es unterscheidet die Pflicht zur Förderung von KI-Kompetenz nach der EU-KI-Verordnung (Verordnung (EU) 2024/1689, Artikel 4, geändert durch Verordnung (EU) 2026/1744) von den bestehenden Schulungspflichten nach Artikel 10 der Durchführungsverordnung (EU) Nr. 520/2012 und GVP-Modul I. Statt ein einziges gesetzliches Compliance-Modell vorzugeben, zeigt das Rahmenwerk, wie Zulassungsinhaber aufgabenbezogene Kompetenzprüfungen, praktische Qualifizierungsübungen, unabhängige Quelle-Ergebnis-Kontrollen und änderungskontrollierte Dienstleisteraufsicht dort einsetzen, wo probabilistische KI-Fehler Sicherheitsentscheidungen oder Expressmeldungen beeinflussen können, und wie sie dies inspektionsfest belegen.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 20, Version 1.4). Deutsche Fassung der englischen Originalausgabe "AI Literacy in Pharmacovigilance: Operationalising EU AI Act Article 4 and GxP training obligations: task-based competency, human oversight safeguards and inspection-ready evidence", https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp20-ai-literacy-pv_en; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp20-ai-literacy-pv_en` · relation: *Is variant form of*
+
+---
