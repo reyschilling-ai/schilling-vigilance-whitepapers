@@ -158,3 +158,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25118179"
     description: "White Paper No. 23 (DE): EudraVigilance-Monitoring durch Zulassungsinhaber"
+  - type: doi
+    value: "10.5281/zenodo.25119957"
+    description: "White Paper No. 24 (EN): Setting the Risk in Risk-Based Pharmacovigilance Audits"
+  - type: doi
+    value: "10.5281/zenodo.25119962"
+    description: "White Paper No. 24 (DE): Das Risiko in risikobasierten PV-Audits festlegen"
