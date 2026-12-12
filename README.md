@@ -53,6 +53,12 @@ Website: [schilling-vigilance.com](https://schilling-vigilance.com) · ORCID: [0
 | 36 | [Signal Management under GVP Module IX Rev. 2](en/2026-12_wp36-signal-management-gvp-ix_en.pdf)<br><sub>German: [Signalmanagement nach GVP-Modul IX Rev. 2](de/2026-12_wp36-signal-management-gvp-ix_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133373.svg)](https://doi.org/10.5281/zenodo.25133373)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133375.svg)](https://doi.org/10.5281/zenodo.25133375) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 37 | [Literature Monitoring in Pharmacovigilance](en/2026-12_wp37-literature-monitoring-gvp-vi_en.pdf)<br><sub>German: [Literaturrecherche in der Pharmakovigilanz](de/2026-12_wp37-literature-monitoring-gvp-vi_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133377.svg)](https://doi.org/10.5281/zenodo.25133377)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133379.svg)](https://doi.org/10.5281/zenodo.25133379) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 38 | [AI in Pharmacovigilance: What Regulators Expect in 2026](en/2026-12_wp38-ai-pv-regulatory-expectations_en.pdf)<br><sub>German: [KI in der Pharmakovigilanz: Was Behörden 2026 erwarten](de/2026-12_wp38-ai-pv-regulatory-expectations_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133381.svg)](https://doi.org/10.5281/zenodo.25133381)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133384.svg)](https://doi.org/10.5281/zenodo.25133384) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 39 | [Causality Assessment in Pharmacovigilance](en/2026-12_wp39-causality-assessment_en.pdf)<br><sub>German: [Kausalitätsbewertung in der Pharmakovigilanz](de/2026-12_wp39-causality-assessment_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135391.svg)](https://doi.org/10.5281/zenodo.25135391)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135393.svg)](https://doi.org/10.5281/zenodo.25135393) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 40 | [Reference Safety Information and the Annual Safety Report under the EU Clinical Trials Regulation](en/2026-12_wp40-reference-safety-information-dsur_en.pdf)<br><sub>German: [Referenz-Sicherheitsinformation und jährlicher Sicherheitsbericht nach der EU-Verordnung über klinische Prüfungen](de/2026-12_wp40-reference-safety-information-dsur_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135395.svg)](https://doi.org/10.5281/zenodo.25135395)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135397.svg)](https://doi.org/10.5281/zenodo.25135397) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 41 | [MedDRA Coding in Pharmacovigilance](en/2026-12_wp41-meddra-coding_en.pdf)<br><sub>German: [MedDRA-Kodierung in der Pharmakovigilanz](de/2026-12_wp41-meddra-coding_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135399.svg)](https://doi.org/10.5281/zenodo.25135399)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135401.svg)](https://doi.org/10.5281/zenodo.25135401) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 42 | [Data Protection in Pharmacovigilance](en/2026-12_wp42-gdpr-data-protection-pv_en.pdf)<br><sub>German: [Datenschutz in der Pharmakovigilanz](de/2026-12_wp42-gdpr-data-protection-pv_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135403.svg)](https://doi.org/10.5281/zenodo.25135403)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135405.svg)](https://doi.org/10.5281/zenodo.25135405) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 43 | [Pharmacovigilance in Product Acquisitions and Marketing Authorisation Transfers](en/2026-12_wp43-pv-due-diligence-ma-transfer_en.pdf)<br><sub>German: [Pharmakovigilanz bei Produktübernahmen und Übertragung der Zulassung](de/2026-12_wp43-pv-due-diligence-ma-transfer_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135407.svg)](https://doi.org/10.5281/zenodo.25135407)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135409.svg)](https://doi.org/10.5281/zenodo.25135409) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 44 | [Migrating a Pharmacovigilance Safety Database](en/2026-12_wp44-safety-database-migration_en.pdf)<br><sub>German: [Migration einer Pharmakovigilanz-Safety-Datenbank](de/2026-12_wp44-safety-database-migration_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135411.svg)](https://doi.org/10.5281/zenodo.25135411)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135413.svg)](https://doi.org/10.5281/zenodo.25135413) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 
 ## Abstracts and citations (English editions)
 
@@ -759,6 +765,120 @@ Schilling, R. J. (2026). AI in Pharmacovigilance: What Regulators Expect in 2026
 ORCID: https://orcid.org/0009-0007-7827-3286
 ```
 
+<a id="wp39-en"></a>
+
+### 39. Causality Assessment in Pharmacovigilance
+
+*Reasonable possibility, WHO-UMC and Naranjo in daily case work, who may disagree with whom, and how to record it from spontaneous reports to SUSARs*
+
+Schilling Vigilance White Paper No. 39, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp39-causality-assessment_en.pdf`](en/2026-12_wp39-causality-assessment_en.pdf) · German edition: [Kausalitätsbewertung in der Pharmakovigilanz](#wp39-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135391.svg)](https://doi.org/10.5281/zenodo.25135391)
+
+Causality assessment decides whether a report is a valid ICSR, whether a trial case is a SUSAR and whether a follow-up is due. Spontaneous reports are suspected adverse reactions unless the reporter explicitly excludes causality; solicited reports and clinical trial cases need an assessment against the threshold of a reasonable possibility. Three rules do most of the work: no downgrade of the primary source's or investigator's assessment, both opinions recorded, and a later downgrade submitted as a follow-up. The paper compares WHO-UMC, Naranjo and the binary CIOMS VI method, proposes a mapping table, shows the EU causality fields in E2B(R3) and lists common weaknesses and a self-check.
+
+**Keywords:** pharmacovigilance · causality assessment · WHO-UMC · Naranjo · ICSR · SUSAR · GVP Module VI · ICH E2A
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). Causality Assessment in Pharmacovigilance: Reasonable possibility, WHO-UMC and Naranjo in daily case work, who may disagree with whom, and how to record it from spontaneous reports to SUSARs (Schilling Vigilance White Paper No. 39, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25135391
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp40-en"></a>
+
+### 40. Reference Safety Information and the Annual Safety Report under the EU Clinical Trials Regulation
+
+*How to write an RSI that holds, which version decides whether a case is a SUSAR, how changes are approved, and how the DSUR uses it*
+
+Schilling Vigilance White Paper No. 40, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp40-reference-safety-information-dsur_en.pdf`](en/2026-12_wp40-reference-safety-information-dsur_en.pdf) · German edition: [Referenz-Sicherheitsinformation und jährlicher Sicherheitsbericht nach der EU-Verordnung über klinische Prüfungen](#wp40-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135395.svg)](https://doi.org/10.5281/zenodo.25135395)
+
+The reference safety information (RSI) decides which serious adverse reactions in a clinical trial are SUSARs. Annex III of Regulation (EU) No 536/2014 sets the rules: expectedness rests on reactions previously observed with the substance, the RSI sits in the investigator's brochure or one SmPC, SUSARs are judged against the RSI in force at onset, and the annual safety report uses the RSI in force at the start of the period for the whole year. A new RSI is a substantial modification and applies only once authorised. The paper gives an RSI layout, a change workflow across trials, the ICH E2F essentials of the DSUR, common weaknesses and a self-check.
+
+**Keywords:** pharmacovigilance · reference safety information · DSUR · annual safety report · Clinical Trials Regulation · SUSAR · expectedness · ICH E2F
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). Reference Safety Information and the Annual Safety Report under the EU Clinical Trials Regulation: How to write an RSI that holds, which version decides whether a case is a SUSAR, how changes are approved, and how the DSUR uses it (Schilling Vigilance White Paper No. 40, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25135395
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp41-en"></a>
+
+### 41. MedDRA Coding in Pharmacovigilance
+
+*Term selection, version changes, quality control and SMQs, and how to keep coding consistent across case processors, vendors and partners*
+
+Schilling Vigilance White Paper No. 41, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp41-meddra-coding_en.pdf`](en/2026-12_wp41-meddra-coding_en.pdf) · German edition: [MedDRA-Kodierung in der Pharmakovigilanz](#wp41-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135399.svg)](https://doi.org/10.5281/zenodo.25135399)
+
+MAHs must use MedDRA to classify, retrieve, assess and exchange pharmacovigilance information. MedDRA has two releases a year; a new version becomes the EU reporting version on the first Monday of the second month after release, and EudraVigilance accepts only current lowest level terms of the current and previous version. This paper summarises the five-level hierarchy and primary SOCs, the main rules of the MedDRA Term Selection Points to Consider, a company coding convention, a version upgrade plan, quality checks with measurable error rates, the use of SMQs and custom queries, controls for vendors, partners and auto-coding, and the weaknesses found most often in audits.
+
+**Keywords:** pharmacovigilance · MedDRA · coding · MTS:PTC · SMQ · ICSR · EudraVigilance · data quality
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). MedDRA Coding in Pharmacovigilance: Term selection, version changes, quality control and SMQs, and how to keep coding consistent across case processors, vendors and partners (Schilling Vigilance White Paper No. 41, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25135399
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp42-en"></a>
+
+### 42. Data Protection in Pharmacovigilance
+
+*Legal basis, information duties, data subject requests, vendors, international transfers and retention under the GDPR, and what GVP allows when identifiers cannot be shared*
+
+Schilling Vigilance White Paper No. 42, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp42-gdpr-data-protection-pv_en.pdf`](en/2026-12_wp42-gdpr-data-protection-pv_en.pdf) · German edition: [Datenschutz in der Pharmakovigilanz](#wp42-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135403.svg)](https://doi.org/10.5281/zenodo.25135403)
+
+A pharmacovigilance system is one of the largest processors of health data in a pharmaceutical company. Its legal basis is the MAH's legal obligation (GDPR Article 6(1)(c)) and, for health data, the public interest in the safety of medicinal products (Article 9(2)(i)). Erasure requests can therefore be refused under Article 17(3) and the right to object does not apply, while information duties, access, processor contracts, records, a DPIA for the safety database, transfer safeguards and breach notification apply in full. GVP VI allows pseudonymisation and the E2B(R3) nullFlavor MSK. Retention follows the PV law. The paper turns this into tables, a request decision tree and a self-check. It is not legal advice.
+
+**Keywords:** pharmacovigilance · GDPR · data protection · health data · pseudonymisation · ICSR · data processing agreement · retention
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). Data Protection in Pharmacovigilance: Legal basis, information duties, data subject requests, vendors, international transfers and retention under the GDPR, and what GVP allows when identifiers cannot be shared (Schilling Vigilance White Paper No. 42, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25135403
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp43-en"></a>
+
+### 43. Pharmacovigilance in Product Acquisitions and Marketing Authorisation Transfers
+
+*Due diligence questions, the transfer timeline from submission to implementation date, the transitional safety data exchange agreement and a handover checklist that leaves no case behind*
+
+Schilling Vigilance White Paper No. 43, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp43-pv-due-diligence-ma-transfer_en.pdf`](en/2026-12_wp43-pv-due-diligence-ma-transfer_en.pdf) · German edition: [Pharmakovigilanz bei Produktübernahmen und Übertragung der Zulassung](#wp43-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135407.svg)](https://doi.org/10.5281/zenodo.25135407)
+
+When a product changes hands, pharmacovigilance is often added late, and cases, PSURs or post-authorisation commitments fall between the two companies. For centrally authorised products the EMA gives its opinion within 30 days, the transfer takes effect on notification of the Commission decision, and an implementation date at most six months later ends the transition. The transferee needs an EEA QPPV, the means to fulfil its obligations and a PSMF from day one, and inherits remaining post-authorisation measures. The paper gives a PV due diligence list with red flags, the clauses of a transitional SDEA, a handover plan for cases, aggregate reports, signals and risk management, and a self-check.
+
+**Keywords:** pharmacovigilance · due diligence · marketing authorisation transfer · PSMF · QPPV · safety data exchange · EMA · licensing
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). Pharmacovigilance in Product Acquisitions and Marketing Authorisation Transfers: Due diligence questions, the transfer timeline from submission to implementation date, the transitional safety data exchange agreement and a handover checklist that leaves no case behind (Schilling Vigilance White Paper No. 43, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25135407
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp44-en"></a>
+
+### 44. Migrating a Pharmacovigilance Safety Database
+
+*Planning, data mapping, validation, verification of migrated cases, EudraVigilance testing and cut-over, from the first impact assessment to retiring the old system*
+
+Schilling Vigilance White Paper No. 44, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp44-safety-database-migration_en.pdf`](en/2026-12_wp44-safety-database-migration_en.pdf) · German edition: [Migration einer Pharmakovigilanz-Safety-Datenbank](#wp44-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135411.svg)](https://doi.org/10.5281/zenodo.25135411)
+
+Replacing the safety database is one of the riskiest projects a PV department runs: reporting clocks keep ticking during cut-over, and a migration error can surface years later as a missing case. PV data must stay complete, retrievable and traceable for the authorisation period plus at least 10 years; computerised systems must be validated and migrated data checked for unchanged value and meaning; a new E2B sending system must pass EudraVigilance testing before production; and the PSMF must describe the new system. The paper gives a ten-phase plan, a data mapping checklist, a risk-based verification approach, the EudraVigilance steps, a cut-over plan with a contingency for expedited reports, the questions inspectors ask afterwards and a self-check.
+
+**Keywords:** pharmacovigilance · safety database · data migration · computerised system validation · EudraVigilance · EU GMP Annex 11 · data integrity · ICSR
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). Migrating a Pharmacovigilance Safety Database: Planning, data mapping, validation, verification of migrated cases, EudraVigilance testing and cut-over, from the first impact assessment to retiring the old system (Schilling Vigilance White Paper No. 44, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25135411
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
 ## License
 
 All white papers in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may share and adapt them for any purpose, provided you give appropriate credit.
@@ -822,6 +942,12 @@ Website: [schilling-vigilance.com](https://schilling-vigilance.com) · ORCID: [0
 | 36 | [Signalmanagement nach GVP-Modul IX Rev. 2](de/2026-12_wp36-signal-management-gvp-ix_de.pdf)<br><sub>Englisch: [Signal Management under GVP Module IX Rev. 2](en/2026-12_wp36-signal-management-gvp-ix_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133375.svg)](https://doi.org/10.5281/zenodo.25133375)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133373.svg)](https://doi.org/10.5281/zenodo.25133373) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 37 | [Literaturrecherche in der Pharmakovigilanz](de/2026-12_wp37-literature-monitoring-gvp-vi_de.pdf)<br><sub>Englisch: [Literature Monitoring in Pharmacovigilance](en/2026-12_wp37-literature-monitoring-gvp-vi_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133379.svg)](https://doi.org/10.5281/zenodo.25133379)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133377.svg)](https://doi.org/10.5281/zenodo.25133377) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 38 | [KI in der Pharmakovigilanz: Was Behörden 2026 erwarten](de/2026-12_wp38-ai-pv-regulatory-expectations_de.pdf)<br><sub>Englisch: [AI in Pharmacovigilance: What Regulators Expect in 2026](en/2026-12_wp38-ai-pv-regulatory-expectations_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133384.svg)](https://doi.org/10.5281/zenodo.25133384)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133381.svg)](https://doi.org/10.5281/zenodo.25133381) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 39 | [Kausalitätsbewertung in der Pharmakovigilanz](de/2026-12_wp39-causality-assessment_de.pdf)<br><sub>Englisch: [Causality Assessment in Pharmacovigilance](en/2026-12_wp39-causality-assessment_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135393.svg)](https://doi.org/10.5281/zenodo.25135393)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135391.svg)](https://doi.org/10.5281/zenodo.25135391) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 40 | [Referenz-Sicherheitsinformation und jährlicher Sicherheitsbericht nach der EU-Verordnung über klinische Prüfungen](de/2026-12_wp40-reference-safety-information-dsur_de.pdf)<br><sub>Englisch: [Reference Safety Information and the Annual Safety Report under the EU Clinical Trials Regulation](en/2026-12_wp40-reference-safety-information-dsur_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135397.svg)](https://doi.org/10.5281/zenodo.25135397)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135395.svg)](https://doi.org/10.5281/zenodo.25135395) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 41 | [MedDRA-Kodierung in der Pharmakovigilanz](de/2026-12_wp41-meddra-coding_de.pdf)<br><sub>Englisch: [MedDRA Coding in Pharmacovigilance](en/2026-12_wp41-meddra-coding_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135401.svg)](https://doi.org/10.5281/zenodo.25135401)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135399.svg)](https://doi.org/10.5281/zenodo.25135399) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 42 | [Datenschutz in der Pharmakovigilanz](de/2026-12_wp42-gdpr-data-protection-pv_de.pdf)<br><sub>Englisch: [Data Protection in Pharmacovigilance](en/2026-12_wp42-gdpr-data-protection-pv_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135405.svg)](https://doi.org/10.5281/zenodo.25135405)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135403.svg)](https://doi.org/10.5281/zenodo.25135403) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 43 | [Pharmakovigilanz bei Produktübernahmen und Übertragung der Zulassung](de/2026-12_wp43-pv-due-diligence-ma-transfer_de.pdf)<br><sub>Englisch: [Pharmacovigilance in Product Acquisitions and Marketing Authorisation Transfers](en/2026-12_wp43-pv-due-diligence-ma-transfer_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135409.svg)](https://doi.org/10.5281/zenodo.25135409)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135407.svg)](https://doi.org/10.5281/zenodo.25135407) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 44 | [Migration einer Pharmakovigilanz-Safety-Datenbank](de/2026-12_wp44-safety-database-migration_de.pdf)<br><sub>Englisch: [Migrating a Pharmacovigilance Safety Database](en/2026-12_wp44-safety-database-migration_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135413.svg)](https://doi.org/10.5281/zenodo.25135413)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135411.svg)](https://doi.org/10.5281/zenodo.25135411) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 
 ## Kurzfassungen und Zitierhinweise (deutsche Fassungen)
 
@@ -1525,6 +1651,120 @@ Ende 2026 gibt es noch keine EU-Leitlinie, die eigens für KI in der Pharmakovig
 
 ```text
 Schilling, R. J. (2026). KI in der Pharmakovigilanz: Was Behörden 2026 erwarten: Eine Landkarte aus EMA-Reflexionspapier, EMA-FDA-Leitprinzipien, FDA-Glaubwürdigkeitsrahmen, CIOMS-Arbeitsgruppe XIV und geändertem EU AI Act, mit dem, was verbindlich ist, was nicht, und wonach ein Inspektor fragt (Schilling Vigilance White Paper Nr. 38, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25133384
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp39-de"></a>
+
+### 39. Kausalitätsbewertung in der Pharmakovigilanz
+
+*Begründete Möglichkeit, WHO-UMC und Naranjo in der täglichen Fallarbeit, wer wem widersprechen darf und wie man es dokumentiert, von der Spontanmeldung bis zur SUSAR*
+
+Schilling Vigilance White Paper Nr. 39, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp39-causality-assessment_de.pdf`](de/2026-12_wp39-causality-assessment_de.pdf) · Englische Originalfassung: [Causality Assessment in Pharmacovigilance](#wp39-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135393.svg)](https://doi.org/10.5281/zenodo.25135393)
+
+Die Kausalitätsbewertung entscheidet, ob eine Meldung ein gültiger ICSR ist, ob ein Fall aus einer klinischen Prüfung eine SUSAR ist und ob ein Follow-up fällig wird. Spontanmeldungen gelten als Verdachtsfälle, sofern der Melder die Kausalität nicht ausdrücklich ausschließt; gezielt erhobene Meldungen und Fälle aus klinischen Prüfungen brauchen eine Bewertung an der Schwelle der begründeten Möglichkeit. Drei Regeln erledigen den Großteil: keine Herabstufung der Bewertung von Primärquelle oder Prüfarzt, beide Meinungen festhalten, und eine spätere Herabstufung als Follow-up melden. Das Whitepaper vergleicht WHO-UMC, Naranjo und die binäre CIOMS-VI-Methode, schlägt eine Zuordnungstabelle vor, zeigt die EU-Kausalitätsfelder in E2B(R3) und listet häufige Schwächen und einen Selbstcheck.
+
+**Schlagwörter:** Pharmakovigilanz · Kausalitätsbewertung · WHO-UMC · Naranjo · ICSR · SUSAR · GVP-Modul VI · ICH E2A
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). Kausalitätsbewertung in der Pharmakovigilanz: Begründete Möglichkeit, WHO-UMC und Naranjo in der täglichen Fallarbeit, wer wem widersprechen darf und wie man es dokumentiert, von der Spontanmeldung bis zur SUSAR (Schilling Vigilance White Paper Nr. 39, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25135393
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp40-de"></a>
+
+### 40. Referenz-Sicherheitsinformation und jährlicher Sicherheitsbericht nach der EU-Verordnung über klinische Prüfungen
+
+*Wie man eine belastbare RSI schreibt, welche Version entscheidet, ob ein Fall eine SUSAR ist, wie Änderungen genehmigt werden und wie der DSUR sie nutzt*
+
+Schilling Vigilance White Paper Nr. 40, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp40-reference-safety-information-dsur_de.pdf`](de/2026-12_wp40-reference-safety-information-dsur_de.pdf) · Englische Originalfassung: [Reference Safety Information and the Annual Safety Report under the EU Clinical Trials Regulation](#wp40-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135397.svg)](https://doi.org/10.5281/zenodo.25135397)
+
+Die Referenz-Sicherheitsinformation (RSI) entscheidet, welche schwerwiegenden Nebenwirkungen in einer klinischen Prüfung SUSARs sind. Anhang III der Verordnung (EU) Nr. 536/2014 setzt die Regeln: Die Erwartetheit beruht auf bereits beobachteten Reaktionen, die RSI steht in der Prüferinformation oder einer Fachinformation, SUSARs werden gegen die RSI bewertet, die beim Auftreten galt, und der jährliche Sicherheitsbericht nutzt für das ganze Jahr die RSI, die zu Beginn des Zeitraums galt. Eine neue RSI ist eine wesentliche Änderung und gilt erst nach Genehmigung. Das Whitepaper liefert einen RSI-Aufbau, einen Änderungsablauf über mehrere Prüfungen, das Wichtigste zum DSUR nach ICH E2F, häufige Schwächen und einen Selbstcheck.
+
+**Schlagwörter:** Pharmakovigilanz · Referenz-Sicherheitsinformation · DSUR · jährlicher Sicherheitsbericht · Verordnung über klinische Prüfungen · SUSAR · Erwartetheit · ICH E2F
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). Referenz-Sicherheitsinformation und jährlicher Sicherheitsbericht nach der EU-Verordnung über klinische Prüfungen: Wie man eine belastbare RSI schreibt, welche Version entscheidet, ob ein Fall eine SUSAR ist, wie Änderungen genehmigt werden und wie der DSUR sie nutzt (Schilling Vigilance White Paper Nr. 40, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25135397
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp41-de"></a>
+
+### 41. MedDRA-Kodierung in der Pharmakovigilanz
+
+*Begriffsauswahl, Versionswechsel, Qualitätskontrolle und SMQs, und wie die Kodierung über Fallbearbeitung, Dienstleister und Partner hinweg einheitlich bleibt*
+
+Schilling Vigilance White Paper Nr. 41, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp41-meddra-coding_de.pdf`](de/2026-12_wp41-meddra-coding_de.pdf) · Englische Originalfassung: [MedDRA Coding in Pharmacovigilance](#wp41-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135401.svg)](https://doi.org/10.5281/zenodo.25135401)
+
+Zulassungsinhaber müssen MedDRA verwenden, um PV-Informationen zu klassifizieren, abzurufen, zu bewerten und auszutauschen. MedDRA erscheint zweimal im Jahr; eine neue Version wird am ersten Montag des zweiten Monats nach Erscheinen zur EU-Meldeversion, und EudraVigilance akzeptiert nur gültige Lowest Level Terms der aktuellen und der vorherigen Version. Das Whitepaper fasst die fünfstufige Hierarchie und die primären SOCs zusammen, die wichtigsten Regeln der MedDRA Term Selection Points to Consider, eine unternehmenseigene Kodierkonvention, einen Plan für den Versionswechsel, Qualitätsprüfungen mit messbaren Fehlerquoten, den Einsatz von SMQs und eigenen Abfragen, Kontrollen für Dienstleister, Partner und Autokodierung sowie die in Audits häufigsten Schwächen.
+
+**Schlagwörter:** Pharmakovigilanz · MedDRA · Kodierung · MTS:PTC · SMQ · ICSR · EudraVigilance · Datenqualität
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). MedDRA-Kodierung in der Pharmakovigilanz: Begriffsauswahl, Versionswechsel, Qualitätskontrolle und SMQs, und wie die Kodierung über Fallbearbeitung, Dienstleister und Partner hinweg einheitlich bleibt (Schilling Vigilance White Paper Nr. 41, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25135401
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp42-de"></a>
+
+### 42. Datenschutz in der Pharmakovigilanz
+
+*Rechtsgrundlage, Informationspflichten, Betroffenenanfragen, Dienstleister, Drittlandtransfers und Aufbewahrung nach der DSGVO, und was GVP erlaubt, wenn Identifikatoren nicht weitergegeben werden dürfen*
+
+Schilling Vigilance White Paper Nr. 42, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp42-gdpr-data-protection-pv_de.pdf`](de/2026-12_wp42-gdpr-data-protection-pv_de.pdf) · Englische Originalfassung: [Data Protection in Pharmacovigilance](#wp42-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135405.svg)](https://doi.org/10.5281/zenodo.25135405)
+
+Ein Pharmakovigilanz-System gehört zu den größten Verarbeitern von Gesundheitsdaten in einem Pharmaunternehmen. Rechtsgrundlage ist die rechtliche Verpflichtung des Zulassungsinhabers (Art. 6 Abs. 1 lit. c DSGVO) und für Gesundheitsdaten das öffentliche Interesse an der Arzneimittelsicherheit (Art. 9 Abs. 2 lit. i). Löschanträge können daher nach Art. 17 Abs. 3 abgelehnt werden, und das Widerspruchsrecht gilt nicht; Informationspflichten, Auskunft, Auftragsverarbeitung, Verzeichnis, Folgenabschätzung für die Safety-Datenbank, Garantien für Drittlandtransfers und Meldung von Datenpannen gelten dagegen voll. GVP VI erlaubt Pseudonymisierung und den nullFlavor MSK. Die Aufbewahrung folgt dem PV-Recht. Das Whitepaper übersetzt das in Tabellen, einen Entscheidungsbaum für Anfragen und einen Selbstcheck. Es ist keine Rechtsberatung.
+
+**Schlagwörter:** Pharmakovigilanz · DSGVO · Datenschutz · Gesundheitsdaten · Pseudonymisierung · ICSR · Auftragsverarbeitung · Aufbewahrung
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). Datenschutz in der Pharmakovigilanz: Rechtsgrundlage, Informationspflichten, Betroffenenanfragen, Dienstleister, Drittlandtransfers und Aufbewahrung nach der DSGVO, und was GVP erlaubt, wenn Identifikatoren nicht weitergegeben werden dürfen (Schilling Vigilance White Paper Nr. 42, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25135405
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp43-de"></a>
+
+### 43. Pharmakovigilanz bei Produktübernahmen und Übertragung der Zulassung
+
+*Fragen für die Due Diligence, der Zeitplan vom Antrag bis zum Umsetzungsdatum, die Übergangs-Sicherheitsdatenvereinbarung und eine Übergabe-Checkliste, die keinen Fall verliert*
+
+Schilling Vigilance White Paper Nr. 43, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp43-pv-due-diligence-ma-transfer_de.pdf`](de/2026-12_wp43-pv-due-diligence-ma-transfer_de.pdf) · Englische Originalfassung: [Pharmacovigilance in Product Acquisitions and Marketing Authorisation Transfers](#wp43-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135409.svg)](https://doi.org/10.5281/zenodo.25135409)
+
+Wechselt ein Produkt den Inhaber, kommt die Pharmakovigilanz oft spät dazu, und Fälle, PSURs oder Auflagen nach der Zulassung fallen zwischen die beiden Unternehmen. Bei zentral zugelassenen Arzneimitteln gibt die EMA ihr Gutachten binnen 30 Tagen ab, die Übertragung wird mit Bekanntgabe der Kommissionsentscheidung wirksam, und ein Umsetzungsdatum höchstens sechs Monate später beendet die Übergangszeit. Der Übernehmer braucht vom ersten Tag an eine QPPV im EWR, die Mittel zur Erfüllung seiner Pflichten und eine PSMF und übernimmt offene Auflagen. Das Whitepaper liefert eine PV-Due-Diligence-Liste mit Warnsignalen, die Klauseln einer Übergangs-SDEA, einen Übergabeplan für Fälle, Aggregatberichte, Signale und Risikomanagement sowie einen Selbstcheck.
+
+**Schlagwörter:** Pharmakovigilanz · Due Diligence · Zulassungsübertragung · PSMF · QPPV · Austausch von Sicherheitsdaten · EMA · Lizenzierung
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). Pharmakovigilanz bei Produktübernahmen und Übertragung der Zulassung: Fragen für die Due Diligence, der Zeitplan vom Antrag bis zum Umsetzungsdatum, die Übergangs-Sicherheitsdatenvereinbarung und eine Übergabe-Checkliste, die keinen Fall verliert (Schilling Vigilance White Paper Nr. 43, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25135409
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp44-de"></a>
+
+### 44. Migration einer Pharmakovigilanz-Safety-Datenbank
+
+*Planung, Datenmapping, Validierung, Verifizierung migrierter Fälle, EudraVigilance-Tests und Umstellung, von der ersten Auswirkungsanalyse bis zur Stilllegung des Altsystems*
+
+Schilling Vigilance White Paper Nr. 44, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp44-safety-database-migration_de.pdf`](de/2026-12_wp44-safety-database-migration_de.pdf) · Englische Originalfassung: [Migrating a Pharmacovigilance Safety Database](#wp44-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135413.svg)](https://doi.org/10.5281/zenodo.25135413)
+
+Die Safety-Datenbank zu ersetzen ist eines der riskantesten Projekte einer PV-Abteilung: Die Meldefristen laufen während der Umstellung weiter, und ein Migrationsfehler kann Jahre später als fehlender Fall auftauchen. PV-Daten müssen für die Zulassungsdauer plus mindestens 10 Jahre vollständig, abrufbar und rückverfolgbar bleiben; computergestützte Systeme müssen validiert und migrierte Daten auf unveränderten Wert und Bedeutung geprüft sein; ein neues E2B-Sendesystem muss vor der Produktion die EudraVigilance-Tests bestehen; und die PSMF muss das neue System beschreiben. Das Whitepaper liefert einen Plan in zehn Phasen, eine Mapping-Checkliste, einen risikobasierten Verifizierungsansatz, die EudraVigilance-Schritte, einen Umstellungsplan mit Notfallweg für Expressmeldungen, die Fragen der Inspektoren und einen Selbstcheck.
+
+**Schlagwörter:** Pharmakovigilanz · Safety-Datenbank · Datenmigration · Validierung computergestützter Systeme · EudraVigilance · EU-GMP-Anhang 11 · Datenintegrität · ICSR
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). Migration einer Pharmakovigilanz-Safety-Datenbank: Planung, Datenmapping, Validierung, Verifizierung migrierter Fälle, EudraVigilance-Tests und Umstellung, von der ersten Auswirkungsanalyse bis zur Stilllegung des Altsystems (Schilling Vigilance White Paper Nr. 44, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25135413
 ORCID: https://orcid.org/0009-0007-7827-3286
 ```
 

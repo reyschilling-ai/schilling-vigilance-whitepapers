@@ -248,3 +248,39 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25133384"
     description: "White Paper No. 38 (DE): KI in der Pharmakovigilanz: Was Behörden 2026 erwarten"
+  - type: doi
+    value: "10.5281/zenodo.25135391"
+    description: "White Paper No. 39 (EN): Causality Assessment in Pharmacovigilance"
+  - type: doi
+    value: "10.5281/zenodo.25135393"
+    description: "White Paper No. 39 (DE): Kausalitätsbewertung in der Pharmakovigilanz"
+  - type: doi
+    value: "10.5281/zenodo.25135395"
+    description: "White Paper No. 40 (EN): Reference Safety Information and the Annual Safety Report under the EU Clinical Trials Regulation"
+  - type: doi
+    value: "10.5281/zenodo.25135397"
+    description: "White Paper No. 40 (DE): Referenz-Sicherheitsinformation und jährlicher Sicherheitsbericht nach der EU-Verordnung über klinische Prüfungen"
+  - type: doi
+    value: "10.5281/zenodo.25135399"
+    description: "White Paper No. 41 (EN): MedDRA Coding in Pharmacovigilance"
+  - type: doi
+    value: "10.5281/zenodo.25135401"
+    description: "White Paper No. 41 (DE): MedDRA-Kodierung in der Pharmakovigilanz"
+  - type: doi
+    value: "10.5281/zenodo.25135403"
+    description: "White Paper No. 42 (EN): Data Protection in Pharmacovigilance"
+  - type: doi
+    value: "10.5281/zenodo.25135405"
+    description: "White Paper No. 42 (DE): Datenschutz in der Pharmakovigilanz"
+  - type: doi
+    value: "10.5281/zenodo.25135407"
+    description: "White Paper No. 43 (EN): Pharmacovigilance in Product Acquisitions and Marketing Authorisation Transfers"
+  - type: doi
+    value: "10.5281/zenodo.25135409"
+    description: "White Paper No. 43 (DE): Pharmakovigilanz bei Produktübernahmen und Übertragung der Zulassung"
+  - type: doi
+    value: "10.5281/zenodo.25135411"
+    description: "White Paper No. 44 (EN): Migrating a Pharmacovigilance Safety Database"
+  - type: doi
+    value: "10.5281/zenodo.25135413"
+    description: "White Paper No. 44 (DE): Migration einer Pharmakovigilanz-Safety-Datenbank"
