@@ -1,6 +1,6 @@
 # Zenodo Upload Guide
 
-Every PDF in this repository gets its **own Zenodo record and its own DOI**: 19 white papers × 2 languages = 44 uploads. Each block below holds the exact values for the Zenodo upload form (https://zenodo.org/uploads/new). Copy field by field.
+Every PDF in this repository gets its **own Zenodo record and its own DOI**: 19 white papers × 2 languages = 46 uploads. Each block below holds the exact values for the Zenodo upload form (https://zenodo.org/uploads/new). Copy field by field.
 
 ## Workflow
 
@@ -1144,5 +1144,55 @@ Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilanc
 ```
 
 Related work: `https://doi.org/10.5281/zenodo.25118177` · relation: *Is variant form of*
+
+---
+
+## White Paper 24: Setting the Risk in Risk-Based Pharmacovigilance Audits
+
+### English edition · `en/2026-12_wp24-risk-based-pv-audit-risk-assessment_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Setting the Risk in Risk-Based Pharmacovigilance Audits: A scoring method that turns the audit universe into frequency, scope, sample size and audit days, documented the way GVP Module IV and Article 13 of Implementing Regulation (EU) No 520/2012 expect
+Publication date:  2026-12-12
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Version 1.0
+Keywords:          pharmacovigilance audit; risk-based audit; GVP Module IV; audit programme; risk assessment; audit universe; sampling; Implementing Regulation (EU) 2025/1466
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Risk-based pharmacovigilance audit programmes depend on a documented risk assessment that explains why each area is audited when it is. GVP Module IV requires that assessment at strategic, tactical and operational level but leaves the method to the marketing authorisation holder. Since 12 February 2026, Article 13 of Implementing Regulation (EU) No 520/2012, as amended by Implementing Regulation (EU) 2025/1466, requires the audits to cover all pharmacovigilance activities for a defined period and every subcontracted third party to be audited taking into account the risk of the subcontracted activity. This white paper sets out a complete, auditable method: an audit universe built from the PSMF, the contract register and the system inventory; impact scored from 1 to 4 against fixed anchors; likelihood from six factors that follow the risk factors listed in GVP Module IV; a risk score from 1 to 16 with four bands; an adjustment for detectability, which GVP Module IV includes in its definition of risk; six mandatory rules; and the translation of each band into audit frequency, audit type, zero-deviation sample sizes and audit days. A worked example with twelve entries derives an annual programme. Three flowcharts, a twelve-question self-check and a six-week implementation plan complete the paper.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 24, Version 1.0). German edition: "Das Risiko in risikobasierten PV-Audits festlegen: Eine Bewertungsmethode, die das Audit-Universum in Häufigkeit, Umfang, Stichprobe und Audittage übersetzt, dokumentiert so, wie GVP-Modul IV und Art. 13 der Durchführungsverordnung (EU) Nr. 520/2012 es erwarten", https://doi.org/10.5281/zenodo.25119962
+```
+
+Related work: `https://doi.org/10.5281/zenodo.25119962` · relation: *Is original form of*
+
+### German edition · `de/2026-12_wp24-risk-based-pv-audit-risk-assessment_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Das Risiko in risikobasierten PV-Audits festlegen: Eine Bewertungsmethode, die das Audit-Universum in Häufigkeit, Umfang, Stichprobe und Audittage übersetzt, dokumentiert so, wie GVP-Modul IV und Art. 13 der Durchführungsverordnung (EU) Nr. 520/2012 es erwarten
+Publication date:  2026-12-12
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Version 1.0
+Keywords:          Pharmakovigilanz-Audit; risikobasiertes Audit; GVP-Modul IV; Auditprogramm; Risikobewertung; Audit-Universum; Stichprobe; Durchführungsverordnung (EU) 2025/1466
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Risikobasierte Pharmakovigilanz-Auditprogramme hängen an einer dokumentierten Risikobewertung, die erklärt, warum jeder Bereich dann auditiert wird, wann er auditiert wird. GVP-Modul IV verlangt diese Bewertung auf strategischer, taktischer und operativer Ebene, überlässt die Methode aber dem Zulassungsinhaber. Seit dem 12. Februar 2026 verlangt Art. 13 der Durchführungsverordnung (EU) Nr. 520/2012 in der durch die Durchführungsverordnung (EU) 2025/1466 geänderten Fassung, dass die Audits alle Pharmakovigilanz-Tätigkeiten in einem festgelegten Zeitraum abdecken und jeder beauftragte Dritte unter Berücksichtigung des Risikos der übertragenen Tätigkeit auditiert wird. Dieses Whitepaper beschreibt eine vollständige, prüfbare Methode: ein Audit-Universum aus PSMF, Vertragsregister und Systeminventar, eine Auswirkung von 1 bis 4 nach festen Ankern, eine Wahrscheinlichkeit aus sechs Faktoren nach den Risikofaktoren von GVP-Modul IV, einen Risikowert von 1 bis 16 mit vier Stufen, eine Anpassung um die Entdeckbarkeit, die GVP-Modul IV in seine Risikodefinition aufnimmt, sechs Pflichtregeln und die Übersetzung jeder Stufe in Audithäufigkeit, Auditart, Stichproben ohne zulässige Abweichung und Audittage. Ein Rechenbeispiel mit zwölf Einträgen leitet ein Jahresprogramm ab. Drei Flussdiagramme, ein Selbstcheck mit zwölf Fragen und ein Sechs-Wochen-Plan ergänzen das Whitepaper.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 24, Version 1.0). Deutsche Fassung der englischen Originalausgabe "Setting the Risk in Risk-Based Pharmacovigilance Audits: A scoring method that turns the audit universe into frequency, scope, sample size and audit days, documented the way GVP Module IV and Article 13 of Implementing Regulation (EU) No 520/2012 expect", https://doi.org/10.5281/zenodo.25119957; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.25119957` · relation: *Is variant form of*
 
 ---
