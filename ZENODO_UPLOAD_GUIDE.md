@@ -1,6 +1,6 @@
 # Zenodo Upload Guide
 
-Every PDF in this repository gets its **own Zenodo record and its own DOI**: 19 white papers × 2 languages = 46 uploads. Each block below holds the exact values for the Zenodo upload form (https://zenodo.org/uploads/new). Copy field by field.
+Every PDF in this repository gets its **own Zenodo record and its own DOI**: 19 white papers × 2 languages = 48 uploads. Each block below holds the exact values for the Zenodo upload form (https://zenodo.org/uploads/new). Copy field by field.
 
 ## Workflow
 
@@ -1194,5 +1194,55 @@ Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilanc
 ```
 
 Related work: `https://doi.org/10.5281/zenodo.25119957` · relation: *Is variant form of*
+
+---
+
+## White Paper 25: Archiving Pharmacovigilance Records
+
+### English edition · `en/2026-12_wp25-archiving-pharmacovigilance-records_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Archiving Pharmacovigilance Records: A practical guide in seven steps: what to keep and for how long, how to prepare, store and retrieve it, and how to destroy it lawfully under the GDPR
+Publication date:  2026-12-12
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Version 1.0
+Keywords:          pharmacovigilance; archiving; record management; retention periods; GVP Module I; PDF/A; GDPR; inspection readiness
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Article 12 of Implementing Regulation (EU) No 520/2012 requires marketing authorisation holders to run a record management system that keeps every pharmacovigilance document retrievable and makes the investigation of safety concerns, its timelines and the decisions taken traceable, for at least ten years after a marketing authorisation has ceased and at least five years after the pharmacovigilance system has been formally terminated. GVP Module I adds protection from destruction during the retention period and a written record management policy, while the GDPR limits how long identifiable personal data may be kept. This white paper is a practical guide in seven steps: deciding what goes into the archive and for how long, with a retention table that separates legal requirements from recommendations; assigning owners and closure criteria; preparing records so that they can be understood without their author, including source documents held by affiliates and partners, the reasons behind decisions and the metadata of AI-assisted cases; choosing durable formats such as validated PDF/A and handling scanning, substitute scanning and electronic signatures; storing, protecting and controlling access to paper and digital archives; managing archive service providers; and destroying records lawfully, including pseudonymisation, DIN 66399 shredding and deletion from backups. It closes with what inspectors look at, an outline for an archiving SOP and a twelve-question self-check.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 25, Version 1.0). German edition: "Archivierung von Pharmakovigilanz-Unterlagen: Eine Praxisanleitung in sieben Schritten: was wie lange aufbewahrt wird, wie man es vorbereitet, lagert und wiederfindet und wie man es DSGVO-konform vernichtet", https://doi.org/10.5281/zenodo.25121956
+```
+
+Related work: `https://doi.org/10.5281/zenodo.25121956` · relation: *Is original form of*
+
+### German edition · `de/2026-12_wp25-archiving-pharmacovigilance-records_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Archivierung von Pharmakovigilanz-Unterlagen: Eine Praxisanleitung in sieben Schritten: was wie lange aufbewahrt wird, wie man es vorbereitet, lagert und wiederfindet und wie man es DSGVO-konform vernichtet
+Publication date:  2026-12-12
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Version 1.0
+Keywords:          Pharmakovigilanz; Archivierung; Record Management; Aufbewahrungsfristen; GVP-Modul I; PDF/A; DSGVO; Inspektionsbereitschaft
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Art. 12 der Durchführungsverordnung (EU) Nr. 520/2012 verlangt von Zulassungsinhabern ein System zur Verwaltung der Aufzeichnungen, das jedes Pharmakovigilanz-Dokument abrufbar hält und die Untersuchung von Sicherheitsbedenken, ihre zeitliche Abfolge und die getroffenen Entscheidungen nachvollziehbar macht, mindestens zehn Jahre über das Ende einer Zulassung und mindestens fünf Jahre über die formelle Einstellung des Pharmakovigilanz-Systems hinaus. GVP-Modul I ergänzt den Schutz vor Vernichtung während der Aufbewahrungsfrist und eine schriftliche Record-Management-Policy, während die DSGVO begrenzt, wie lange identifizierbare personenbezogene Daten gespeichert werden dürfen. Dieses Whitepaper ist eine Praxisanleitung in sieben Schritten: festlegen, was wie lange ins Archiv kommt, mit einer Fristentabelle, die gesetzliche Pflichten und Empfehlungen trennt; Verantwortliche und Abschlusskriterien benennen; Unterlagen so vorbereiten, dass sie ohne ihren Verfasser verständlich sind, einschließlich Quelldokumenten bei Niederlassungen und Partnern, der Gründe für Entscheidungen und der Metadaten KI-gestützter Fälle; langlebige Formate wie validiertes PDF/A wählen und Scannen, ersetzendes Scannen und elektronische Signaturen handhaben; Papier- und Digitalarchive lagern, schützen und Zugriffe steuern; Archivdienstleister führen; und rechtmäßig vernichten, einschließlich Pseudonymisierung, Aktenvernichtung nach DIN 66399 und Löschung aus Backups. Am Ende stehen der Blick der Inspektion, eine Gliederung für die Archivierungs-SOP und ein Selbstcheck mit zwölf Fragen.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 25, Version 1.0). Deutsche Fassung der englischen Originalausgabe "Archiving Pharmacovigilance Records: A practical guide in seven steps: what to keep and for how long, how to prepare, store and retrieve it, and how to destroy it lawfully under the GDPR", https://doi.org/10.5281/zenodo.25121954; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.25121954` · relation: *Is variant form of*
 
 ---
