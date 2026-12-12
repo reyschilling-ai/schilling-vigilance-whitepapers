@@ -1,6 +1,6 @@
 # Zenodo Upload Guide
 
-Every PDF in this repository gets its **own Zenodo record and its own DOI**: 19 white papers × 2 languages = 98 uploads. Each block below holds the exact values for the Zenodo upload form (https://zenodo.org/uploads/new). Copy field by field.
+Every PDF in this repository gets its **own Zenodo record and its own DOI**: 19 white papers × 2 languages = 100 uploads. Each block below holds the exact values for the Zenodo upload form (https://zenodo.org/uploads/new). Copy field by field.
 
 ## Workflow
 
@@ -2494,5 +2494,55 @@ Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilanc
 ```
 
 Related work: `https://doi.org/10.5281/zenodo.25135834` · relation: *Is variant form of*
+
+---
+
+## White Paper 51: PRR and ROR in Signal Detection
+
+### English edition · `en/2026-12_wp51-prr-ror-signal-detection_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             PRR and ROR in Signal Detection: How EudraVigilance flags signals of disproportionate reporting, from the 2008 EMA guideline to today's ROR rules, with worked examples, thresholds and the limits of the numbers
+Publication date:  2026-12-12
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Version 1.0
+Keywords:          pharmacovigilance; signal detection; proportional reporting ratio; reporting odds ratio; disproportionality analysis; EudraVigilance; GVP Module IX; signal of disproportionate reporting
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+A signal of disproportionate reporting (SDR) is a statistical finding, not a signal and not proof of causality. This paper explains the two disproportionality measures used in EudraVigilance: the proportional reporting ratio (PRR) of the EMA Guideline on the use of statistical signal detection methods in the EudraVigilance data analysis system (EMEA/106464/2006 rev. 1, 2008) and the reporting odds ratio (ROR) used since 2016 (EMA/849944/2016, GVP Module IX Addendum I). It shows the 2x2 table, the formulas and a calculation by hand, the thresholds then and now (lower bound of the 95% confidence interval of the ROR above 1, at least 3 or 5 cases depending on additional monitoring, event on the IME list, separate rules for children and older people), five scenarios, the sensitivity and positive predictive value measured by EMA, common causes of false or missed SDRs and the review steps from SDR to validated signal under GVP Module IX Rev 2, with common weaknesses and a self-check.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 51, Version 1.0). German edition: "PRR und ROR in der Signaldetektion: Wie EudraVigilance Signale disproportionaler Meldungen erkennt, von der EMA-Leitlinie 2008 bis zu den heutigen ROR-Regeln, mit Rechenbeispielen, Schwellenwerten und den Grenzen der Zahlen", https://doi.org/10.5281/zenodo.25138384
+```
+
+Related work: `https://doi.org/10.5281/zenodo.25138384` · relation: *Is original form of*
+
+### German edition · `de/2026-12_wp51-prr-ror-signal-detection_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             PRR und ROR in der Signaldetektion: Wie EudraVigilance Signale disproportionaler Meldungen erkennt, von der EMA-Leitlinie 2008 bis zu den heutigen ROR-Regeln, mit Rechenbeispielen, Schwellenwerten und den Grenzen der Zahlen
+Publication date:  2026-12-12
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Version 1.0
+Keywords:          Pharmakovigilanz; Signaldetektion; Proportional Reporting Ratio; Reporting Odds Ratio; Disproportionalitätsanalyse; EudraVigilance; GVP-Modul IX; Signal disproportionaler Meldungen
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Ein Signal disproportionaler Meldungen (SDR) ist ein statistischer Befund, kein Signal und kein Beleg für Kausalität. Das Whitepaper erklärt die beiden Disproportionalitätsmaße in EudraVigilance: die Proportional Reporting Ratio (PRR) der EMA-Leitlinie zu statistischen Methoden der Signaldetektion im EudraVigilance-Datenanalysesystem (EMEA/106464/2006 rev. 1, 2008) und die seit 2016 genutzte Reporting Odds Ratio (ROR) (EMA/849944/2016, GVP-Modul IX Addendum I). Es zeigt die Vierfeldertafel, die Formeln und eine Rechnung von Hand, die Schwellen damals und heute (Untergrenze des 95%-Konfidenzintervalls der ROR über 1, mindestens 3 oder 5 Fälle je nach zusätzlicher Überwachung, Ereignis auf der IME-Liste, eigene Regeln für Kinder und Ältere), fünf Szenarien, die von der EMA gemessene Sensitivität und den positiven Vorhersagewert, häufige Ursachen falscher oder übersehener SDRs und die Prüfschritte vom SDR zum validierten Signal nach GVP-Modul IX Rev 2, mit häufigen Schwächen und einem Selbstcheck.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 51, Version 1.0). Deutsche Fassung der englischen Originalausgabe "PRR and ROR in Signal Detection: How EudraVigilance flags signals of disproportionate reporting, from the 2008 EMA guideline to today's ROR rules, with worked examples, thresholds and the limits of the numbers", https://doi.org/10.5281/zenodo.25138381; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.25138381` · relation: *Is variant form of*
 
 ---

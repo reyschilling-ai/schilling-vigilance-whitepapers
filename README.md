@@ -65,6 +65,7 @@ Website: [schilling-vigilance.com](https://schilling-vigilance.com) · ORCID: [0
 | 48 | [Pharmacovigilance for Biologicals and Biosimilars](en/2026-12_wp48-biologicals-biosimilars_en.pdf)<br><sub>German: [Pharmakovigilanz für Biologika und Biosimilars](de/2026-12_wp48-biologicals-biosimilars_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135826.svg)](https://doi.org/10.5281/zenodo.25135826)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135828.svg)](https://doi.org/10.5281/zenodo.25135828) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 49 | [Additional Monitoring and the Black Triangle](en/2026-12_wp49-additional-monitoring_en.pdf)<br><sub>German: [Zusätzliche Überwachung und das schwarze Dreieck](de/2026-12_wp49-additional-monitoring_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135830.svg)](https://doi.org/10.5281/zenodo.25135830)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135832.svg)](https://doi.org/10.5281/zenodo.25135832) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 50 | [Pharmacovigilance Training](en/2026-12_wp50-pv-training_en.pdf)<br><sub>German: [Pharmakovigilanz-Schulungen](de/2026-12_wp50-pv-training_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135834.svg)](https://doi.org/10.5281/zenodo.25135834)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135838.svg)](https://doi.org/10.5281/zenodo.25135838) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 51 | [PRR and ROR in Signal Detection](en/2026-12_wp51-prr-ror-signal-detection_en.pdf)<br><sub>German: [PRR und ROR in der Signaldetektion](de/2026-12_wp51-prr-ror-signal-detection_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25138381.svg)](https://doi.org/10.5281/zenodo.25138381)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25138384.svg)](https://doi.org/10.5281/zenodo.25138384) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 
 ## Abstracts and citations (English editions)
 
@@ -999,6 +1000,25 @@ Schilling, R. J. (2026). Pharmacovigilance Training: What the law requires, a ro
 ORCID: https://orcid.org/0009-0007-7827-3286
 ```
 
+<a id="wp51-en"></a>
+
+### 51. PRR and ROR in Signal Detection
+
+*How EudraVigilance flags signals of disproportionate reporting, from the 2008 EMA guideline to today's ROR rules, with worked examples, thresholds and the limits of the numbers*
+
+Schilling Vigilance White Paper No. 51, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp51-prr-ror-signal-detection_en.pdf`](en/2026-12_wp51-prr-ror-signal-detection_en.pdf) · German edition: [PRR und ROR in der Signaldetektion](#wp51-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25138381.svg)](https://doi.org/10.5281/zenodo.25138381)
+
+A signal of disproportionate reporting (SDR) is a statistical finding, not a signal and not proof of causality. This paper explains the two disproportionality measures used in EudraVigilance: the proportional reporting ratio (PRR) of the EMA Guideline on the use of statistical signal detection methods in the EudraVigilance data analysis system (EMEA/106464/2006 rev. 1, 2008) and the reporting odds ratio (ROR) used since 2016 (EMA/849944/2016, GVP Module IX Addendum I). It shows the 2x2 table, the formulas and a calculation by hand, the thresholds then and now (lower bound of the 95% confidence interval of the ROR above 1, at least 3 or 5 cases depending on additional monitoring, event on the IME list, separate rules for children and older people), five scenarios, the sensitivity and positive predictive value measured by EMA, common causes of false or missed SDRs and the review steps from SDR to validated signal under GVP Module IX Rev 2, with common weaknesses and a self-check.
+
+**Keywords:** pharmacovigilance · signal detection · proportional reporting ratio · reporting odds ratio · disproportionality analysis · EudraVigilance · GVP Module IX · signal of disproportionate reporting
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). PRR and ROR in Signal Detection: How EudraVigilance flags signals of disproportionate reporting, from the 2008 EMA guideline to today's ROR rules, with worked examples, thresholds and the limits of the numbers (Schilling Vigilance White Paper No. 51, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25138381
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
 ## License
 
 All white papers in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may share and adapt them for any purpose, provided you give appropriate credit.
@@ -1074,6 +1094,7 @@ Website: [schilling-vigilance.com](https://schilling-vigilance.com) · ORCID: [0
 | 48 | [Pharmakovigilanz für Biologika und Biosimilars](de/2026-12_wp48-biologicals-biosimilars_de.pdf)<br><sub>Englisch: [Pharmacovigilance for Biologicals and Biosimilars](en/2026-12_wp48-biologicals-biosimilars_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135828.svg)](https://doi.org/10.5281/zenodo.25135828)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135826.svg)](https://doi.org/10.5281/zenodo.25135826) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 49 | [Zusätzliche Überwachung und das schwarze Dreieck](de/2026-12_wp49-additional-monitoring_de.pdf)<br><sub>Englisch: [Additional Monitoring and the Black Triangle](en/2026-12_wp49-additional-monitoring_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135832.svg)](https://doi.org/10.5281/zenodo.25135832)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135830.svg)](https://doi.org/10.5281/zenodo.25135830) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 50 | [Pharmakovigilanz-Schulungen](de/2026-12_wp50-pv-training_de.pdf)<br><sub>Englisch: [Pharmacovigilance Training](en/2026-12_wp50-pv-training_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135838.svg)](https://doi.org/10.5281/zenodo.25135838)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135834.svg)](https://doi.org/10.5281/zenodo.25135834) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 51 | [PRR und ROR in der Signaldetektion](de/2026-12_wp51-prr-ror-signal-detection_de.pdf)<br><sub>Englisch: [PRR and ROR in Signal Detection](en/2026-12_wp51-prr-ror-signal-detection_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25138384.svg)](https://doi.org/10.5281/zenodo.25138384)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25138381.svg)](https://doi.org/10.5281/zenodo.25138381) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 
 ## Kurzfassungen und Zitierhinweise (deutsche Fassungen)
 
@@ -2005,6 +2026,25 @@ Schulungsnachweise gehören zu den ersten Unterlagen, die ein Inspektor anforder
 
 ```text
 Schilling, R. J. (2026). Pharmakovigilanz-Schulungen: Was das Recht verlangt, eine rollenbasierte Schulungsmatrix, Awareness-Schulung für Beschäftigte außerhalb der PV und wie man einem Inspektor zeigt, dass Schulung wirkt (Schilling Vigilance White Paper Nr. 50, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25135838
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp51-de"></a>
+
+### 51. PRR und ROR in der Signaldetektion
+
+*Wie EudraVigilance Signale disproportionaler Meldungen erkennt, von der EMA-Leitlinie 2008 bis zu den heutigen ROR-Regeln, mit Rechenbeispielen, Schwellenwerten und den Grenzen der Zahlen*
+
+Schilling Vigilance White Paper Nr. 51, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp51-prr-ror-signal-detection_de.pdf`](de/2026-12_wp51-prr-ror-signal-detection_de.pdf) · Englische Originalfassung: [PRR and ROR in Signal Detection](#wp51-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25138384.svg)](https://doi.org/10.5281/zenodo.25138384)
+
+Ein Signal disproportionaler Meldungen (SDR) ist ein statistischer Befund, kein Signal und kein Beleg für Kausalität. Das Whitepaper erklärt die beiden Disproportionalitätsmaße in EudraVigilance: die Proportional Reporting Ratio (PRR) der EMA-Leitlinie zu statistischen Methoden der Signaldetektion im EudraVigilance-Datenanalysesystem (EMEA/106464/2006 rev. 1, 2008) und die seit 2016 genutzte Reporting Odds Ratio (ROR) (EMA/849944/2016, GVP-Modul IX Addendum I). Es zeigt die Vierfeldertafel, die Formeln und eine Rechnung von Hand, die Schwellen damals und heute (Untergrenze des 95%-Konfidenzintervalls der ROR über 1, mindestens 3 oder 5 Fälle je nach zusätzlicher Überwachung, Ereignis auf der IME-Liste, eigene Regeln für Kinder und Ältere), fünf Szenarien, die von der EMA gemessene Sensitivität und den positiven Vorhersagewert, häufige Ursachen falscher oder übersehener SDRs und die Prüfschritte vom SDR zum validierten Signal nach GVP-Modul IX Rev 2, mit häufigen Schwächen und einem Selbstcheck.
+
+**Schlagwörter:** Pharmakovigilanz · Signaldetektion · Proportional Reporting Ratio · Reporting Odds Ratio · Disproportionalitätsanalyse · EudraVigilance · GVP-Modul IX · Signal disproportionaler Meldungen
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). PRR und ROR in der Signaldetektion: Wie EudraVigilance Signale disproportionaler Meldungen erkennt, von der EMA-Leitlinie 2008 bis zu den heutigen ROR-Regeln, mit Rechenbeispielen, Schwellenwerten und den Grenzen der Zahlen (Schilling Vigilance White Paper Nr. 51, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25138384
 ORCID: https://orcid.org/0009-0007-7827-3286
 ```
 
