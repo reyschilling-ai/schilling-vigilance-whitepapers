@@ -320,3 +320,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25135838"
     description: "White Paper No. 50 (DE): Pharmakovigilanz-Schulungen"
+  - type: doi
+    value: "10.5281/zenodo.25138381"
+    description: "White Paper No. 51 (EN): PRR and ROR in Signal Detection"
+  - type: doi
+    value: "10.5281/zenodo.25138384"
+    description: "White Paper No. 51 (DE): PRR und ROR in der Signaldetektion"
