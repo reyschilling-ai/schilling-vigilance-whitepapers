@@ -35,6 +35,9 @@ Website: [schilling-vigilance.com](https://schilling-vigilance.com) · ORCID: [0
 | 18 | [SDEA & Subcontractor Oversight in Practice](en/2026-12_wp18-sdea-subcontractor-oversight_en.pdf)<br><sub>German: [SDEA- und Unterauftragnehmer-Steuerung in der Praxis](de/2026-12_wp18-sdea-subcontractor-oversight_de.pdf)</sub> | EN / DE | 2026-12-06 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25089730.svg)](https://doi.org/10.5281/zenodo.25089730)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25089732.svg)](https://doi.org/10.5281/zenodo.25089732) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 19 | [Partner Oversight & PV System Integration at Scale](en/2026-12_wp19-partner-oversight-at-scale_en.pdf)<br><sub>German: [Partnersteuerung & Integration ins PV-System im großen Maßstab](de/2026-12_wp19-partner-oversight-at-scale_de.pdf)</sub> | EN / DE | 2026-12-06 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25089734.svg)](https://doi.org/10.5281/zenodo.25089734)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25089736.svg)](https://doi.org/10.5281/zenodo.25089736) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 20 | [AI Literacy in Pharmacovigilance](en/2026-12_wp20-ai-literacy-pv_en.pdf)<br><sub>German: [KI-Kompetenz in der Pharmakovigilanz](de/2026-12_wp20-ai-literacy-pv_de.pdf)</sub> | EN / DE | 2026-12-07 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25089738.svg)](https://doi.org/10.5281/zenodo.25089738)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25089743.svg)](https://doi.org/10.5281/zenodo.25089743) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 21 | [The EU QPPV in Practice](en/2026-12_wp21-eu-qppv-in-practice_en.pdf)<br><sub>German: [Die EU-QPPV in der Praxis](de/2026-12_wp21-eu-qppv-in-practice_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_ID_2026-12_wp21-eu-qppv-in-practice_en.svg)](https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp21-eu-qppv-in-practice_en)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_ID_2026-12_wp21-eu-qppv-in-practice_de.svg)](https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp21-eu-qppv-in-practice_de) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 22 | [Pharmacovigilance Inspections under GVP Module III Rev. 2](en/2026-12_wp22-gvp-module-iii-rev2-inspections_en.pdf)<br><sub>German: [PV-Inspektionen nach GVP-Modul III Rev. 2](de/2026-12_wp22-gvp-module-iii-rev2-inspections_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_ID_2026-12_wp22-gvp-module-iii-rev2-inspections_en.svg)](https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp22-gvp-module-iii-rev2-inspections_en)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_ID_2026-12_wp22-gvp-module-iii-rev2-inspections_de.svg)](https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp22-gvp-module-iii-rev2-inspections_de) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 23 | [Monitoring EudraVigilance as a Marketing Authorisation Holder](en/2026-12_wp23-eudravigilance-monitoring-mahs_en.pdf)<br><sub>German: [EudraVigilance-Monitoring durch Zulassungsinhaber](de/2026-12_wp23-eudravigilance-monitoring-mahs_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_ID_2026-12_wp23-eudravigilance-monitoring-mahs_en.svg)](https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp23-eudravigilance-monitoring-mahs_en)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_ID_2026-12_wp23-eudravigilance-monitoring-mahs_de.svg)](https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp23-eudravigilance-monitoring-mahs_de) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 
 ## Abstracts and citations (English editions)
 
@@ -399,6 +402,63 @@ Schilling, R. J. (2026). AI Literacy in Pharmacovigilance: Operationalising EU A
 ORCID: https://orcid.org/0009-0007-7827-3286
 ```
 
+<a id="wp21-en"></a>
+
+### 21. The EU QPPV in Practice
+
+*Responsibilities, qualifications, deputy arrangements and the authority an inspector expects to see*
+
+Schilling Vigilance White Paper No. 21, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp21-eu-qppv-in-practice_en.pdf`](en/2026-12_wp21-eu-qppv-in-practice_en.pdf) · German edition: [Die EU-QPPV in der Praxis](#wp21-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_ID_2026-12_wp21-eu-qppv-in-practice_en.svg)](https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp21-eu-qppv-in-practice_en)
+
+Every marketing authorisation holder in the EU/EEA must have a qualified person responsible for pharmacovigilance (QPPV) permanently and continuously at its disposal. Inspectors test less the QPPV's CV than the system around the person: authority to influence the pharmacovigilance system, access to the PSMF and safety data, a working deputy and 24-hour arrangement, and an evidence trail of oversight. This white paper sets out the legal basis in Directive 2001/83/EC, Regulation (EC) No 726/2004 and Implementing Regulation (EU) No 520/2012 as amended by Implementing Regulation (EU) 2025/1466, pairs each QPPV responsibility in GVP Module I with the evidence inspectors ask for, and covers qualification and medical support, five tests of sufficient authority, the back-up procedure, outsourced QPPVs and national roles such as the German Stufenplanbeauftragter. It closes with a twelve-question self-check and a 90-day plan for a new QPPV or deputy.
+
+**Keywords:** QPPV · qualified person responsible for pharmacovigilance · deputy QPPV · GVP Module I · PSMF · inspection readiness · Implementing Regulation (EU) 2025/1466 · pharmacovigilance
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). The EU QPPV in Practice: Responsibilities, qualifications, deputy arrangements and the authority an inspector expects to see (Schilling Vigilance White Paper No. 21, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp21-eu-qppv-in-practice_en
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp22-en"></a>
+
+### 22. Pharmacovigilance Inspections under GVP Module III Rev. 2
+
+*What changed in September 2026, how inspectors choose and prepare, and what an MAH must be able to show at short notice*
+
+Schilling Vigilance White Paper No. 22, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp22-gvp-module-iii-rev2-inspections_en.pdf`](en/2026-12_wp22-gvp-module-iii-rev2-inspections_en.pdf) · German edition: [PV-Inspektionen nach GVP-Modul III Rev. 2](#wp22-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_ID_2026-12_wp22-gvp-module-iii-rev2-inspections_en.svg)](https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp22-gvp-module-iii-rev2-inspections_en)
+
+GVP Module III Rev. 2 on pharmacovigilance inspections has applied since 10 September 2026. Three changes matter for marketing authorisation holders: subcontracted third parties and their subcontractors can be inspected even without an inspection clause, reflecting Articles 6(3) and 13(1a) of Implementing Regulation (EU) No 520/2012 as amended by Implementing Regulation (EU) 2025/1466; the routine inspection cycle for centrally authorised products is set at four years from the first authorisation, adjusted by risk; and remote inspections and the timing of document provision are clarified. This white paper explains the revision, the inspection types and the risk factors authorities use for planning, translates the MAH's obligations into evidence and owners, summarises the grading of findings, CAPA, follow-up and regulatory action, and proposes a lean, year-round readiness programme with a twelve-question self-check and a 60-day plan.
+
+**Keywords:** pharmacovigilance inspection · GVP Module III · inspection readiness · subcontractors · PSMF · CAPA · remote inspection · Implementing Regulation (EU) 2025/1466
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). Pharmacovigilance Inspections under GVP Module III Rev. 2: What changed in September 2026, how inspectors choose and prepare, and what an MAH must be able to show at short notice (Schilling Vigilance White Paper No. 22, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp22-gvp-module-iii-rev2-inspections_en
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp23-en"></a>
+
+### 23. Monitoring EudraVigilance as a Marketing Authorisation Holder
+
+*Signal management after Implementing Regulation (EU) 2025/1466 and GVP Module IX Rev. 2: risk-based frequency, documented rationale and the routes that replaced the standalone signal notification*
+
+Schilling Vigilance White Paper No. 23, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp23-eudravigilance-monitoring-mahs_en.pdf`](en/2026-12_wp23-eudravigilance-monitoring-mahs_en.pdf) · German edition: [EudraVigilance-Monitoring durch Zulassungsinhaber](#wp23-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_ID_2026-12_wp23-eudravigilance-monitoring-mahs_en.svg)](https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp23-eudravigilance-monitoring-mahs_en)
+
+Implementing Regulation (EU) 2025/1466 ended the EudraVigilance signal detection pilot for marketing authorisation holders. Since 12 August 2025, every MAH with a product authorised in the EEA must monitor EudraVigilance data and use it together with its other data sources, and the standalone signal notification has been abolished. GVP Module IX Rev. 2, effective since 26 November 2026, describes how. This white paper sets out the timeline and the amended Articles 18 to 21 of Implementing Regulation (EU) No 520/2012, the access levels to EudraVigilance data, two models for using the data in signal detection, validation and evaluation, a tiered, documented approach to a risk-proportionate monitoring frequency, the communication routes for validated signals (emerging safety issue, variation and PSUR) with their timelines, the documents to update and the questions inspectors are likely to ask. It closes with a twelve-question self-check and a 90-day plan.
+
+**Keywords:** EudraVigilance · signal management · GVP Module IX · EVDAS · PSUR · emerging safety issue · Implementing Regulation (EU) 2025/1466 · pharmacovigilance
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). Monitoring EudraVigilance as a Marketing Authorisation Holder: Signal management after Implementing Regulation (EU) 2025/1466 and GVP Module IX Rev. 2: risk-based frequency, documented rationale and the routes that replaced the standalone signal notification (Schilling Vigilance White Paper No. 23, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp23-eudravigilance-monitoring-mahs_en
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
 ## License
 
 All white papers in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may share and adapt them for any purpose, provided you give appropriate credit.
@@ -444,6 +504,9 @@ Website: [schilling-vigilance.com](https://schilling-vigilance.com) · ORCID: [0
 | 18 | [SDEA- und Unterauftragnehmer-Steuerung in der Praxis](de/2026-12_wp18-sdea-subcontractor-oversight_de.pdf)<br><sub>Englisch: [SDEA & Subcontractor Oversight in Practice](en/2026-12_wp18-sdea-subcontractor-oversight_en.pdf)</sub> | EN / DE | 2026-12-06 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25089732.svg)](https://doi.org/10.5281/zenodo.25089732)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25089730.svg)](https://doi.org/10.5281/zenodo.25089730) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 19 | [Partnersteuerung & Integration ins PV-System im großen Maßstab](de/2026-12_wp19-partner-oversight-at-scale_de.pdf)<br><sub>Englisch: [Partner Oversight & PV System Integration at Scale](en/2026-12_wp19-partner-oversight-at-scale_en.pdf)</sub> | EN / DE | 2026-12-06 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25089736.svg)](https://doi.org/10.5281/zenodo.25089736)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25089734.svg)](https://doi.org/10.5281/zenodo.25089734) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 20 | [KI-Kompetenz in der Pharmakovigilanz](de/2026-12_wp20-ai-literacy-pv_de.pdf)<br><sub>Englisch: [AI Literacy in Pharmacovigilance](en/2026-12_wp20-ai-literacy-pv_en.pdf)</sub> | EN / DE | 2026-12-07 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25089743.svg)](https://doi.org/10.5281/zenodo.25089743)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25089738.svg)](https://doi.org/10.5281/zenodo.25089738) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 21 | [Die EU-QPPV in der Praxis](de/2026-12_wp21-eu-qppv-in-practice_de.pdf)<br><sub>Englisch: [The EU QPPV in Practice](en/2026-12_wp21-eu-qppv-in-practice_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_ID_2026-12_wp21-eu-qppv-in-practice_de.svg)](https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp21-eu-qppv-in-practice_de)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_ID_2026-12_wp21-eu-qppv-in-practice_en.svg)](https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp21-eu-qppv-in-practice_en) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 22 | [PV-Inspektionen nach GVP-Modul III Rev. 2](de/2026-12_wp22-gvp-module-iii-rev2-inspections_de.pdf)<br><sub>Englisch: [Pharmacovigilance Inspections under GVP Module III Rev. 2](en/2026-12_wp22-gvp-module-iii-rev2-inspections_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_ID_2026-12_wp22-gvp-module-iii-rev2-inspections_de.svg)](https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp22-gvp-module-iii-rev2-inspections_de)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_ID_2026-12_wp22-gvp-module-iii-rev2-inspections_en.svg)](https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp22-gvp-module-iii-rev2-inspections_en) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 23 | [EudraVigilance-Monitoring durch Zulassungsinhaber](de/2026-12_wp23-eudravigilance-monitoring-mahs_de.pdf)<br><sub>Englisch: [Monitoring EudraVigilance as a Marketing Authorisation Holder](en/2026-12_wp23-eudravigilance-monitoring-mahs_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_ID_2026-12_wp23-eudravigilance-monitoring-mahs_de.svg)](https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp23-eudravigilance-monitoring-mahs_de)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_ID_2026-12_wp23-eudravigilance-monitoring-mahs_en.svg)](https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp23-eudravigilance-monitoring-mahs_en) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 
 ## Kurzfassungen und Zitierhinweise (deutsche Fassungen)
 
@@ -805,6 +868,63 @@ Maschinelles Lernen, Verarbeitung natürlicher Sprache und große Sprachmodelle 
 
 ```text
 Schilling, R. J. (2026). KI-Kompetenz in der Pharmakovigilanz: Artikel 4 der EU-KI-Verordnung und GxP-Schulungspflichten umsetzen: aufgabenbezogene Kompetenzprüfung, Schutzmechanismen der menschlichen Aufsicht und inspektionsfeste Nachweise (Schilling Vigilance White Paper Nr. 20, Version 1.4). Schilling Vigilance. https://doi.org/10.5281/zenodo.25089743
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp21-de"></a>
+
+### 21. Die EU-QPPV in der Praxis
+
+*Aufgaben, Qualifikation, Stellvertretung und die Befugnisse, die eine Inspektion sehen will*
+
+Schilling Vigilance White Paper Nr. 21, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp21-eu-qppv-in-practice_de.pdf`](de/2026-12_wp21-eu-qppv-in-practice_de.pdf) · Englische Originalfassung: [The EU QPPV in Practice](#wp21-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_ID_2026-12_wp21-eu-qppv-in-practice_de.svg)](https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp21-eu-qppv-in-practice_de)
+
+Jeder Zulassungsinhaber in EU/EWR muss ständig und ununterbrochen über eine für die Pharmakovigilanz verantwortliche qualifizierte Person (QPPV) verfügen. Inspektoren prüfen weniger den Lebenslauf der QPPV als das System um die Person: Befugnisse, das Pharmakovigilanz-System zu beeinflussen, Zugriff auf PSMF und Sicherheitsdaten, eine funktionierende Stellvertretung und 24-Stunden-Erreichbarkeit sowie nachweisbare Aufsicht. Dieses Whitepaper erläutert die Rechtsgrundlage in der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 726/2004 und der Durchführungsverordnung (EU) Nr. 520/2012 in der durch die DVO (EU) 2025/1466 geänderten Fassung, ordnet jeder QPPV-Aufgabe aus GVP-Modul I den Nachweis zu, nach dem Inspektoren fragen, und behandelt Qualifikation und medizinische Unterstützung, fünf Tests für ausreichende Befugnisse, das Vertretungsverfahren, ausgelagerte QPPVs und nationale Rollen wie den Stufenplanbeauftragten. Den Abschluss bilden ein Selbstcheck mit zwölf Fragen und ein 90-Tage-Plan für eine neue QPPV oder Stellvertretung.
+
+**Schlagwörter:** QPPV · für die Pharmakovigilanz verantwortliche Person · stellvertretende QPPV · GVP-Modul I · PSMF · Inspektionsbereitschaft · DVO (EU) 2025/1466 · Pharmakovigilanz
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). Die EU-QPPV in der Praxis: Aufgaben, Qualifikation, Stellvertretung und die Befugnisse, die eine Inspektion sehen will (Schilling Vigilance White Paper Nr. 21, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp21-eu-qppv-in-practice_de
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp22-de"></a>
+
+### 22. PV-Inspektionen nach GVP-Modul III Rev. 2
+
+*Was sich im September 2026 geändert hat, wie Inspektoren auswählen und vorbereiten und was ein Zulassungsinhaber kurzfristig zeigen können muss*
+
+Schilling Vigilance White Paper Nr. 22, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp22-gvp-module-iii-rev2-inspections_de.pdf`](de/2026-12_wp22-gvp-module-iii-rev2-inspections_de.pdf) · Englische Originalfassung: [Pharmacovigilance Inspections under GVP Module III Rev. 2](#wp22-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_ID_2026-12_wp22-gvp-module-iii-rev2-inspections_de.svg)](https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp22-gvp-module-iii-rev2-inspections_de)
+
+GVP-Modul III Rev. 2 zu Pharmakovigilanz-Inspektionen gilt seit dem 10. September 2026. Für Zulassungsinhaber zählen drei Änderungen: Unterbeauftragte Dritte und deren Unterauftragnehmer können auch ohne Inspektionsklausel inspiziert werden, entsprechend Art. 6 Abs. 3 und Art. 13 Abs. 1a der Durchführungsverordnung (EU) Nr. 520/2012 in der durch die DVO (EU) 2025/1466 geänderten Fassung; der Routinezyklus für zentral zugelassene Arzneimittel ist auf vier Jahre ab der ersten Zulassung festgelegt, risikobasiert angepasst; und Ferninspektionen sowie der Zeitpunkt der Dokumentenbereitstellung sind präzisiert. Dieses Whitepaper erläutert die Revision, die Inspektionsarten und die Risikofaktoren der behördlichen Planung, übersetzt die Pflichten des Zulassungsinhabers in Nachweise und Zuständigkeiten, fasst Einstufung von Befunden, CAPA, Nachverfolgung und regulatorische Maßnahmen zusammen und schlägt ein schlankes, ganzjähriges Bereitschaftsprogramm mit einem Selbstcheck mit zwölf Fragen und einem 60-Tage-Plan vor.
+
+**Schlagwörter:** Pharmakovigilanz-Inspektion · GVP-Modul III · Inspektionsbereitschaft · Unterauftragnehmer · PSMF · CAPA · Ferninspektion · DVO (EU) 2025/1466
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). PV-Inspektionen nach GVP-Modul III Rev. 2: Was sich im September 2026 geändert hat, wie Inspektoren auswählen und vorbereiten und was ein Zulassungsinhaber kurzfristig zeigen können muss (Schilling Vigilance White Paper Nr. 22, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp22-gvp-module-iii-rev2-inspections_de
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp23-de"></a>
+
+### 23. EudraVigilance-Monitoring durch Zulassungsinhaber
+
+*Signalmanagement nach der DVO (EU) 2025/1466 und GVP-Modul IX Rev. 2: risikobasierte Häufigkeit, dokumentierte Begründung und die Wege, die die eigenständige Signalmeldung ersetzt haben*
+
+Schilling Vigilance White Paper Nr. 23, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp23-eudravigilance-monitoring-mahs_de.pdf`](de/2026-12_wp23-eudravigilance-monitoring-mahs_de.pdf) · Englische Originalfassung: [Monitoring EudraVigilance as a Marketing Authorisation Holder](#wp23-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PENDING_ID_2026-12_wp23-eudravigilance-monitoring-mahs_de.svg)](https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp23-eudravigilance-monitoring-mahs_de)
+
+Die Durchführungsverordnung (EU) 2025/1466 hat das Pilotprojekt zur Signalerkennung in EudraVigilance durch Zulassungsinhaber beendet. Seit dem 12. August 2025 muss jeder Zulassungsinhaber mit einem im EWR zugelassenen Arzneimittel EudraVigilance-Daten überwachen und zusammen mit seinen anderen Datenquellen nutzen, und die eigenständige Signalmeldung ist entfallen. GVP-Modul IX Rev. 2, in Kraft seit dem 26. November 2026, beschreibt das Wie. Dieses Whitepaper erläutert den Zeitablauf und die geänderten Art. 18 bis 21 der Durchführungsverordnung (EU) Nr. 520/2012, die Zugriffsstufen auf EudraVigilance-Daten, zwei Modelle für deren Nutzung bei Signalerkennung, -validierung und -bewertung, ein gestuftes, dokumentiertes Vorgehen für eine risikogerechte Überwachungshäufigkeit, die Kommunikationswege für validierte Signale (Emerging Safety Issue, Änderungsanzeige und PSUR) mit ihren Fristen, die zu ändernden Dokumente und die zu erwartenden Fragen von Inspektoren. Den Abschluss bilden ein Selbstcheck mit zwölf Fragen und ein 90-Tage-Plan.
+
+**Schlagwörter:** EudraVigilance · Signalmanagement · GVP-Modul IX · EVDAS · PSUR · Emerging Safety Issue · DVO (EU) 2025/1466 · Pharmakovigilanz
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). EudraVigilance-Monitoring durch Zulassungsinhaber: Signalmanagement nach der DVO (EU) 2025/1466 und GVP-Modul IX Rev. 2: risikobasierte Häufigkeit, dokumentierte Begründung und die Wege, die die eigenständige Signalmeldung ersetzt haben (Schilling Vigilance White Paper Nr. 23, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.PENDING_ID_2026-12_wp23-eudravigilance-monitoring-mahs_de
 ORCID: https://orcid.org/0009-0007-7827-3286
 ```
 
