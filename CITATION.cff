@@ -164,3 +164,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25119962"
     description: "White Paper No. 24 (DE): Das Risiko in risikobasierten PV-Audits festlegen"
+  - type: doi
+    value: "10.5281/zenodo.25121954"
+    description: "White Paper No. 25 (EN): Archiving Pharmacovigilance Records"
+  - type: doi
+    value: "10.5281/zenodo.25121956"
+    description: "White Paper No. 25 (DE): Archivierung von Pharmakovigilanz-Unterlagen"

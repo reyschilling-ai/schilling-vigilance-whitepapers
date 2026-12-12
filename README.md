@@ -39,6 +39,7 @@ Website: [schilling-vigilance.com](https://schilling-vigilance.com) · ORCID: [0
 | 22 | [Pharmacovigilance Inspections under GVP Module III Rev. 2](en/2026-12_wp22-gvp-module-iii-rev2-inspections_en.pdf)<br><sub>German: [PV-Inspektionen nach GVP-Modul III Rev. 2](de/2026-12_wp22-gvp-module-iii-rev2-inspections_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25118171.svg)](https://doi.org/10.5281/zenodo.25118171)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25118173.svg)](https://doi.org/10.5281/zenodo.25118173) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 23 | [Monitoring EudraVigilance as a Marketing Authorisation Holder](en/2026-12_wp23-eudravigilance-monitoring-mahs_en.pdf)<br><sub>German: [EudraVigilance-Monitoring durch Zulassungsinhaber](de/2026-12_wp23-eudravigilance-monitoring-mahs_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25118177.svg)](https://doi.org/10.5281/zenodo.25118177)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25118179.svg)](https://doi.org/10.5281/zenodo.25118179) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 24 | [Setting the Risk in Risk-Based Pharmacovigilance Audits](en/2026-12_wp24-risk-based-pv-audit-risk-assessment_en.pdf)<br><sub>German: [Das Risiko in risikobasierten PV-Audits festlegen](de/2026-12_wp24-risk-based-pv-audit-risk-assessment_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25119957.svg)](https://doi.org/10.5281/zenodo.25119957)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25119962.svg)](https://doi.org/10.5281/zenodo.25119962) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 25 | [Archiving Pharmacovigilance Records](en/2026-12_wp25-archiving-pharmacovigilance-records_en.pdf)<br><sub>German: [Archivierung von Pharmakovigilanz-Unterlagen](de/2026-12_wp25-archiving-pharmacovigilance-records_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25121954.svg)](https://doi.org/10.5281/zenodo.25121954)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25121956.svg)](https://doi.org/10.5281/zenodo.25121956) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 
 ## Abstracts and citations (English editions)
 
@@ -479,6 +480,25 @@ Schilling, R. J. (2026). Setting the Risk in Risk-Based Pharmacovigilance Audits
 ORCID: https://orcid.org/0009-0007-7827-3286
 ```
 
+<a id="wp25-en"></a>
+
+### 25. Archiving Pharmacovigilance Records
+
+*A practical guide in seven steps: what to keep and for how long, how to prepare, store and retrieve it, and how to destroy it lawfully under the GDPR*
+
+Schilling Vigilance White Paper No. 25, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp25-archiving-pharmacovigilance-records_en.pdf`](en/2026-12_wp25-archiving-pharmacovigilance-records_en.pdf) · German edition: [Archivierung von Pharmakovigilanz-Unterlagen](#wp25-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25121954.svg)](https://doi.org/10.5281/zenodo.25121954)
+
+Article 12 of Implementing Regulation (EU) No 520/2012 requires marketing authorisation holders to run a record management system that keeps every pharmacovigilance document retrievable and makes the investigation of safety concerns, its timelines and the decisions taken traceable, for at least ten years after a marketing authorisation has ceased and at least five years after the pharmacovigilance system has been formally terminated. GVP Module I adds protection from destruction during the retention period and a written record management policy, while the GDPR limits how long identifiable personal data may be kept. This white paper is a practical guide in seven steps: deciding what goes into the archive and for how long, with a retention table that separates legal requirements from recommendations; assigning owners and closure criteria; preparing records so that they can be understood without their author, including source documents held by affiliates and partners, the reasons behind decisions and the metadata of AI-assisted cases; choosing durable formats such as validated PDF/A and handling scanning, substitute scanning and electronic signatures; storing, protecting and controlling access to paper and digital archives; managing archive service providers; and destroying records lawfully, including pseudonymisation, DIN 66399 shredding and deletion from backups. It closes with what inspectors look at, an outline for an archiving SOP and a twelve-question self-check.
+
+**Keywords:** pharmacovigilance · archiving · record management · retention periods · GVP Module I · PDF/A · GDPR · inspection readiness
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). Archiving Pharmacovigilance Records: A practical guide in seven steps: what to keep and for how long, how to prepare, store and retrieve it, and how to destroy it lawfully under the GDPR (Schilling Vigilance White Paper No. 25, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25121954
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
 ## License
 
 All white papers in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may share and adapt them for any purpose, provided you give appropriate credit.
@@ -528,6 +548,7 @@ Website: [schilling-vigilance.com](https://schilling-vigilance.com) · ORCID: [0
 | 22 | [PV-Inspektionen nach GVP-Modul III Rev. 2](de/2026-12_wp22-gvp-module-iii-rev2-inspections_de.pdf)<br><sub>Englisch: [Pharmacovigilance Inspections under GVP Module III Rev. 2](en/2026-12_wp22-gvp-module-iii-rev2-inspections_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25118173.svg)](https://doi.org/10.5281/zenodo.25118173)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25118171.svg)](https://doi.org/10.5281/zenodo.25118171) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 23 | [EudraVigilance-Monitoring durch Zulassungsinhaber](de/2026-12_wp23-eudravigilance-monitoring-mahs_de.pdf)<br><sub>Englisch: [Monitoring EudraVigilance as a Marketing Authorisation Holder](en/2026-12_wp23-eudravigilance-monitoring-mahs_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25118179.svg)](https://doi.org/10.5281/zenodo.25118179)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25118177.svg)](https://doi.org/10.5281/zenodo.25118177) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 24 | [Das Risiko in risikobasierten PV-Audits festlegen](de/2026-12_wp24-risk-based-pv-audit-risk-assessment_de.pdf)<br><sub>Englisch: [Setting the Risk in Risk-Based Pharmacovigilance Audits](en/2026-12_wp24-risk-based-pv-audit-risk-assessment_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25119962.svg)](https://doi.org/10.5281/zenodo.25119962)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25119957.svg)](https://doi.org/10.5281/zenodo.25119957) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 25 | [Archivierung von Pharmakovigilanz-Unterlagen](de/2026-12_wp25-archiving-pharmacovigilance-records_de.pdf)<br><sub>Englisch: [Archiving Pharmacovigilance Records](en/2026-12_wp25-archiving-pharmacovigilance-records_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25121956.svg)](https://doi.org/10.5281/zenodo.25121956)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25121954.svg)](https://doi.org/10.5281/zenodo.25121954) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 
 ## Kurzfassungen und Zitierhinweise (deutsche Fassungen)
 
@@ -965,6 +986,25 @@ Risikobasierte Pharmakovigilanz-Auditprogramme hängen an einer dokumentierten R
 
 ```text
 Schilling, R. J. (2026). Das Risiko in risikobasierten PV-Audits festlegen: Eine Bewertungsmethode, die das Audit-Universum in Häufigkeit, Umfang, Stichprobe und Audittage übersetzt, dokumentiert so, wie GVP-Modul IV und Art. 13 der Durchführungsverordnung (EU) Nr. 520/2012 es erwarten (Schilling Vigilance White Paper Nr. 24, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25119962
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp25-de"></a>
+
+### 25. Archivierung von Pharmakovigilanz-Unterlagen
+
+*Eine Praxisanleitung in sieben Schritten: was wie lange aufbewahrt wird, wie man es vorbereitet, lagert und wiederfindet und wie man es DSGVO-konform vernichtet*
+
+Schilling Vigilance White Paper Nr. 25, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp25-archiving-pharmacovigilance-records_de.pdf`](de/2026-12_wp25-archiving-pharmacovigilance-records_de.pdf) · Englische Originalfassung: [Archiving Pharmacovigilance Records](#wp25-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25121956.svg)](https://doi.org/10.5281/zenodo.25121956)
+
+Art. 12 der Durchführungsverordnung (EU) Nr. 520/2012 verlangt von Zulassungsinhabern ein System zur Verwaltung der Aufzeichnungen, das jedes Pharmakovigilanz-Dokument abrufbar hält und die Untersuchung von Sicherheitsbedenken, ihre zeitliche Abfolge und die getroffenen Entscheidungen nachvollziehbar macht, mindestens zehn Jahre über das Ende einer Zulassung und mindestens fünf Jahre über die formelle Einstellung des Pharmakovigilanz-Systems hinaus. GVP-Modul I ergänzt den Schutz vor Vernichtung während der Aufbewahrungsfrist und eine schriftliche Record-Management-Policy, während die DSGVO begrenzt, wie lange identifizierbare personenbezogene Daten gespeichert werden dürfen. Dieses Whitepaper ist eine Praxisanleitung in sieben Schritten: festlegen, was wie lange ins Archiv kommt, mit einer Fristentabelle, die gesetzliche Pflichten und Empfehlungen trennt; Verantwortliche und Abschlusskriterien benennen; Unterlagen so vorbereiten, dass sie ohne ihren Verfasser verständlich sind, einschließlich Quelldokumenten bei Niederlassungen und Partnern, der Gründe für Entscheidungen und der Metadaten KI-gestützter Fälle; langlebige Formate wie validiertes PDF/A wählen und Scannen, ersetzendes Scannen und elektronische Signaturen handhaben; Papier- und Digitalarchive lagern, schützen und Zugriffe steuern; Archivdienstleister führen; und rechtmäßig vernichten, einschließlich Pseudonymisierung, Aktenvernichtung nach DIN 66399 und Löschung aus Backups. Am Ende stehen der Blick der Inspektion, eine Gliederung für die Archivierungs-SOP und ein Selbstcheck mit zwölf Fragen.
+
+**Schlagwörter:** Pharmakovigilanz · Archivierung · Record Management · Aufbewahrungsfristen · GVP-Modul I · PDF/A · DSGVO · Inspektionsbereitschaft
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). Archivierung von Pharmakovigilanz-Unterlagen: Eine Praxisanleitung in sieben Schritten: was wie lange aufbewahrt wird, wie man es vorbereitet, lagert und wiederfindet und wie man es DSGVO-konform vernichtet (Schilling Vigilance White Paper Nr. 25, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25121956
 ORCID: https://orcid.org/0009-0007-7827-3286
 ```
 
