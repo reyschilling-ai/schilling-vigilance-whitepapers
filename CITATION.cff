@@ -140,3 +140,21 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25089743"
     description: "White Paper No. 20 (DE): KI-Kompetenz in der Pharmakovigilanz"
+  - type: doi
+    value: "10.5281/zenodo.25118151"
+    description: "White Paper No. 21 (EN): The EU QPPV in Practice"
+  - type: doi
+    value: "10.5281/zenodo.25118168"
+    description: "White Paper No. 21 (DE): Die EU-QPPV in der Praxis"
+  - type: doi
+    value: "10.5281/zenodo.25118171"
+    description: "White Paper No. 22 (EN): Pharmacovigilance Inspections under GVP Module III Rev. 2"
+  - type: doi
+    value: "10.5281/zenodo.25118173"
+    description: "White Paper No. 22 (DE): PV-Inspektionen nach GVP-Modul III Rev. 2"
+  - type: doi
+    value: "10.5281/zenodo.25118177"
+    description: "White Paper No. 23 (EN): Monitoring EudraVigilance as a Marketing Authorisation Holder"
+  - type: doi
+    value: "10.5281/zenodo.25118179"
+    description: "White Paper No. 23 (DE): EudraVigilance-Monitoring durch Zulassungsinhaber"
