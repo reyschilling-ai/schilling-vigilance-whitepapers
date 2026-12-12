@@ -1345,5 +1345,227 @@
         "menschliche Aufsicht"
       ]
     }
+  },
+  {
+    "no": 39,
+    "slug": "wp39-causality-assessment",
+    "version": "Version 1.0",
+    "en": {
+      "date": "2026-12-12",
+      "title": "Causality Assessment in Pharmacovigilance",
+      "subtitle": "Reasonable possibility, WHO-UMC and Naranjo in daily case work, who may disagree with whom, and how to record it from spontaneous reports to SUSARs",
+      "abstract": "Causality assessment decides whether a report is a valid ICSR, whether a trial case is a SUSAR and whether a follow-up is due. Spontaneous reports are suspected adverse reactions unless the reporter explicitly excludes causality; solicited reports and clinical trial cases need an assessment against the threshold of a reasonable possibility. Three rules do most of the work: no downgrade of the primary source's or investigator's assessment, both opinions recorded, and a later downgrade submitted as a follow-up. The paper compares WHO-UMC, Naranjo and the binary CIOMS VI method, proposes a mapping table, shows the EU causality fields in E2B(R3) and lists common weaknesses and a self-check.",
+      "keywords": [
+        "pharmacovigilance",
+        "causality assessment",
+        "WHO-UMC",
+        "Naranjo",
+        "ICSR",
+        "SUSAR",
+        "GVP Module VI",
+        "ICH E2A"
+      ]
+    },
+    "de": {
+      "date": "2026-12-12",
+      "title": "Kausalitätsbewertung in der Pharmakovigilanz",
+      "subtitle": "Begründete Möglichkeit, WHO-UMC und Naranjo in der täglichen Fallarbeit, wer wem widersprechen darf und wie man es dokumentiert, von der Spontanmeldung bis zur SUSAR",
+      "abstract": "Die Kausalitätsbewertung entscheidet, ob eine Meldung ein gültiger ICSR ist, ob ein Fall aus einer klinischen Prüfung eine SUSAR ist und ob ein Follow-up fällig wird. Spontanmeldungen gelten als Verdachtsfälle, sofern der Melder die Kausalität nicht ausdrücklich ausschließt; gezielt erhobene Meldungen und Fälle aus klinischen Prüfungen brauchen eine Bewertung an der Schwelle der begründeten Möglichkeit. Drei Regeln erledigen den Großteil: keine Herabstufung der Bewertung von Primärquelle oder Prüfarzt, beide Meinungen festhalten, und eine spätere Herabstufung als Follow-up melden. Das Whitepaper vergleicht WHO-UMC, Naranjo und die binäre CIOMS-VI-Methode, schlägt eine Zuordnungstabelle vor, zeigt die EU-Kausalitätsfelder in E2B(R3) und listet häufige Schwächen und einen Selbstcheck.",
+      "keywords": [
+        "Pharmakovigilanz",
+        "Kausalitätsbewertung",
+        "WHO-UMC",
+        "Naranjo",
+        "ICSR",
+        "SUSAR",
+        "GVP-Modul VI",
+        "ICH E2A"
+      ]
+    }
+  },
+  {
+    "no": 40,
+    "slug": "wp40-reference-safety-information-dsur",
+    "version": "Version 1.0",
+    "en": {
+      "date": "2026-12-12",
+      "title": "Reference Safety Information and the Annual Safety Report under the EU Clinical Trials Regulation",
+      "subtitle": "How to write an RSI that holds, which version decides whether a case is a SUSAR, how changes are approved, and how the DSUR uses it",
+      "abstract": "The reference safety information (RSI) decides which serious adverse reactions in a clinical trial are SUSARs. Annex III of Regulation (EU) No 536/2014 sets the rules: expectedness rests on reactions previously observed with the substance, the RSI sits in the investigator's brochure or one SmPC, SUSARs are judged against the RSI in force at onset, and the annual safety report uses the RSI in force at the start of the period for the whole year. A new RSI is a substantial modification and applies only once authorised. The paper gives an RSI layout, a change workflow across trials, the ICH E2F essentials of the DSUR, common weaknesses and a self-check.",
+      "keywords": [
+        "pharmacovigilance",
+        "reference safety information",
+        "DSUR",
+        "annual safety report",
+        "Clinical Trials Regulation",
+        "SUSAR",
+        "expectedness",
+        "ICH E2F"
+      ]
+    },
+    "de": {
+      "date": "2026-12-12",
+      "title": "Referenz-Sicherheitsinformation und jährlicher Sicherheitsbericht nach der EU-Verordnung über klinische Prüfungen",
+      "subtitle": "Wie man eine belastbare RSI schreibt, welche Version entscheidet, ob ein Fall eine SUSAR ist, wie Änderungen genehmigt werden und wie der DSUR sie nutzt",
+      "abstract": "Die Referenz-Sicherheitsinformation (RSI) entscheidet, welche schwerwiegenden Nebenwirkungen in einer klinischen Prüfung SUSARs sind. Anhang III der Verordnung (EU) Nr. 536/2014 setzt die Regeln: Die Erwartetheit beruht auf bereits beobachteten Reaktionen, die RSI steht in der Prüferinformation oder einer Fachinformation, SUSARs werden gegen die RSI bewertet, die beim Auftreten galt, und der jährliche Sicherheitsbericht nutzt für das ganze Jahr die RSI, die zu Beginn des Zeitraums galt. Eine neue RSI ist eine wesentliche Änderung und gilt erst nach Genehmigung. Das Whitepaper liefert einen RSI-Aufbau, einen Änderungsablauf über mehrere Prüfungen, das Wichtigste zum DSUR nach ICH E2F, häufige Schwächen und einen Selbstcheck.",
+      "keywords": [
+        "Pharmakovigilanz",
+        "Referenz-Sicherheitsinformation",
+        "DSUR",
+        "jährlicher Sicherheitsbericht",
+        "Verordnung über klinische Prüfungen",
+        "SUSAR",
+        "Erwartetheit",
+        "ICH E2F"
+      ]
+    }
+  },
+  {
+    "no": 41,
+    "slug": "wp41-meddra-coding",
+    "version": "Version 1.0",
+    "en": {
+      "date": "2026-12-12",
+      "title": "MedDRA Coding in Pharmacovigilance",
+      "subtitle": "Term selection, version changes, quality control and SMQs, and how to keep coding consistent across case processors, vendors and partners",
+      "abstract": "MAHs must use MedDRA to classify, retrieve, assess and exchange pharmacovigilance information. MedDRA has two releases a year; a new version becomes the EU reporting version on the first Monday of the second month after release, and EudraVigilance accepts only current lowest level terms of the current and previous version. This paper summarises the five-level hierarchy and primary SOCs, the main rules of the MedDRA Term Selection Points to Consider, a company coding convention, a version upgrade plan, quality checks with measurable error rates, the use of SMQs and custom queries, controls for vendors, partners and auto-coding, and the weaknesses found most often in audits.",
+      "keywords": [
+        "pharmacovigilance",
+        "MedDRA",
+        "coding",
+        "MTS:PTC",
+        "SMQ",
+        "ICSR",
+        "EudraVigilance",
+        "data quality"
+      ]
+    },
+    "de": {
+      "date": "2026-12-12",
+      "title": "MedDRA-Kodierung in der Pharmakovigilanz",
+      "subtitle": "Begriffsauswahl, Versionswechsel, Qualitätskontrolle und SMQs, und wie die Kodierung über Fallbearbeitung, Dienstleister und Partner hinweg einheitlich bleibt",
+      "abstract": "Zulassungsinhaber müssen MedDRA verwenden, um PV-Informationen zu klassifizieren, abzurufen, zu bewerten und auszutauschen. MedDRA erscheint zweimal im Jahr; eine neue Version wird am ersten Montag des zweiten Monats nach Erscheinen zur EU-Meldeversion, und EudraVigilance akzeptiert nur gültige Lowest Level Terms der aktuellen und der vorherigen Version. Das Whitepaper fasst die fünfstufige Hierarchie und die primären SOCs zusammen, die wichtigsten Regeln der MedDRA Term Selection Points to Consider, eine unternehmenseigene Kodierkonvention, einen Plan für den Versionswechsel, Qualitätsprüfungen mit messbaren Fehlerquoten, den Einsatz von SMQs und eigenen Abfragen, Kontrollen für Dienstleister, Partner und Autokodierung sowie die in Audits häufigsten Schwächen.",
+      "keywords": [
+        "Pharmakovigilanz",
+        "MedDRA",
+        "Kodierung",
+        "MTS:PTC",
+        "SMQ",
+        "ICSR",
+        "EudraVigilance",
+        "Datenqualität"
+      ]
+    }
+  },
+  {
+    "no": 42,
+    "slug": "wp42-gdpr-data-protection-pv",
+    "version": "Version 1.0",
+    "en": {
+      "date": "2026-12-12",
+      "title": "Data Protection in Pharmacovigilance",
+      "subtitle": "Legal basis, information duties, data subject requests, vendors, international transfers and retention under the GDPR, and what GVP allows when identifiers cannot be shared",
+      "abstract": "A pharmacovigilance system is one of the largest processors of health data in a pharmaceutical company. Its legal basis is the MAH's legal obligation (GDPR Article 6(1)(c)) and, for health data, the public interest in the safety of medicinal products (Article 9(2)(i)). Erasure requests can therefore be refused under Article 17(3) and the right to object does not apply, while information duties, access, processor contracts, records, a DPIA for the safety database, transfer safeguards and breach notification apply in full. GVP VI allows pseudonymisation and the E2B(R3) nullFlavor MSK. Retention follows the PV law. The paper turns this into tables, a request decision tree and a self-check. It is not legal advice.",
+      "keywords": [
+        "pharmacovigilance",
+        "GDPR",
+        "data protection",
+        "health data",
+        "pseudonymisation",
+        "ICSR",
+        "data processing agreement",
+        "retention"
+      ]
+    },
+    "de": {
+      "date": "2026-12-12",
+      "title": "Datenschutz in der Pharmakovigilanz",
+      "subtitle": "Rechtsgrundlage, Informationspflichten, Betroffenenanfragen, Dienstleister, Drittlandtransfers und Aufbewahrung nach der DSGVO, und was GVP erlaubt, wenn Identifikatoren nicht weitergegeben werden dürfen",
+      "abstract": "Ein Pharmakovigilanz-System gehört zu den größten Verarbeitern von Gesundheitsdaten in einem Pharmaunternehmen. Rechtsgrundlage ist die rechtliche Verpflichtung des Zulassungsinhabers (Art. 6 Abs. 1 lit. c DSGVO) und für Gesundheitsdaten das öffentliche Interesse an der Arzneimittelsicherheit (Art. 9 Abs. 2 lit. i). Löschanträge können daher nach Art. 17 Abs. 3 abgelehnt werden, und das Widerspruchsrecht gilt nicht; Informationspflichten, Auskunft, Auftragsverarbeitung, Verzeichnis, Folgenabschätzung für die Safety-Datenbank, Garantien für Drittlandtransfers und Meldung von Datenpannen gelten dagegen voll. GVP VI erlaubt Pseudonymisierung und den nullFlavor MSK. Die Aufbewahrung folgt dem PV-Recht. Das Whitepaper übersetzt das in Tabellen, einen Entscheidungsbaum für Anfragen und einen Selbstcheck. Es ist keine Rechtsberatung.",
+      "keywords": [
+        "Pharmakovigilanz",
+        "DSGVO",
+        "Datenschutz",
+        "Gesundheitsdaten",
+        "Pseudonymisierung",
+        "ICSR",
+        "Auftragsverarbeitung",
+        "Aufbewahrung"
+      ]
+    }
+  },
+  {
+    "no": 43,
+    "slug": "wp43-pv-due-diligence-ma-transfer",
+    "version": "Version 1.0",
+    "en": {
+      "date": "2026-12-12",
+      "title": "Pharmacovigilance in Product Acquisitions and Marketing Authorisation Transfers",
+      "subtitle": "Due diligence questions, the transfer timeline from submission to implementation date, the transitional safety data exchange agreement and a handover checklist that leaves no case behind",
+      "abstract": "When a product changes hands, pharmacovigilance is often added late, and cases, PSURs or post-authorisation commitments fall between the two companies. For centrally authorised products the EMA gives its opinion within 30 days, the transfer takes effect on notification of the Commission decision, and an implementation date at most six months later ends the transition. The transferee needs an EEA QPPV, the means to fulfil its obligations and a PSMF from day one, and inherits remaining post-authorisation measures. The paper gives a PV due diligence list with red flags, the clauses of a transitional SDEA, a handover plan for cases, aggregate reports, signals and risk management, and a self-check.",
+      "keywords": [
+        "pharmacovigilance",
+        "due diligence",
+        "marketing authorisation transfer",
+        "PSMF",
+        "QPPV",
+        "safety data exchange",
+        "EMA",
+        "licensing"
+      ]
+    },
+    "de": {
+      "date": "2026-12-12",
+      "title": "Pharmakovigilanz bei Produktübernahmen und Übertragung der Zulassung",
+      "subtitle": "Fragen für die Due Diligence, der Zeitplan vom Antrag bis zum Umsetzungsdatum, die Übergangs-Sicherheitsdatenvereinbarung und eine Übergabe-Checkliste, die keinen Fall verliert",
+      "abstract": "Wechselt ein Produkt den Inhaber, kommt die Pharmakovigilanz oft spät dazu, und Fälle, PSURs oder Auflagen nach der Zulassung fallen zwischen die beiden Unternehmen. Bei zentral zugelassenen Arzneimitteln gibt die EMA ihr Gutachten binnen 30 Tagen ab, die Übertragung wird mit Bekanntgabe der Kommissionsentscheidung wirksam, und ein Umsetzungsdatum höchstens sechs Monate später beendet die Übergangszeit. Der Übernehmer braucht vom ersten Tag an eine QPPV im EWR, die Mittel zur Erfüllung seiner Pflichten und eine PSMF und übernimmt offene Auflagen. Das Whitepaper liefert eine PV-Due-Diligence-Liste mit Warnsignalen, die Klauseln einer Übergangs-SDEA, einen Übergabeplan für Fälle, Aggregatberichte, Signale und Risikomanagement sowie einen Selbstcheck.",
+      "keywords": [
+        "Pharmakovigilanz",
+        "Due Diligence",
+        "Zulassungsübertragung",
+        "PSMF",
+        "QPPV",
+        "Austausch von Sicherheitsdaten",
+        "EMA",
+        "Lizenzierung"
+      ]
+    }
+  },
+  {
+    "no": 44,
+    "slug": "wp44-safety-database-migration",
+    "version": "Version 1.0",
+    "en": {
+      "date": "2026-12-12",
+      "title": "Migrating a Pharmacovigilance Safety Database",
+      "subtitle": "Planning, data mapping, validation, verification of migrated cases, EudraVigilance testing and cut-over, from the first impact assessment to retiring the old system",
+      "abstract": "Replacing the safety database is one of the riskiest projects a PV department runs: reporting clocks keep ticking during cut-over, and a migration error can surface years later as a missing case. PV data must stay complete, retrievable and traceable for the authorisation period plus at least 10 years; computerised systems must be validated and migrated data checked for unchanged value and meaning; a new E2B sending system must pass EudraVigilance testing before production; and the PSMF must describe the new system. The paper gives a ten-phase plan, a data mapping checklist, a risk-based verification approach, the EudraVigilance steps, a cut-over plan with a contingency for expedited reports, the questions inspectors ask afterwards and a self-check.",
+      "keywords": [
+        "pharmacovigilance",
+        "safety database",
+        "data migration",
+        "computerised system validation",
+        "EudraVigilance",
+        "EU GMP Annex 11",
+        "data integrity",
+        "ICSR"
+      ]
+    },
+    "de": {
+      "date": "2026-12-12",
+      "title": "Migration einer Pharmakovigilanz-Safety-Datenbank",
+      "subtitle": "Planung, Datenmapping, Validierung, Verifizierung migrierter Fälle, EudraVigilance-Tests und Umstellung, von der ersten Auswirkungsanalyse bis zur Stilllegung des Altsystems",
+      "abstract": "Die Safety-Datenbank zu ersetzen ist eines der riskantesten Projekte einer PV-Abteilung: Die Meldefristen laufen während der Umstellung weiter, und ein Migrationsfehler kann Jahre später als fehlender Fall auftauchen. PV-Daten müssen für die Zulassungsdauer plus mindestens 10 Jahre vollständig, abrufbar und rückverfolgbar bleiben; computergestützte Systeme müssen validiert und migrierte Daten auf unveränderten Wert und Bedeutung geprüft sein; ein neues E2B-Sendesystem muss vor der Produktion die EudraVigilance-Tests bestehen; und die PSMF muss das neue System beschreiben. Das Whitepaper liefert einen Plan in zehn Phasen, eine Mapping-Checkliste, einen risikobasierten Verifizierungsansatz, die EudraVigilance-Schritte, einen Umstellungsplan mit Notfallweg für Expressmeldungen, die Fragen der Inspektoren und einen Selbstcheck.",
+      "keywords": [
+        "Pharmakovigilanz",
+        "Safety-Datenbank",
+        "Datenmigration",
+        "Validierung computergestützter Systeme",
+        "EudraVigilance",
+        "EU-GMP-Anhang 11",
+        "Datenintegrität",
+        "ICSR"
+      ]
+    }
   }
 ]
