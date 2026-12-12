@@ -1,6 +1,6 @@
 # Zenodo Upload Guide
 
-Every PDF in this repository gets its **own Zenodo record and its own DOI**: 19 white papers × 2 languages = 86 uploads. Each block below holds the exact values for the Zenodo upload form (https://zenodo.org/uploads/new). Copy field by field.
+Every PDF in this repository gets its **own Zenodo record and its own DOI**: 19 white papers × 2 languages = 98 uploads. Each block below holds the exact values for the Zenodo upload form (https://zenodo.org/uploads/new). Copy field by field.
 
 ## Workflow
 
@@ -2194,5 +2194,305 @@ Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilanc
 ```
 
 Related work: `https://doi.org/10.5281/zenodo.25135411` · relation: *Is variant form of*
+
+---
+
+## White Paper 45: Special Situations in Pharmacovigilance
+
+### English edition · `en/2026-12_wp45-special-situations_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Special Situations in Pharmacovigilance: Medication errors, overdose, misuse, abuse, off-label use, occupational exposure and lack of efficacy: what becomes an ICSR, what goes into the PSUR, and how to code and follow up
+Publication date:  2026-12-12
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Version 1.0
+Keywords:          pharmacovigilance; special situations; medication error; overdose; off-label use; lack of efficacy; GVP Module VI; ICSR
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Overdose, abuse, misuse, medication error and occupational exposure without a suspected adverse reaction are recorded and considered in the PSUR, but not submitted as ICSRs. With a suspected reaction, the case is a normal ICSR and the special situation is coded on top, as a MedDRA term and in E2B(R3) field G.k.10.r. Lack of efficacy follows the same pattern, except for products used in critical conditions or life-threatening diseases, vaccines and contraceptives, where the report is due within 15 days even without a reaction. The paper sets out the definitions, the ICSR-or-record decision, the four classes of medication error, coding, the PSUR and RMP side, intake questions for medical information and call centres, common weaknesses and a self-check.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 45, Version 1.0). German edition: "Sondersituationen in der Pharmakovigilanz: Medikationsfehler, Überdosis, Fehlgebrauch, Missbrauch, Off-Label-Gebrauch, berufliche Exposition und fehlende Wirksamkeit: was ein ICSR wird, was in den PSUR gehört und wie man kodiert und nachfragt", https://doi.org/10.5281/zenodo.25135808
+```
+
+Related work: `https://doi.org/10.5281/zenodo.25135808` · relation: *Is original form of*
+
+### German edition · `de/2026-12_wp45-special-situations_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Sondersituationen in der Pharmakovigilanz: Medikationsfehler, Überdosis, Fehlgebrauch, Missbrauch, Off-Label-Gebrauch, berufliche Exposition und fehlende Wirksamkeit: was ein ICSR wird, was in den PSUR gehört und wie man kodiert und nachfragt
+Publication date:  2026-12-12
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Version 1.0
+Keywords:          Pharmakovigilanz; Sondersituationen; Medikationsfehler; Überdosis; Off-Label-Gebrauch; fehlende Wirksamkeit; GVP-Modul VI; ICSR
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Überdosis, Missbrauch, Fehlgebrauch, Medikationsfehler und berufliche Exposition ohne vermutete Nebenwirkung werden aufgezeichnet und im PSUR berücksichtigt, aber nicht als ICSR übermittelt. Mit vermuteter Nebenwirkung ist der Fall ein normaler ICSR, und die Sondersituation wird zusätzlich kodiert, als MedDRA-Begriff und im E2B(R3)-Feld G.k.10.r. Für fehlende Wirksamkeit gilt dasselbe, außer bei Arzneimitteln für kritische Zustände oder lebensbedrohliche Erkrankungen, Impfstoffen und Kontrazeptiva: Dort ist die Meldung auch ohne Nebenwirkung innerhalb von 15 Tagen fällig. Das Whitepaper stellt Definitionen, die Entscheidung zwischen ICSR und Aufzeichnung, die vier Klassen von Medikationsfehlern, die Kodierung, die Seite von PSUR und RMP, Aufnahmefragen für medizinische Information und Callcenter, häufige Schwächen und einen Selbstcheck dar.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 45, Version 1.0). Deutsche Fassung der englischen Originalausgabe "Special Situations in Pharmacovigilance: Medication errors, overdose, misuse, abuse, off-label use, occupational exposure and lack of efficacy: what becomes an ICSR, what goes into the PSUR, and how to code and follow up", https://doi.org/10.5281/zenodo.25135806; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.25135806` · relation: *Is variant form of*
+
+---
+
+## White Paper 46: Pharmacovigilance for Generic Medicines
+
+### English edition · `en/2026-12_wp46-pv-generic-medicines_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Pharmacovigilance for Generic Medicines: What a generic, hybrid or well-established use MAH must do in full, where GVP allows less, and where small companies get caught in inspections
+Publication date:  2026-12-12
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Version 1.0
+Keywords:          pharmacovigilance; generic medicines; PSUR waiver; EURD list; risk management plan; PSMF; QPPV; outsourcing
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+A generic MAH needs no clinical safety programme of its own, but it needs a complete pharmacovigilance system. The exceptions are narrow: routine PSURs are waived unless the authorisation, a competent authority or the EURD list requires them, and the RMP is reduced when the reference product has one or its safety concerns are published by the CMDh. QPPV, PSMF, quality system, ICSRs, literature monitoring, signal management, safety variations and audits apply in full. The paper lists what applies in full and in reduced form, explains the PSUR and RMP rules, proposes a monthly and annual calendar and an outsourcing split, and closes with typical inspection findings and a self-check.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 46, Version 1.0). German edition: "Pharmakovigilanz für Generika: Was ein Zulassungsinhaber von Generika, Hybridarzneimitteln oder Well-established-Use-Präparaten vollständig erfüllen muss, wo GVP weniger verlangt und woran kleine Unternehmen in Inspektionen scheitern", https://doi.org/10.5281/zenodo.25135812
+```
+
+Related work: `https://doi.org/10.5281/zenodo.25135812` · relation: *Is original form of*
+
+### German edition · `de/2026-12_wp46-pv-generic-medicines_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Pharmakovigilanz für Generika: Was ein Zulassungsinhaber von Generika, Hybridarzneimitteln oder Well-established-Use-Präparaten vollständig erfüllen muss, wo GVP weniger verlangt und woran kleine Unternehmen in Inspektionen scheitern
+Publication date:  2026-12-12
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Version 1.0
+Keywords:          Pharmakovigilanz; Generika; PSUR-Befreiung; EURD-Liste; Risikomanagement-Plan; PSMF; QPPV; Auslagerung
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Ein Generika-Zulassungsinhaber braucht kein eigenes klinisches Sicherheitsprogramm, wohl aber ein vollständiges Pharmakovigilanz-System. Die Ausnahmen sind eng: Routinemäßige PSURs entfallen, sofern weder Zulassung noch Behörde noch EURD-Liste sie verlangen, und der RMP ist verkürzt, wenn das Referenzarzneimittel einen RMP hat oder seine Sicherheitsbedenken von der CMDh veröffentlicht sind. QPPV, PSMF, Qualitätssystem, ICSRs, Literaturüberwachung, Signalmanagement, Sicherheitsänderungen und Audits gelten vollständig. Das Whitepaper listet, was vollständig und was verkürzt gilt, erklärt die Regeln für PSUR und RMP, schlägt einen Monats- und Jahreskalender und eine Aufteilung der Auslagerung vor und schließt mit typischen Inspektionsbefunden und einem Selbstcheck.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 46, Version 1.0). Deutsche Fassung der englischen Originalausgabe "Pharmacovigilance for Generic Medicines: What a generic, hybrid or well-established use MAH must do in full, where GVP allows less, and where small companies get caught in inspections", https://doi.org/10.5281/zenodo.25135810; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.25135810` · relation: *Is variant form of*
+
+---
+
+## White Paper 47: Writing ICSR Case Narratives
+
+### English edition · `en/2026-12_wp47-icsr-case-narratives_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Writing ICSR Case Narratives: What GVP Module VI and E2B(R3) require, a structure that works for every case type, and wording that a medical reviewer and an inspector can follow
+Publication date:  2026-12-12
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Version 1.0
+Keywords:          pharmacovigilance; case narrative; ICSR; E2B(R3); GVP Module VI; case processing; medical review; data quality
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+The narrative is the part of an ICSR that a medical reviewer, a signal assessor and an inspector read first. Implementing Regulation 520/2012 requires one, where possible, for all cases except non-serious adverse reactions. GVP Module VI asks for a logical time sequence that follows the patient's experience, a stand-alone medical report consistent with the structured data, no identifying information and English language; E2B(R3) element H.1 holds up to 100,000 characters. The paper shows where the narrative ends and other elements begin, proposes a seven-part structure, explains how to mark follow-up information, covers special case types, gives examples of weak and better wording and closes with a quality checklist and a self-check.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 47, Version 1.0). German edition: "ICSR-Narrative schreiben: Was GVP-Modul VI und E2B(R3) verlangen, eine Gliederung, die für jeden Falltyp trägt, und Formulierungen, denen medizinische Prüfer und Inspektoren folgen können", https://doi.org/10.5281/zenodo.25135818
+```
+
+Related work: `https://doi.org/10.5281/zenodo.25135818` · relation: *Is original form of*
+
+### German edition · `de/2026-12_wp47-icsr-case-narratives_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             ICSR-Narrative schreiben: Was GVP-Modul VI und E2B(R3) verlangen, eine Gliederung, die für jeden Falltyp trägt, und Formulierungen, denen medizinische Prüfer und Inspektoren folgen können
+Publication date:  2026-12-12
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Version 1.0
+Keywords:          Pharmakovigilanz; Fallnarrativ; ICSR; E2B(R3); GVP-Modul VI; Fallbearbeitung; medizinische Prüfung; Datenqualität
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Das Narrativ ist der Teil eines ICSR, den medizinische Gutachter, Signalbewerter und Inspektoren zuerst lesen. Die Durchführungsverordnung 520/2012 verlangt es, soweit möglich, für alle Fälle außer nicht schwerwiegenden Nebenwirkungen. GVP-Modul VI verlangt eine logische zeitliche Abfolge entlang dem Erleben des Patienten, einen eigenständigen medizinischen Bericht, stimmig mit den strukturierten Daten, ohne identifizierende Angaben und auf Englisch; das E2B(R3)-Element H.1 fasst bis zu 100.000 Zeichen. Das Whitepaper zeigt, wo das Narrativ endet und andere Elemente beginnen, schlägt eine Gliederung in sieben Teilen vor, erklärt die Kennzeichnung von Follow-up-Informationen, behandelt besondere Falltypen, gibt Beispiele für schwache und bessere Formulierungen und schließt mit einer Qualitätscheckliste und einem Selbstcheck.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 47, Version 1.0). Deutsche Fassung der englischen Originalausgabe "Writing ICSR Case Narratives: What GVP Module VI and E2B(R3) require, a structure that works for every case type, and wording that a medical reviewer and an inspector can follow", https://doi.org/10.5281/zenodo.25135816; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.25135816` · relation: *Is variant form of*
+
+---
+
+## White Paper 48: Pharmacovigilance for Biologicals and Biosimilars
+
+### English edition · `en/2026-12_wp48-biologicals-biosimilars_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Pharmacovigilance for Biologicals and Biosimilars: Product name and batch traceability, immunogenicity, manufacturing changes and product-specific signal detection under GVP P.II
+Publication date:  2026-12-12
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Version 1.0
+Keywords:          pharmacovigilance; biologicals; biosimilars; traceability; batch number; immunogenicity; GVP P.II; signal detection
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Two biologicals with the same INN are different products, and a signal from one product or one batch is lost if cases are recorded by INN only. EU law requires that biologicals in suspected adverse reaction reports are identified by name and batch number, GVP Module VI makes follow-up for missing name and batch mandatory, and GVP P.II asks for signal detection at product name level as well as substance level and for a risk analysis of manufacturing changes. The paper explains how to capture name and batch, how to attribute INN-only cases, what a biosimilar RMP contains, how manufacturing changes reach RMP and PSUR, and how to set up product-specific signal detection, with common weaknesses and a self-check.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 48, Version 1.0). German edition: "Pharmakovigilanz für Biologika und Biosimilars: Rückverfolgbarkeit über Produktname und Charge, Immunogenität, Herstellungsänderungen und produktspezifische Signaldetektion nach GVP P.II", https://doi.org/10.5281/zenodo.25135828
+```
+
+Related work: `https://doi.org/10.5281/zenodo.25135828` · relation: *Is original form of*
+
+### German edition · `de/2026-12_wp48-biologicals-biosimilars_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Pharmakovigilanz für Biologika und Biosimilars: Rückverfolgbarkeit über Produktname und Charge, Immunogenität, Herstellungsänderungen und produktspezifische Signaldetektion nach GVP P.II
+Publication date:  2026-12-12
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Version 1.0
+Keywords:          Pharmakovigilanz; Biologika; Biosimilars; Rückverfolgbarkeit; Chargennummer; Immunogenität; GVP P.II; Signaldetektion
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Zwei Biologika mit demselben INN sind verschiedene Produkte, und ein Signal von einem Produkt oder einer Charge geht verloren, wenn Fälle nur nach INN erfasst werden. Das EU-Recht verlangt, dass Biologika in Verdachtsmeldungen über Name und Chargennummer identifiziert werden, GVP-Modul VI macht das Follow-up bei fehlendem Namen oder fehlender Charge verpflichtend, und GVP P.II verlangt Signaldetektion auf Ebene des Produktnamens und des Wirkstoffs sowie eine Risikoanalyse bei Herstellungsänderungen. Das Whitepaper erklärt, wie Name und Charge erfasst werden, wie Fälle mit nur INN zugeordnet werden, was ein Biosimilar-RMP enthält, wie Herstellungsänderungen in RMP und PSUR ankommen und wie eine produktspezifische Signaldetektion aufgebaut wird, mit häufigen Schwächen und einem Selbstcheck.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 48, Version 1.0). Deutsche Fassung der englischen Originalausgabe "Pharmacovigilance for Biologicals and Biosimilars: Product name and batch traceability, immunogenicity, manufacturing changes and product-specific signal detection under GVP P.II", https://doi.org/10.5281/zenodo.25135826; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.25135826` · relation: *Is variant form of*
+
+---
+
+## White Paper 49: Additional Monitoring and the Black Triangle
+
+### English edition · `en/2026-12_wp49-additional-monitoring_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Additional Monitoring and the Black Triangle: Which medicines carry the black triangle, for how long, what the MAH must do with SmPC, package leaflet and materials, and what it means for signal management
+Publication date:  2026-12-12
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Version 1.0
+Keywords:          pharmacovigilance; additional monitoring; black triangle; GVP Module X; SmPC; PRAC; conditional marketing authorisation; post-authorisation safety study
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+The black inverted triangle tells healthcare professionals and patients that a medicine is monitored more closely, usually because it is new or long-term data are limited, and asks them to report suspected adverse reactions. A medicine is always on the EU list if it contains a new active substance or is a biological authorised after 1 January 2011, has a conditional or exceptional circumstances authorisation, has an imposed PASS or specific obligations on recording suspected reactions; others can be added after PRAC consultation. New active substances and biologicals stay on the list for five years after the Union reference date. The paper covers scope, duration, the MAH's labelling and communication duties and their timing, effects on PV operations, common weaknesses and a self-check.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 49, Version 1.0). German edition: "Zusätzliche Überwachung und das schwarze Dreieck: Welche Arzneimittel das schwarze Dreieck tragen, wie lange, was der Zulassungsinhaber mit Fachinformation, Gebrauchsinformation und Materialien tun muss und was es für das Signalmanagement bedeutet", https://doi.org/10.5281/zenodo.25135832
+```
+
+Related work: `https://doi.org/10.5281/zenodo.25135832` · relation: *Is original form of*
+
+### German edition · `de/2026-12_wp49-additional-monitoring_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Zusätzliche Überwachung und das schwarze Dreieck: Welche Arzneimittel das schwarze Dreieck tragen, wie lange, was der Zulassungsinhaber mit Fachinformation, Gebrauchsinformation und Materialien tun muss und was es für das Signalmanagement bedeutet
+Publication date:  2026-12-12
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Version 1.0
+Keywords:          Pharmakovigilanz; zusätzliche Überwachung; schwarzes Dreieck; GVP-Modul X; Fachinformation; PRAC; bedingte Zulassung; Unbedenklichkeitsstudie
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Das auf der Spitze stehende schwarze Dreieck zeigt Fachkreisen und Patienten, dass ein Arzneimittel genauer überwacht wird, meist weil es neu ist oder Langzeitdaten fehlen, und bittet sie, Verdachtsfälle zu melden. Ein Arzneimittel steht immer auf der EU-Liste, wenn es einen neuen Wirkstoff enthält oder ein nach dem 1. Januar 2011 zugelassenes Biologikum ist, eine bedingte Zulassung oder eine Zulassung unter außergewöhnlichen Umständen hat oder wenn eine PASS oder besondere Pflichten zur Erfassung von Verdachtsfällen auferlegt sind; andere können nach Anhörung des PRAC aufgenommen werden. Neue Wirkstoffe und Biologika bleiben fünf Jahre nach dem EU-Stichtag auf der Liste. Das Whitepaper behandelt Umfang, Dauer, die Pflichten des Zulassungsinhabers zu Kennzeichnung und Kommunikation und ihren Zeitpunkt, Auswirkungen auf den PV-Betrieb, häufige Schwächen und einen Selbstcheck.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 49, Version 1.0). Deutsche Fassung der englischen Originalausgabe "Additional Monitoring and the Black Triangle: Which medicines carry the black triangle, for how long, what the MAH must do with SmPC, package leaflet and materials, and what it means for signal management", https://doi.org/10.5281/zenodo.25135830; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.25135830` · relation: *Is variant form of*
+
+---
+
+## White Paper 50: Pharmacovigilance Training
+
+### English edition · `en/2026-12_wp50-pv-training_en.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Pharmacovigilance Training: What the law requires, a role-based training matrix, awareness training for staff outside PV, and how to show an inspector that training works
+Publication date:  2026-12-12
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          eng
+Version:           Version 1.0
+Keywords:          pharmacovigilance; training; training matrix; GVP Module I; inspection; awareness training; AI literacy; quality system
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Training records are among the first documents an inspector asks for. Article 10 of Implementing Regulation 520/2012 requires initial and continued training for all personnel involved in PV activities, in line with their role, training plans and records available for audit and inspection, and instructions for urgent situations including business continuity. GVP Module I adds a training needs assessment, a process to check that training works and training for staff outside PV whose work can affect the PV system. The paper turns this into a training cycle, a role-based matrix, an onboarding plan, awareness training for non-PV staff, measures of effectiveness, inspection evidence and rules for vendors and AI users, with common weaknesses and a self-check.
+
+Originally published by Schilling Vigilance at https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper No. 50, Version 1.0). German edition: "Pharmakovigilanz-Schulungen: Was das Recht verlangt, eine rollenbasierte Schulungsmatrix, Awareness-Schulung für Beschäftigte außerhalb der PV und wie man einem Inspektor zeigt, dass Schulung wirkt", https://doi.org/10.5281/zenodo.25135838
+```
+
+Related work: `https://doi.org/10.5281/zenodo.25135838` · relation: *Is original form of*
+
+### German edition · `de/2026-12_wp50-pv-training_de.pdf`
+
+```text
+Resource type:     Publication > Working paper
+Title:             Pharmakovigilanz-Schulungen: Was das Recht verlangt, eine rollenbasierte Schulungsmatrix, Awareness-Schulung für Beschäftigte außerhalb der PV und wie man einem Inspektor zeigt, dass Schulung wirkt
+Publication date:  2026-12-12
+Creators:          Family name: Schilling | Given names: Reinhold J. | ORCID: 0009-0007-7827-3286 | Affiliation: Schilling Vigilance
+Language:          deu
+Version:           Version 1.0
+Keywords:          Pharmakovigilanz; Schulung; Schulungsmatrix; GVP-Modul I; Inspektion; Awareness-Schulung; KI-Kompetenz; Qualitätssystem
+License:           Creative Commons Attribution 4.0 International
+```
+
+Description:
+
+```text
+Schulungsnachweise gehören zu den ersten Unterlagen, die ein Inspektor anfordert. Artikel 10 der Durchführungsverordnung 520/2012 verlangt Erst- und Weiterschulung für alle an PV-Tätigkeiten beteiligten Personen entsprechend ihrer Rolle, Schulungspläne und -nachweise für Audits und Inspektionen sowie Anweisungen für dringliche Situationen einschließlich Geschäftskontinuität. GVP-Modul I ergänzt eine Bedarfsanalyse, einen Prozess, der prüft, ob Schulung wirkt, und Schulung für Beschäftigte außerhalb der PV, deren Arbeit das PV-System beeinflussen kann. Das Whitepaper übersetzt das in einen Schulungszyklus, eine rollenbasierte Matrix, einen Einarbeitungsplan, Awareness-Schulung, Maße der Wirksamkeit, Nachweise für die Inspektion und Regeln für Dienstleister und KI-Nutzer, mit häufigen Schwächen und einem Selbstcheck.
+
+Erstveröffentlichung durch Schilling Vigilance unter https://schilling-vigilance.com/publications/white-papers (Schilling Vigilance White Paper Nr. 50, Version 1.0). Deutsche Fassung der englischen Originalausgabe "Pharmacovigilance Training: What the law requires, a role-based training matrix, awareness training for staff outside PV, and how to show an inspector that training works", https://doi.org/10.5281/zenodo.25135834; bei Abweichungen ist die englische Fassung maßgeblich.
+```
+
+Related work: `https://doi.org/10.5281/zenodo.25135834` · relation: *Is variant form of*
 
 ---
