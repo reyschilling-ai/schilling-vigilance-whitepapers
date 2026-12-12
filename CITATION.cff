@@ -170,3 +170,39 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25121956"
     description: "White Paper No. 25 (DE): Archivierung von Pharmakovigilanz-Unterlagen"
+  - type: doi
+    value: "10.5281/zenodo.25126797"
+    description: "White Paper No. 26 (EN): ICH E2D(R1) in Practice"
+  - type: doi
+    value: "10.5281/zenodo.25126799"
+    description: "White Paper No. 26 (DE): ICH E2D(R1) in der Praxis"
+  - type: doi
+    value: "10.5281/zenodo.25126803"
+    description: "White Paper No. 27 (EN): ICSR Reporting Deadlines in the EU, UK, US and Switzerland"
+  - type: doi
+    value: "10.5281/zenodo.25126805"
+    description: "White Paper No. 27 (DE): ICSR-Meldefristen in der EU, im Vereinigten Königreich, in den USA und in der Schweiz"
+  - type: doi
+    value: "10.5281/zenodo.25126807"
+    description: "White Paper No. 28 (EN): ICH M14 in Practice: Safety Studies with Real-World Data"
+  - type: doi
+    value: "10.5281/zenodo.25126809"
+    description: "White Paper No. 28 (DE): ICH M14 in der Praxis: Sicherheitsstudien mit Real-World-Daten"
+  - type: doi
+    value: "10.5281/zenodo.25126811"
+    description: "White Paper No. 29 (EN): Pregnancy and Breastfeeding in Pharmacovigilance"
+  - type: doi
+    value: "10.5281/zenodo.25126813"
+    description: "White Paper No. 29 (DE): Schwangerschaft und Stillzeit in der Pharmakovigilanz"
+  - type: doi
+    value: "10.5281/zenodo.25126815"
+    description: "White Paper No. 30 (EN): DHPC and Rote-Hand-Brief"
+  - type: doi
+    value: "10.5281/zenodo.25126821"
+    description: "White Paper No. 30 (DE): Rote-Hand-Brief und DHPC"
+  - type: doi
+    value: "10.5281/zenodo.25126823"
+    description: "White Paper No. 31 (EN): Pharmacovigilance KPIs"
+  - type: doi
+    value: "10.5281/zenodo.25126825"
+    description: "White Paper No. 31 (DE): Kennzahlen in der Pharmakovigilanz"
