@@ -284,3 +284,39 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25135413"
     description: "White Paper No. 44 (DE): Migration einer Pharmakovigilanz-Safety-Datenbank"
+  - type: doi
+    value: "10.5281/zenodo.25135806"
+    description: "White Paper No. 45 (EN): Special Situations in Pharmacovigilance"
+  - type: doi
+    value: "10.5281/zenodo.25135808"
+    description: "White Paper No. 45 (DE): Sondersituationen in der Pharmakovigilanz"
+  - type: doi
+    value: "10.5281/zenodo.25135810"
+    description: "White Paper No. 46 (EN): Pharmacovigilance for Generic Medicines"
+  - type: doi
+    value: "10.5281/zenodo.25135812"
+    description: "White Paper No. 46 (DE): Pharmakovigilanz für Generika"
+  - type: doi
+    value: "10.5281/zenodo.25135816"
+    description: "White Paper No. 47 (EN): Writing ICSR Case Narratives"
+  - type: doi
+    value: "10.5281/zenodo.25135818"
+    description: "White Paper No. 47 (DE): ICSR-Narrative schreiben"
+  - type: doi
+    value: "10.5281/zenodo.25135826"
+    description: "White Paper No. 48 (EN): Pharmacovigilance for Biologicals and Biosimilars"
+  - type: doi
+    value: "10.5281/zenodo.25135828"
+    description: "White Paper No. 48 (DE): Pharmakovigilanz für Biologika und Biosimilars"
+  - type: doi
+    value: "10.5281/zenodo.25135830"
+    description: "White Paper No. 49 (EN): Additional Monitoring and the Black Triangle"
+  - type: doi
+    value: "10.5281/zenodo.25135832"
+    description: "White Paper No. 49 (DE): Zusätzliche Überwachung und das schwarze Dreieck"
+  - type: doi
+    value: "10.5281/zenodo.25135834"
+    description: "White Paper No. 50 (EN): Pharmacovigilance Training"
+  - type: doi
+    value: "10.5281/zenodo.25135838"
+    description: "White Paper No. 50 (DE): Pharmakovigilanz-Schulungen"
