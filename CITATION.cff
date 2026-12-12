@@ -206,3 +206,45 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25126825"
     description: "White Paper No. 31 (DE): Kennzahlen in der Pharmakovigilanz"
+  - type: doi
+    value: "10.5281/zenodo.25133355"
+    description: "White Paper No. 32 (EN): The Stufenplanbeauftragter in Practice"
+  - type: doi
+    value: "10.5281/zenodo.25133357"
+    description: "White Paper No. 32 (DE): Der Stufenplanbeauftragte in der Praxis"
+  - type: doi
+    value: "10.5281/zenodo.25133359"
+    description: "White Paper No. 33 (EN): PSURs and PSUSAs Without Last-Minute Stress"
+  - type: doi
+    value: "10.5281/zenodo.25133361"
+    description: "White Paper No. 33 (DE): PSUR und PSUSA ohne Last-Minute-Stress"
+  - type: doi
+    value: "10.5281/zenodo.25133363"
+    description: "White Paper No. 34 (EN): RMP Compact: Additional Risk Minimisation and How to Prove It Works"
+  - type: doi
+    value: "10.5281/zenodo.25133365"
+    description: "White Paper No. 34 (DE): RMP kompakt: Zusätzliche Risikominimierung und wie man ihre Wirksamkeit belegt"
+  - type: doi
+    value: "10.5281/zenodo.25133367"
+    description: "White Paper No. 35 (EN): From Audit Finding to Effective CAPA in Pharmacovigilance"
+  - type: doi
+    value: "10.5281/zenodo.25133371"
+    description: "White Paper No. 35 (DE): Vom Auditbefund zur wirksamen CAPA in der Pharmakovigilanz"
+  - type: doi
+    value: "10.5281/zenodo.25133373"
+    description: "White Paper No. 36 (EN): Signal Management under GVP Module IX Rev. 2"
+  - type: doi
+    value: "10.5281/zenodo.25133375"
+    description: "White Paper No. 36 (DE): Signalmanagement nach GVP-Modul IX Rev. 2"
+  - type: doi
+    value: "10.5281/zenodo.25133377"
+    description: "White Paper No. 37 (EN): Literature Monitoring in Pharmacovigilance"
+  - type: doi
+    value: "10.5281/zenodo.25133379"
+    description: "White Paper No. 37 (DE): Literaturrecherche in der Pharmakovigilanz"
+  - type: doi
+    value: "10.5281/zenodo.25133381"
+    description: "White Paper No. 38 (EN): AI in Pharmacovigilance: What Regulators Expect in 2026"
+  - type: doi
+    value: "10.5281/zenodo.25133384"
+    description: "White Paper No. 38 (DE): KI in der Pharmakovigilanz: Was Behörden 2026 erwarten"

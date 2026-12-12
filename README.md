@@ -46,6 +46,13 @@ Website: [schilling-vigilance.com](https://schilling-vigilance.com) · ORCID: [0
 | 29 | [Pregnancy and Breastfeeding in Pharmacovigilance](en/2026-12_wp29-pregnancy-breastfeeding-gvp-p-iii_en.pdf)<br><sub>German: [Schwangerschaft und Stillzeit in der Pharmakovigilanz](de/2026-12_wp29-pregnancy-breastfeeding-gvp-p-iii_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126811.svg)](https://doi.org/10.5281/zenodo.25126811)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126813.svg)](https://doi.org/10.5281/zenodo.25126813) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 30 | [DHPC and Rote-Hand-Brief](en/2026-12_wp30-dhpc-rote-hand-brief_en.pdf)<br><sub>German: [Rote-Hand-Brief und DHPC](de/2026-12_wp30-dhpc-rote-hand-brief_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126815.svg)](https://doi.org/10.5281/zenodo.25126815)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126821.svg)](https://doi.org/10.5281/zenodo.25126821) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 31 | [Pharmacovigilance KPIs](en/2026-12_wp31-pharmacovigilance-kpis_en.pdf)<br><sub>German: [Kennzahlen in der Pharmakovigilanz](de/2026-12_wp31-pharmacovigilance-kpis_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126823.svg)](https://doi.org/10.5281/zenodo.25126823)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126825.svg)](https://doi.org/10.5281/zenodo.25126825) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 32 | [The Stufenplanbeauftragter in Practice](en/2026-12_wp32-stufenplanbeauftragter_en.pdf)<br><sub>German: [Der Stufenplanbeauftragte in der Praxis](de/2026-12_wp32-stufenplanbeauftragter_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133355.svg)](https://doi.org/10.5281/zenodo.25133355)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133357.svg)](https://doi.org/10.5281/zenodo.25133357) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 33 | [PSURs and PSUSAs Without Last-Minute Stress](en/2026-12_wp33-psur-psusa-planning_en.pdf)<br><sub>German: [PSUR und PSUSA ohne Last-Minute-Stress](de/2026-12_wp33-psur-psusa-planning_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133359.svg)](https://doi.org/10.5281/zenodo.25133359)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133361.svg)](https://doi.org/10.5281/zenodo.25133361) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 34 | [RMP Compact: Additional Risk Minimisation and How to Prove It Works](en/2026-12_wp34-rmp-additional-risk-minimisation_en.pdf)<br><sub>German: [RMP kompakt: Zusätzliche Risikominimierung und wie man ihre Wirksamkeit belegt](de/2026-12_wp34-rmp-additional-risk-minimisation_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133363.svg)](https://doi.org/10.5281/zenodo.25133363)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133365.svg)](https://doi.org/10.5281/zenodo.25133365) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 35 | [From Audit Finding to Effective CAPA in Pharmacovigilance](en/2026-12_wp35-pv-audit-findings-capa_en.pdf)<br><sub>German: [Vom Auditbefund zur wirksamen CAPA in der Pharmakovigilanz](de/2026-12_wp35-pv-audit-findings-capa_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133367.svg)](https://doi.org/10.5281/zenodo.25133367)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133371.svg)](https://doi.org/10.5281/zenodo.25133371) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 36 | [Signal Management under GVP Module IX Rev. 2](en/2026-12_wp36-signal-management-gvp-ix_en.pdf)<br><sub>German: [Signalmanagement nach GVP-Modul IX Rev. 2](de/2026-12_wp36-signal-management-gvp-ix_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133373.svg)](https://doi.org/10.5281/zenodo.25133373)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133375.svg)](https://doi.org/10.5281/zenodo.25133375) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 37 | [Literature Monitoring in Pharmacovigilance](en/2026-12_wp37-literature-monitoring-gvp-vi_en.pdf)<br><sub>German: [Literaturrecherche in der Pharmakovigilanz](de/2026-12_wp37-literature-monitoring-gvp-vi_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133377.svg)](https://doi.org/10.5281/zenodo.25133377)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133379.svg)](https://doi.org/10.5281/zenodo.25133379) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 38 | [AI in Pharmacovigilance: What Regulators Expect in 2026](en/2026-12_wp38-ai-pv-regulatory-expectations_en.pdf)<br><sub>German: [KI in der Pharmakovigilanz: Was Behörden 2026 erwarten](de/2026-12_wp38-ai-pv-regulatory-expectations_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133381.svg)](https://doi.org/10.5281/zenodo.25133381)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133384.svg)](https://doi.org/10.5281/zenodo.25133384) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 
 ## Abstracts and citations (English editions)
 
@@ -619,6 +626,139 @@ Schilling, R. J. (2026). Pharmacovigilance KPIs: A catalogue of 40 performance i
 ORCID: https://orcid.org/0009-0007-7827-3286
 ```
 
+<a id="wp32-en"></a>
+
+### 32. The Stufenplanbeauftragter in Practice
+
+*Duties under section 63a of the German Medicinal Products Act and section 19 AMWHV, the interface with the EU QPPV, deputies and notification, and a 30-day plan for a new appointee*
+
+Schilling Vigilance White Paper No. 32, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp32-stufenplanbeauftragter_en.pdf`](en/2026-12_wp32-stufenplanbeauftragter_en.pdf) · German edition: [Der Stufenplanbeauftragte in der Praxis](#wp32-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133355.svg)](https://doi.org/10.5281/zenodo.25133355)
+
+Germany adds a national role next to the EU QPPV, not below it: the Stufenplanbeauftragter under section 63a AMG. This person collects and assesses reports of drug risks, coordinates the necessary measures and is responsible for the notification duties that concern drug risks. The role reaches further than EU pharmacovigilance: it covers quality defects, complaints, falsification and recalls with a risk to patients. This paper sets out the legal basis, the daily tasks, three operating models with the EU QPPV, the interfaces with the qualified person and the Informationsbeauftragter, deputies and notification of the person, the most common inspection findings, a twelve-question self-check and a 30-day plan for a new appointee.
+
+**Keywords:** pharmacovigilance · Stufenplanbeauftragter · AMG · Germany · EU QPPV · quality defects · recall · inspection readiness
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). The Stufenplanbeauftragter in Practice: Duties under section 63a of the German Medicinal Products Act and section 19 AMWHV, the interface with the EU QPPV, deputies and notification, and a 30-day plan for a new appointee (Schilling Vigilance White Paper No. 32, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25133355
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp33-en"></a>
+
+### 33. PSURs and PSUSAs Without Last-Minute Stress
+
+*Planning PBRERs from the EURD list, a 70-day timeline that starts before the data lock point, the PSUSA procedure and its outcomes, and the errors that assessors and inspectors find most often*
+
+Schilling Vigilance White Paper No. 33, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp33-psur-psusa-planning_en.pdf`](en/2026-12_wp33-psur-psusa-planning_en.pdf) · German edition: [PSUR und PSUSA ohne Last-Minute-Stress](#wp33-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133359.svg)](https://doi.org/10.5281/zenodo.25133359)
+
+Most PSUR problems are planning problems, not writing problems. The EURD list fixes the data lock point and the frequency for each active substance, and the MAH has 70 calendar days after the DLP to submit, or 90 days for intervals over 12 months. Teams that start at the DLP are already late. This paper shows how to run PSURs as a planned process: the legal frame and the exemptions for generics and other abridged authorisations, a PSUR calendar driven by the monthly EURD list, an internal timeline that starts 60 days before the DLP, the content that assessors look for, the PSUSA procedure from day 0 to the CHMP opinion or CMDh position, the ten most common errors, a pre-submission checklist for the QPPV sign-off and a self-check.
+
+**Keywords:** pharmacovigilance · PSUR · PBRER · PSUSA · EURD list · GVP Module VII · PRAC · generics
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). PSURs and PSUSAs Without Last-Minute Stress: Planning PBRERs from the EURD list, a 70-day timeline that starts before the data lock point, the PSUSA procedure and its outcomes, and the errors that assessors and inspectors find most often (Schilling Vigilance White Paper No. 33, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25133359
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp34-en"></a>
+
+### 34. RMP Compact: Additional Risk Minimisation and How to Prove It Works
+
+*When an EU risk management plan needs additional risk minimisation measures, how to choose the tool under GVP Module XVI Rev 3, and how to measure dissemination, knowledge, behaviour and health outcomes*
+
+Schilling Vigilance White Paper No. 34, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp34-rmp-additional-risk-minimisation_en.pdf`](en/2026-12_wp34-rmp-additional-risk-minimisation_en.pdf) · German edition: [RMP kompakt: Zusätzliche Risikominimierung und wie man ihre Wirksamkeit belegt](#wp34-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133363.svg)](https://doi.org/10.5281/zenodo.25133363)
+
+Additional risk minimisation measures are justified when a specific, important risk can be reduced by a specific action of a healthcare professional or patient, and routine measures alone will not make that action happen. GVP Module XVI Rev 3 separates educational and safety advice tools from risk minimisation control tools and describes how a measure works as a pathway from dissemination to knowledge, behaviour and health outcome. This paper explains the EU RMP in brief, the list of safety concerns, five questions to decide whether an additional measure is needed, the tools and when they fit, what to measure at each level of the pathway, practical rules for an evaluation plan, how to adapt or end a measure, common weaknesses and an RMP review checklist.
+
+**Keywords:** pharmacovigilance · risk management plan · additional risk minimisation · GVP Module XVI · GVP Module V · effectiveness evaluation · PASS · educational material
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). RMP Compact: Additional Risk Minimisation and How to Prove It Works: When an EU risk management plan needs additional risk minimisation measures, how to choose the tool under GVP Module XVI Rev 3, and how to measure dissemination, knowledge, behaviour and health outcomes (Schilling Vigilance White Paper No. 34, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25133363
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp35-en"></a>
+
+### 35. From Audit Finding to Effective CAPA in Pharmacovigilance
+
+*Grading findings under GVP Module IV, root cause analysis that goes beyond “human error”, CAPA plans that change controls, effectiveness checks with measurable criteria, and what belongs in the PSMF*
+
+Schilling Vigilance White Paper No. 35, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp35-pv-audit-findings-capa_en.pdf`](en/2026-12_wp35-pv-audit-findings-capa_en.pdf) · German edition: [Vom Auditbefund zur wirksamen CAPA in der Pharmakovigilanz](#wp35-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133367.svg)](https://doi.org/10.5281/zenodo.25133367)
+
+An audit is only as good as what changes afterwards. GVP Module IV asks for graded findings, corrective and preventive actions agreed with management and follow-up, and since February 2026 Implementing Regulation 2025/1466 requires major and critical deviations to be recorded in the PSMF. Yet inspectors keep finding CAPAs that blame human error, retrain and close without evidence that the problem stopped. This paper follows a finding from grading to closure: the GVP IV grades with PV examples, containment before analysis, root cause analysis that reaches systemic causes, a CAPA plan that changes controls, effectiveness criteria for typical PV findings, closure and PSMF update, CAPA KPIs for the QPPV and management, common weaknesses and a self-check.
+
+**Keywords:** pharmacovigilance · audit · CAPA · root cause analysis · effectiveness check · GVP Module IV · PSMF · quality system
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). From Audit Finding to Effective CAPA in Pharmacovigilance: Grading findings under GVP Module IV, root cause analysis that goes beyond “human error”, CAPA plans that change controls, effectiveness checks with measurable criteria, and what belongs in the PSMF (Schilling Vigilance White Paper No. 35, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25133367
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp36-en"></a>
+
+### 36. Signal Management under GVP Module IX Rev. 2
+
+*From detection to validation, prioritisation, assessment and action, with the evaluation criteria, timelines and records that marketing authorisation holders need since November 2026*
+
+Schilling Vigilance White Paper No. 36, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp36-signal-management-gvp-ix_en.pdf`](en/2026-12_wp36-signal-management-gvp-ix_en.pdf) · German edition: [Signalmanagement nach GVP-Modul IX Rev. 2](#wp36-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133373.svg)](https://doi.org/10.5281/zenodo.25133373)
+
+GVP Module IX Rev 2, in effect since 26 November 2026, ends the standalone signal notification of the EudraVigilance pilot: signals from all sources now run through the MAH's own signal management process. The MAH must detect signals with a documented and justified method, validate them against defined criteria, prioritise them throughout, assess validated signals with all available data and act through one of three routes: an emerging safety issue within 3 working days, a variation within 3 months of completing the assessment for important risks (6 months for other risks), or the PSUR. This paper walks through terms, sources, detection, the three groups of validation criteria, prioritisation, assessment and the routes, PRAC-led signals, quality requirements, internal timelines, common weaknesses and a self-check.
+
+**Keywords:** pharmacovigilance · signal management · GVP Module IX · signal validation · emerging safety issue · EudraVigilance · PRAC · signal detection
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). Signal Management under GVP Module IX Rev. 2: From detection to validation, prioritisation, assessment and action, with the evaluation criteria, timelines and records that marketing authorisation holders need since November 2026 (Schilling Vigilance White Paper No. 36, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25133373
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp37-en"></a>
+
+### 37. Literature Monitoring in Pharmacovigilance
+
+*Search frequency, databases, local literature, search construction, records and quality control under GVP Module VI, and how the EMA's Medical Literature Monitoring service fits in*
+
+Schilling Vigilance White Paper No. 37, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp37-literature-monitoring-gvp-vi_en.pdf`](en/2026-12_wp37-literature-monitoring-gvp-vi_en.pdf) · German edition: [Literaturrecherche in der Pharmakovigilanz](#wp37-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133377.svg)](https://doi.org/10.5281/zenodo.25133377)
+
+The literature is one of the few PV sources an inspector can check from the outside, which is why literature findings are frequent and easy to prove. MAHs search widely used reference databases such as Medline or Embase at least once a week, cover local journals in countries where they hold an authorisation, and do so from the submission of the marketing authorisation application for as long as the authorisation is active, marketed or not. Searches are built for recall: by active substance, without English-language or publication-type limits, with terms for death, pregnancy, overdose and medication error. This paper turns GVP VI into a search plan: frequency, databases, a local literature matrix, search construction, review and QC, day zero and exclusion criteria, the EMA's Medical Literature Monitoring service, records, vendors, common weaknesses and a self-check.
+
+**Keywords:** pharmacovigilance · literature monitoring · GVP Module VI · ICSR · Medical Literature Monitoring · Embase · local literature · search strategy
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). Literature Monitoring in Pharmacovigilance: Search frequency, databases, local literature, search construction, records and quality control under GVP Module VI, and how the EMA's Medical Literature Monitoring service fits in (Schilling Vigilance White Paper No. 37, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25133377
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp38-en"></a>
+
+### 38. AI in Pharmacovigilance: What Regulators Expect in 2026
+
+*A map of the EMA reflection paper, the EMA–FDA guiding principles, the FDA credibility framework, CIOMS Working Group XIV and the amended EU AI Act, with what is binding, what is not, and what an inspector will ask for*
+
+Schilling Vigilance White Paper No. 38, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp38-ai-pv-regulatory-expectations_en.pdf`](en/2026-12_wp38-ai-pv-regulatory-expectations_en.pdf) · German edition: [KI in der Pharmakovigilanz: Was Behörden 2026 erwarten](#wp38-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133381.svg)](https://doi.org/10.5281/zenodo.25133381)
+
+At the end of 2026 there is still no EU guideline written specifically for AI in pharmacovigilance, but the expectations are dense and consistent: the EMA reflection paper of 2024, the ten EMA–FDA guiding principles of January 2026, the FDA's draft credibility framework, the CIOMS Working Group XIV report of December 2025 and the EU AI Act as amended by Regulation (EU) 2026/1744. Most of these texts are not binding. What is binding is the PV legislation that applies to every computerised PV process: quality system, records, training and vendor oversight. This paper maps the documents, separates binding from non-binding, distils nine common expectations, rates typical PV use cases by risk, lists the evidence an inspector will ask for and closes with a watch list for 2027 and a self-check.
+
+**Keywords:** pharmacovigilance · artificial intelligence · EU AI Act · CIOMS Working Group XIV · EMA reflection paper · FDA · validation · human oversight
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). AI in Pharmacovigilance: What Regulators Expect in 2026: A map of the EMA reflection paper, the EMA–FDA guiding principles, the FDA credibility framework, CIOMS Working Group XIV and the amended EU AI Act, with what is binding, what is not, and what an inspector will ask for (Schilling Vigilance White Paper No. 38, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25133381
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
 ## License
 
 All white papers in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may share and adapt them for any purpose, provided you give appropriate credit.
@@ -675,6 +815,13 @@ Website: [schilling-vigilance.com](https://schilling-vigilance.com) · ORCID: [0
 | 29 | [Schwangerschaft und Stillzeit in der Pharmakovigilanz](de/2026-12_wp29-pregnancy-breastfeeding-gvp-p-iii_de.pdf)<br><sub>Englisch: [Pregnancy and Breastfeeding in Pharmacovigilance](en/2026-12_wp29-pregnancy-breastfeeding-gvp-p-iii_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126813.svg)](https://doi.org/10.5281/zenodo.25126813)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126811.svg)](https://doi.org/10.5281/zenodo.25126811) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 30 | [Rote-Hand-Brief und DHPC](de/2026-12_wp30-dhpc-rote-hand-brief_de.pdf)<br><sub>Englisch: [DHPC and Rote-Hand-Brief](en/2026-12_wp30-dhpc-rote-hand-brief_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126821.svg)](https://doi.org/10.5281/zenodo.25126821)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126815.svg)](https://doi.org/10.5281/zenodo.25126815) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 31 | [Kennzahlen in der Pharmakovigilanz](de/2026-12_wp31-pharmacovigilance-kpis_de.pdf)<br><sub>Englisch: [Pharmacovigilance KPIs](en/2026-12_wp31-pharmacovigilance-kpis_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126825.svg)](https://doi.org/10.5281/zenodo.25126825)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126823.svg)](https://doi.org/10.5281/zenodo.25126823) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 32 | [Der Stufenplanbeauftragte in der Praxis](de/2026-12_wp32-stufenplanbeauftragter_de.pdf)<br><sub>Englisch: [The Stufenplanbeauftragter in Practice](en/2026-12_wp32-stufenplanbeauftragter_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133357.svg)](https://doi.org/10.5281/zenodo.25133357)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133355.svg)](https://doi.org/10.5281/zenodo.25133355) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 33 | [PSUR und PSUSA ohne Last-Minute-Stress](de/2026-12_wp33-psur-psusa-planning_de.pdf)<br><sub>Englisch: [PSURs and PSUSAs Without Last-Minute Stress](en/2026-12_wp33-psur-psusa-planning_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133361.svg)](https://doi.org/10.5281/zenodo.25133361)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133359.svg)](https://doi.org/10.5281/zenodo.25133359) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 34 | [RMP kompakt: Zusätzliche Risikominimierung und wie man ihre Wirksamkeit belegt](de/2026-12_wp34-rmp-additional-risk-minimisation_de.pdf)<br><sub>Englisch: [RMP Compact: Additional Risk Minimisation and How to Prove It Works](en/2026-12_wp34-rmp-additional-risk-minimisation_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133365.svg)](https://doi.org/10.5281/zenodo.25133365)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133363.svg)](https://doi.org/10.5281/zenodo.25133363) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 35 | [Vom Auditbefund zur wirksamen CAPA in der Pharmakovigilanz](de/2026-12_wp35-pv-audit-findings-capa_de.pdf)<br><sub>Englisch: [From Audit Finding to Effective CAPA in Pharmacovigilance](en/2026-12_wp35-pv-audit-findings-capa_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133371.svg)](https://doi.org/10.5281/zenodo.25133371)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133367.svg)](https://doi.org/10.5281/zenodo.25133367) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 36 | [Signalmanagement nach GVP-Modul IX Rev. 2](de/2026-12_wp36-signal-management-gvp-ix_de.pdf)<br><sub>Englisch: [Signal Management under GVP Module IX Rev. 2](en/2026-12_wp36-signal-management-gvp-ix_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133375.svg)](https://doi.org/10.5281/zenodo.25133375)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133373.svg)](https://doi.org/10.5281/zenodo.25133373) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 37 | [Literaturrecherche in der Pharmakovigilanz](de/2026-12_wp37-literature-monitoring-gvp-vi_de.pdf)<br><sub>Englisch: [Literature Monitoring in Pharmacovigilance](en/2026-12_wp37-literature-monitoring-gvp-vi_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133379.svg)](https://doi.org/10.5281/zenodo.25133379)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133377.svg)](https://doi.org/10.5281/zenodo.25133377) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 38 | [KI in der Pharmakovigilanz: Was Behörden 2026 erwarten](de/2026-12_wp38-ai-pv-regulatory-expectations_de.pdf)<br><sub>Englisch: [AI in Pharmacovigilance: What Regulators Expect in 2026](en/2026-12_wp38-ai-pv-regulatory-expectations_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133384.svg)](https://doi.org/10.5281/zenodo.25133384)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133381.svg)](https://doi.org/10.5281/zenodo.25133381) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 
 ## Kurzfassungen und Zitierhinweise (deutsche Fassungen)
 
@@ -1245,6 +1392,139 @@ Jedes PSMF muss Leistungsindikatoren und ihre Ergebnisse auflisten, doch Inspekt
 
 ```text
 Schilling, R. J. (2026). Kennzahlen in der Pharmakovigilanz: Ein Katalog von 40 Leistungsindikatoren für das Pharmakovigilanz-System, mit Formeln, Datenquellen, vorgeschlagenen Zielwerten und der Eskalationslogik, die EU-Inspektoren im PSMF sehen wollen (Schilling Vigilance White Paper Nr. 31, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25126825
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp32-de"></a>
+
+### 32. Der Stufenplanbeauftragte in der Praxis
+
+*Pflichten nach § 63a AMG und § 19 AMWHV, Zusammenspiel mit der EU-QPPV, Vertretung und Mitteilung sowie ein 30-Tage-Plan für neu Bestellte*
+
+Schilling Vigilance White Paper Nr. 32, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp32-stufenplanbeauftragter_de.pdf`](de/2026-12_wp32-stufenplanbeauftragter_de.pdf) · Englische Originalfassung: [The Stufenplanbeauftragter in Practice](#wp32-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133357.svg)](https://doi.org/10.5281/zenodo.25133357)
+
+Deutschland stellt der EU-QPPV eine nationale Rolle zur Seite, nicht unter sie: den Stufenplanbeauftragten nach § 63a AMG. Er sammelt und bewertet Meldungen über Arzneimittelrisiken, koordiniert die notwendigen Maßnahmen und ist für die Anzeigepflichten verantwortlich, die Arzneimittelrisiken betreffen. Die Rolle reicht weiter als die EU-Pharmakovigilanz: Sie umfasst Qualitätsmängel, Beanstandungen, Fälschungen und Rückrufe mit Risiko für Patienten. Das Whitepaper beschreibt die Rechtsgrundlage, die täglichen Aufgaben, drei Organisationsmodelle mit der EU-QPPV, die Schnittstellen zur sachkundigen Person und zum Informationsbeauftragten, Vertretung und Mitteilung der Person, die häufigsten Inspektionsfeststellungen, einen Selbstcheck mit zwölf Fragen und einen 30-Tage-Plan für neu Bestellte.
+
+**Schlagwörter:** Pharmakovigilanz · Stufenplanbeauftragter · AMG · Deutschland · EU-QPPV · Qualitätsmängel · Rückruf · Inspektionsbereitschaft
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). Der Stufenplanbeauftragte in der Praxis: Pflichten nach § 63a AMG und § 19 AMWHV, Zusammenspiel mit der EU-QPPV, Vertretung und Mitteilung sowie ein 30-Tage-Plan für neu Bestellte (Schilling Vigilance White Paper Nr. 32, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25133357
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp33-de"></a>
+
+### 33. PSUR und PSUSA ohne Last-Minute-Stress
+
+*PBRER-Planung nach der EURD-Liste, ein 70-Tage-Zeitplan, der vor dem Datenstichtag beginnt, das PSUSA-Verfahren und seine Ergebnisse sowie die Fehler, die Gutachter und Inspektoren am häufigsten finden*
+
+Schilling Vigilance White Paper Nr. 33, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp33-psur-psusa-planning_de.pdf`](de/2026-12_wp33-psur-psusa-planning_de.pdf) · Englische Originalfassung: [PSURs and PSUSAs Without Last-Minute Stress](#wp33-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133361.svg)](https://doi.org/10.5281/zenodo.25133361)
+
+Die meisten PSUR-Probleme sind Planungsprobleme, keine Schreibprobleme. Die EURD-Liste legt Datenstichtag und Frequenz je Wirkstoff fest, und der Zulassungsinhaber hat 70 Kalendertage nach dem DLP für die Einreichung, bei Intervallen über 12 Monaten 90 Tage. Wer am DLP beginnt, ist schon spät dran. Das Whitepaper zeigt, wie PSURs als geplanter Prozess laufen: der rechtliche Rahmen und die Ausnahmen für Generika und andere verkürzte Zulassungen, ein PSUR-Kalender auf Basis der monatlichen EURD-Liste, ein interner Zeitplan ab 60 Tagen vor dem DLP, die Inhalte, auf die Gutachter achten, das PSUSA-Verfahren von Tag 0 bis zur CHMP-Stellungnahme oder CMDh-Position, die zehn häufigsten Fehler, eine Checkliste für die QPPV-Freigabe und ein Selbstcheck.
+
+**Schlagwörter:** Pharmakovigilanz · PSUR · PBRER · PSUSA · EURD-Liste · GVP-Modul VII · PRAC · Generika
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). PSUR und PSUSA ohne Last-Minute-Stress: PBRER-Planung nach der EURD-Liste, ein 70-Tage-Zeitplan, der vor dem Datenstichtag beginnt, das PSUSA-Verfahren und seine Ergebnisse sowie die Fehler, die Gutachter und Inspektoren am häufigsten finden (Schilling Vigilance White Paper Nr. 33, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25133361
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp34-de"></a>
+
+### 34. RMP kompakt: Zusätzliche Risikominimierung und wie man ihre Wirksamkeit belegt
+
+*Wann ein EU-Risikomanagementplan zusätzliche Maßnahmen zur Risikominimierung braucht, wie man das Instrument nach GVP-Modul XVI Rev 3 wählt und wie man Verbreitung, Wissen, Verhalten und gesundheitliche Ergebnisse misst*
+
+Schilling Vigilance White Paper Nr. 34, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp34-rmp-additional-risk-minimisation_de.pdf`](de/2026-12_wp34-rmp-additional-risk-minimisation_de.pdf) · Englische Originalfassung: [RMP Compact: Additional Risk Minimisation and How to Prove It Works](#wp34-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133365.svg)](https://doi.org/10.5281/zenodo.25133365)
+
+Zusätzliche Maßnahmen zur Risikominimierung sind gerechtfertigt, wenn sich ein konkretes, wichtiges Risiko durch eine konkrete Handlung von Fachkreisen oder Patienten verringern lässt und Routinemaßnahmen allein diese Handlung nicht auslösen. GVP-Modul XVI Rev 3 unterscheidet Schulungs- und Sicherheitshinweis-Instrumente von Kontrollinstrumenten und beschreibt die Wirkung einer Maßnahme als Pfad von der Verbreitung über Wissen und Verhalten bis zum gesundheitlichen Ergebnis. Das Whitepaper erklärt den EU-RMP in Kürze, die Liste der Sicherheitsbedenken, fünf Fragen zur Entscheidung über eine zusätzliche Maßnahme, die Instrumente und wann sie passen, was auf jeder Stufe zu messen ist, Regeln für einen Evaluierungsplan, wie man eine Maßnahme anpasst oder beendet, häufige Schwächen und eine RMP-Prüfliste.
+
+**Schlagwörter:** Pharmakovigilanz · Risikomanagementplan · zusätzliche Risikominimierung · GVP-Modul XVI · GVP-Modul V · Wirksamkeitsbewertung · PASS · Schulungsmaterial
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). RMP kompakt: Zusätzliche Risikominimierung und wie man ihre Wirksamkeit belegt: Wann ein EU-Risikomanagementplan zusätzliche Maßnahmen zur Risikominimierung braucht, wie man das Instrument nach GVP-Modul XVI Rev 3 wählt und wie man Verbreitung, Wissen, Verhalten und gesundheitliche Ergebnisse misst (Schilling Vigilance White Paper Nr. 34, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25133365
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp35-de"></a>
+
+### 35. Vom Auditbefund zur wirksamen CAPA in der Pharmakovigilanz
+
+*Befunde nach GVP-Modul IV einstufen, Ursachenanalyse jenseits von „menschlichem Versagen“, CAPA-Pläne, die Kontrollen ändern, Wirksamkeitsprüfungen mit messbaren Kriterien und was ins PSMF gehört*
+
+Schilling Vigilance White Paper Nr. 35, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp35-pv-audit-findings-capa_de.pdf`](de/2026-12_wp35-pv-audit-findings-capa_de.pdf) · Englische Originalfassung: [From Audit Finding to Effective CAPA in Pharmacovigilance](#wp35-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133371.svg)](https://doi.org/10.5281/zenodo.25133371)
+
+Ein Audit ist nur so gut wie das, was sich danach ändert. GVP-Modul IV verlangt eingestufte Befunde, mit dem Management abgestimmte Korrektur- und Vorbeugemaßnahmen und deren Nachverfolgung, und seit Februar 2026 verlangt die Durchführungsverordnung 2025/1466, schwerwiegende und kritische Abweichungen im PSMF festzuhalten. Dennoch finden Inspektoren immer wieder CAPAs, die menschliches Versagen benennen, nachschulen und ohne Beleg schließen, dass das Problem aufgehört hat. Das Whitepaper begleitet einen Befund von der Einstufung bis zum Abschluss: die Einstufungen nach GVP IV mit PV-Beispielen, Eindämmung vor Analyse, eine Ursachenanalyse bis zu systemischen Ursachen, ein CAPA-Plan, der Kontrollen ändert, Wirksamkeitskriterien für typische PV-Befunde, Abschluss und PSMF-Aktualisierung, CAPA-Kennzahlen für QPPV und Management, häufige Schwächen und ein Selbstcheck.
+
+**Schlagwörter:** Pharmakovigilanz · Audit · CAPA · Ursachenanalyse · Wirksamkeitsprüfung · GVP-Modul IV · PSMF · Qualitätssystem
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). Vom Auditbefund zur wirksamen CAPA in der Pharmakovigilanz: Befunde nach GVP-Modul IV einstufen, Ursachenanalyse jenseits von „menschlichem Versagen“, CAPA-Pläne, die Kontrollen ändern, Wirksamkeitsprüfungen mit messbaren Kriterien und was ins PSMF gehört (Schilling Vigilance White Paper Nr. 35, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25133371
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp36-de"></a>
+
+### 36. Signalmanagement nach GVP-Modul IX Rev. 2
+
+*Von der Erkennung über Validierung, Priorisierung und Bewertung bis zur Maßnahme, mit den Bewertungskriterien, Fristen und Aufzeichnungen, die Zulassungsinhaber seit November 2026 brauchen*
+
+Schilling Vigilance White Paper Nr. 36, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp36-signal-management-gvp-ix_de.pdf`](de/2026-12_wp36-signal-management-gvp-ix_de.pdf) · Englische Originalfassung: [Signal Management under GVP Module IX Rev. 2](#wp36-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133375.svg)](https://doi.org/10.5281/zenodo.25133375)
+
+GVP-Modul IX Rev 2, in Kraft seit 26. November 2026, beendet die eigenständige Signalmeldung des EudraVigilance-Pilotprojekts: Signale aus allen Quellen laufen nun durch den eigenen Signalmanagement-Prozess des Zulassungsinhabers. Er muss Signale mit einer dokumentierten und begründeten Methode erkennen, anhand festgelegter Kriterien validieren, durchgehend priorisieren, validierte Signale mit allen verfügbaren Daten bewerten und über einen von drei Wegen handeln: ein Emerging Safety Issue binnen 3 Arbeitstagen, eine Änderungsanzeige binnen 3 Monaten nach Abschluss der Bewertung bei wichtigen Risiken (6 Monate bei anderen Risiken) oder den PSUR. Das Whitepaper behandelt Begriffe, Quellen, Erkennung, die drei Gruppen von Validierungskriterien, Priorisierung, Bewertung und die drei Wege, Signale unter Federführung des PRAC, Qualitätsanforderungen, interne Fristen, häufige Schwächen und einen Selbstcheck.
+
+**Schlagwörter:** Pharmakovigilanz · Signalmanagement · GVP-Modul IX · Signalvalidierung · Emerging Safety Issue · EudraVigilance · PRAC · Signaldetektion
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). Signalmanagement nach GVP-Modul IX Rev. 2: Von der Erkennung über Validierung, Priorisierung und Bewertung bis zur Maßnahme, mit den Bewertungskriterien, Fristen und Aufzeichnungen, die Zulassungsinhaber seit November 2026 brauchen (Schilling Vigilance White Paper Nr. 36, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25133375
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp37-de"></a>
+
+### 37. Literaturrecherche in der Pharmakovigilanz
+
+*Suchfrequenz, Datenbanken, lokale Literatur, Suchaufbau, Aufzeichnungen und Qualitätskontrolle nach GVP-Modul VI, und wie das Medical Literature Monitoring der EMA hineinpasst*
+
+Schilling Vigilance White Paper Nr. 37, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp37-literature-monitoring-gvp-vi_de.pdf`](de/2026-12_wp37-literature-monitoring-gvp-vi_de.pdf) · Englische Originalfassung: [Literature Monitoring in Pharmacovigilance](#wp37-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133379.svg)](https://doi.org/10.5281/zenodo.25133379)
+
+Die Literatur ist eine der wenigen PV-Quellen, die ein Inspektor von außen prüfen kann; deshalb sind Feststellungen zur Literaturrecherche häufig und leicht zu belegen. Zulassungsinhaber durchsuchen gängige Referenzdatenbanken wie Medline oder Embase mindestens einmal pro Woche, erfassen lokale Fachzeitschriften in Ländern mit Zulassung, und zwar ab Einreichung des Zulassungsantrags, solange die Zulassung besteht, vermarktet oder nicht. Suchen werden auf Vollständigkeit angelegt: nach Wirkstoff, ohne Beschränkung auf englische Sprache oder Publikationstyp, mit Begriffen für Tod, Schwangerschaft, Überdosierung und Medikationsfehler. Das Whitepaper übersetzt GVP VI in einen Suchplan: Frequenz, Datenbanken, eine Matrix für lokale Literatur, Suchaufbau, Sichtung und QC, Tag null und Ausschlusskriterien, das Medical Literature Monitoring der EMA, Aufzeichnungen, Dienstleister, häufige Schwächen und ein Selbstcheck.
+
+**Schlagwörter:** Pharmakovigilanz · Literaturrecherche · GVP-Modul VI · ICSR · Medical Literature Monitoring · Embase · lokale Literatur · Suchstrategie
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). Literaturrecherche in der Pharmakovigilanz: Suchfrequenz, Datenbanken, lokale Literatur, Suchaufbau, Aufzeichnungen und Qualitätskontrolle nach GVP-Modul VI, und wie das Medical Literature Monitoring der EMA hineinpasst (Schilling Vigilance White Paper Nr. 37, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25133379
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp38-de"></a>
+
+### 38. KI in der Pharmakovigilanz: Was Behörden 2026 erwarten
+
+*Eine Landkarte aus EMA-Reflexionspapier, EMA-FDA-Leitprinzipien, FDA-Glaubwürdigkeitsrahmen, CIOMS-Arbeitsgruppe XIV und geändertem EU AI Act, mit dem, was verbindlich ist, was nicht, und wonach ein Inspektor fragt*
+
+Schilling Vigilance White Paper Nr. 38, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp38-ai-pv-regulatory-expectations_de.pdf`](de/2026-12_wp38-ai-pv-regulatory-expectations_de.pdf) · Englische Originalfassung: [AI in Pharmacovigilance: What Regulators Expect in 2026](#wp38-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133384.svg)](https://doi.org/10.5281/zenodo.25133384)
+
+Ende 2026 gibt es noch keine EU-Leitlinie, die eigens für KI in der Pharmakovigilanz geschrieben ist, aber die Erwartungen sind dicht und stimmig: das EMA-Reflexionspapier von 2024, die zehn EMA-FDA-Leitprinzipien vom Januar 2026, der Entwurf des FDA-Glaubwürdigkeitsrahmens, der Bericht der CIOMS-Arbeitsgruppe XIV vom Dezember 2025 und der EU AI Act in der Fassung der Verordnung (EU) 2026/1744. Die meisten dieser Texte sind nicht verbindlich. Verbindlich ist das PV-Recht, das für jeden computergestützten PV-Prozess gilt: Qualitätssystem, Aufzeichnungen, Schulung und Dienstleisterüberwachung. Das Whitepaper ordnet die Dokumente, trennt Verbindliches von Unverbindlichem, fasst neun gemeinsame Erwartungen zusammen, stuft typische PV-Anwendungsfälle nach Risiko ein, listet die Nachweise, nach denen ein Inspektor fragt, und schließt mit einer Beobachtungsliste für 2027 und einem Selbstcheck.
+
+**Schlagwörter:** Pharmakovigilanz · künstliche Intelligenz · EU AI Act · CIOMS-Arbeitsgruppe XIV · EMA-Reflexionspapier · FDA · Validierung · menschliche Aufsicht
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). KI in der Pharmakovigilanz: Was Behörden 2026 erwarten: Eine Landkarte aus EMA-Reflexionspapier, EMA-FDA-Leitprinzipien, FDA-Glaubwürdigkeitsrahmen, CIOMS-Arbeitsgruppe XIV und geändertem EU AI Act, mit dem, was verbindlich ist, was nicht, und wonach ein Inspektor fragt (Schilling Vigilance White Paper Nr. 38, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25133384
 ORCID: https://orcid.org/0009-0007-7827-3286
 ```
 
