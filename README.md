@@ -40,6 +40,12 @@ Website: [schilling-vigilance.com](https://schilling-vigilance.com) · ORCID: [0
 | 23 | [Monitoring EudraVigilance as a Marketing Authorisation Holder](en/2026-12_wp23-eudravigilance-monitoring-mahs_en.pdf)<br><sub>German: [EudraVigilance-Monitoring durch Zulassungsinhaber](de/2026-12_wp23-eudravigilance-monitoring-mahs_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25118177.svg)](https://doi.org/10.5281/zenodo.25118177)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25118179.svg)](https://doi.org/10.5281/zenodo.25118179) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 24 | [Setting the Risk in Risk-Based Pharmacovigilance Audits](en/2026-12_wp24-risk-based-pv-audit-risk-assessment_en.pdf)<br><sub>German: [Das Risiko in risikobasierten PV-Audits festlegen](de/2026-12_wp24-risk-based-pv-audit-risk-assessment_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25119957.svg)](https://doi.org/10.5281/zenodo.25119957)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25119962.svg)](https://doi.org/10.5281/zenodo.25119962) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 25 | [Archiving Pharmacovigilance Records](en/2026-12_wp25-archiving-pharmacovigilance-records_en.pdf)<br><sub>German: [Archivierung von Pharmakovigilanz-Unterlagen](de/2026-12_wp25-archiving-pharmacovigilance-records_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25121954.svg)](https://doi.org/10.5281/zenodo.25121954)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25121956.svg)](https://doi.org/10.5281/zenodo.25121956) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 26 | [ICH E2D(R1) in Practice](en/2026-12_wp26-ich-e2d-r1-in-practice_en.pdf)<br><sub>German: [ICH E2D(R1) in der Praxis](de/2026-12_wp26-ich-e2d-r1-in-practice_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126797.svg)](https://doi.org/10.5281/zenodo.25126797)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126799.svg)](https://doi.org/10.5281/zenodo.25126799) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 27 | [ICSR Reporting Deadlines in the EU, UK, US and Switzerland](en/2026-12_wp27-icsr-reporting-deadlines_en.pdf)<br><sub>German: [ICSR-Meldefristen in der EU, im Vereinigten Königreich, in den USA und in der Schweiz](de/2026-12_wp27-icsr-reporting-deadlines_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126803.svg)](https://doi.org/10.5281/zenodo.25126803)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126805.svg)](https://doi.org/10.5281/zenodo.25126805) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 28 | [ICH M14 in Practice: Safety Studies with Real-World Data](en/2026-12_wp28-ich-m14-real-world-data_en.pdf)<br><sub>German: [ICH M14 in der Praxis: Sicherheitsstudien mit Real-World-Daten](de/2026-12_wp28-ich-m14-real-world-data_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126807.svg)](https://doi.org/10.5281/zenodo.25126807)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126809.svg)](https://doi.org/10.5281/zenodo.25126809) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 29 | [Pregnancy and Breastfeeding in Pharmacovigilance](en/2026-12_wp29-pregnancy-breastfeeding-gvp-p-iii_en.pdf)<br><sub>German: [Schwangerschaft und Stillzeit in der Pharmakovigilanz](de/2026-12_wp29-pregnancy-breastfeeding-gvp-p-iii_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126811.svg)](https://doi.org/10.5281/zenodo.25126811)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126813.svg)](https://doi.org/10.5281/zenodo.25126813) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 30 | [DHPC and Rote-Hand-Brief](en/2026-12_wp30-dhpc-rote-hand-brief_en.pdf)<br><sub>German: [Rote-Hand-Brief und DHPC](de/2026-12_wp30-dhpc-rote-hand-brief_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126815.svg)](https://doi.org/10.5281/zenodo.25126815)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126821.svg)](https://doi.org/10.5281/zenodo.25126821) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 31 | [Pharmacovigilance KPIs](en/2026-12_wp31-pharmacovigilance-kpis_en.pdf)<br><sub>German: [Kennzahlen in der Pharmakovigilanz](de/2026-12_wp31-pharmacovigilance-kpis_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126823.svg)](https://doi.org/10.5281/zenodo.25126823)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126825.svg)](https://doi.org/10.5281/zenodo.25126825) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 
 ## Abstracts and citations (English editions)
 
@@ -499,6 +505,120 @@ Schilling, R. J. (2026). Archiving Pharmacovigilance Records: A practical guide 
 ORCID: https://orcid.org/0009-0007-7827-3286
 ```
 
+<a id="wp26-en"></a>
+
+### 26. ICH E2D(R1) in Practice
+
+*Spontaneous or solicited, patient support programmes, social media, literature and day zero: what the revised ICSR guideline changes for marketing authorisation holders in the EU, applicable since 18 September 2026*
+
+Schilling Vigilance White Paper No. 26, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp26-ich-e2d-r1-in-practice_en.pdf`](en/2026-12_wp26-ich-e2d-r1-in-practice_en.pdf) · German edition: [ICH E2D(R1) in der Praxis](#wp26-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126797.svg)](https://doi.org/10.5281/zenodo.25126797)
+
+For twenty years the 2003 ICH E2D guideline decided how a company classified a post-approval report: spontaneous or solicited, valid or not, and when the clock started. Patient support programmes, social listening, apps and studies on health-record data came later. ICH E2D(R1) closes that gap; in the EU it took effect on 18 March 2026 and has applied in full since 18 September 2026. This paper explains the five changes that matter in daily work: the organised data collection system (ODCS) as the test for solicited reports, with written documentation for ODCS that run without a protocol; patient support programmes defined by two-way communication; digital platforms under or outside the MAH's responsibility; the split between primary data collection and secondary use of data in non-interventional studies; and clearer literature rules. It adds a decision tree, an ODCS documentation template, a PSP classification table, day-zero rules per source, a self-check and a 60-day catch-up plan.
+
+**Keywords:** pharmacovigilance · ICH E2D(R1) · ICSR · solicited reports · patient support programmes · digital media · GVP Module VI · day zero
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). ICH E2D(R1) in Practice: Spontaneous or solicited, patient support programmes, social media, literature and day zero: what the revised ICSR guideline changes for marketing authorisation holders in the EU, applicable since 18 September 2026 (Schilling Vigilance White Paper No. 26, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25126797
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp27-en"></a>
+
+### 27. ICSR Reporting Deadlines in the EU, UK, US and Switzerland
+
+*One comparison for marketed products and clinical-trial SUSARs: what to report, to whom, within how many days, and when day zero starts*
+
+Schilling Vigilance White Paper No. 27, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp27-icsr-reporting-deadlines_en.pdf`](en/2026-12_wp27-icsr-reporting-deadlines_en.pdf) · German edition: [ICSR-Meldefristen in der EU, im Vereinigten Königreich, in den USA und in der Schweiz](#wp27-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126803.svg)](https://doi.org/10.5281/zenodo.25126803)
+
+Fifteen days is the deadline every PV team knows, and the source of more compliance gaps than any other, because four regulators use it for different things. The EU counts 15 days for every serious case worldwide and 90 days for non-serious EEA cases. The US counts 15 days only for serious and unexpected cases; the rest goes into quarterly or annual periodic reports. The UK follows the EU pattern for UK cases and adds serious non-UK cases, with the EMA as a second recipient for many products since the Windsor Framework. Switzerland counts 15 days for serious Swiss cases and 60 days for non-serious Swiss cases that are not yet known; foreign cases are summarised as safety signals. Clinical-trial SUSARs follow 7 and 15 days everywhere. The paper gives a master table, one section per jurisdiction, the SUSAR table, day-zero rules, an internal 15-day budget, partner timelines and the eight mistakes that most often cause late reports.
+
+**Keywords:** pharmacovigilance · ICSR · reporting timelines · SUSAR · EU · United Kingdom · United States · Switzerland
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). ICSR Reporting Deadlines in the EU, UK, US and Switzerland: One comparison for marketed products and clinical-trial SUSARs: what to report, to whom, within how many days, and when day zero starts (Schilling Vigilance White Paper No. 27, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25126803
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp28-en"></a>
+
+### 28. ICH M14 in Practice: Safety Studies with Real-World Data
+
+*From research question to fit-for-use data, design, bias control and reporting: what the first harmonised guideline on non-interventional safety studies expects, in effect in the EU since 18 March 2026*
+
+Schilling Vigilance White Paper No. 28, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp28-ich-m14-real-world-data_en.pdf`](en/2026-12_wp28-ich-m14-real-world-data_en.pdf) · German edition: [ICH M14 in der Praxis: Sicherheitsstudien mit Real-World-Daten](#wp28-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126807.svg)](https://doi.org/10.5281/zenodo.25126807)
+
+When a safety concern needs more than spontaneous reports, the answer is often a study in health records, claims or registries. Until 2026 every region had its own guidance, and protocols written for one regulator were questioned by the next. ICH M14 is the first harmonised guideline for such studies; it took effect in the EU on 18 March 2026. It prescribes a way of thinking rather than a design: answer the research question, not fit a data source. Around that sits a ten-step framework, a structured research question such as PICOTS, a feasibility assessment in at least two phases that tests whether data are fit for use, explicit design choices, a written plan against bias and confounding, validation of key variables and inspectable documentation. This paper translates M14 for PV teams: what a PASS protocol must show, what to ask a CRO, which study events become ICSRs and what PRAC will ask, with a protocol checklist and a self-check.
+
+**Keywords:** pharmacovigilance · ICH M14 · real-world data · PASS · pharmacoepidemiology · non-interventional studies · bias · GVP Module VIII
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). ICH M14 in Practice: Safety Studies with Real-World Data: From research question to fit-for-use data, design, bias control and reporting: what the first harmonised guideline on non-interventional safety studies expects, in effect in the EU since 18 March 2026 (Schilling Vigilance White Paper No. 28, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25126807
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp29-en"></a>
+
+### 29. Pregnancy and Breastfeeding in Pharmacovigilance
+
+*GVP P.III in practice (in effect since 9 February 2026) and Module XVI Addendum I on embryo-fetal risks: case handling, ICSR rules, follow-up, PSUR tables, signals, studies and pregnancy prevention programmes*
+
+Schilling Vigilance White Paper No. 29, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp29-pregnancy-breastfeeding-gvp-p-iii_en.pdf`](en/2026-12_wp29-pregnancy-breastfeeding-gvp-p-iii_en.pdf) · German edition: [Schwangerschaft und Stillzeit in der Pharmakovigilanz](#wp29-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126811.svg)](https://doi.org/10.5281/zenodo.25126811)
+
+Pregnancy cases often arrive without an adverse reaction, may concern two or more patients and can take a year to resolve. Since 9 February 2026 the EU rules for them sit in one chapter, GVP P.III, and since 29 August 2025 Module XVI Addendum I sets out risk minimisation for products with embryo-fetal risks, up to a pregnancy prevention programme. P.III fixes the terms, confirms that every congenital anomaly is serious and that an exposure with a normal outcome is not an ICSR unless the MA or RMP requires it, and sets coding rules for pregnancy and breastfeeding. It recommends follow-up at birth, at three months and in specific cases at twelve months, a standard questionnaire, a fixed PSUR outcome table and the EudraVigilance pregnancy algorithm for signal detection. This paper turns both documents into working rules with three figures, fifteen tables, a role split and a self-check.
+
+**Keywords:** pharmacovigilance · pregnancy · breastfeeding · GVP P.III · pregnancy prevention programme · embryo-fetal risk · ICSR · PSUR
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). Pregnancy and Breastfeeding in Pharmacovigilance: GVP P.III in practice (in effect since 9 February 2026) and Module XVI Addendum I on embryo-fetal risks: case handling, ICSR rules, follow-up, PSUR tables, signals, studies and pregnancy prevention programmes (Schilling Vigilance White Paper No. 29, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25126811
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp30-en"></a>
+
+### 30. DHPC and Rote-Hand-Brief
+
+*Direct healthcare professional communications under GVP Module XV: when a letter is needed, who agrees it, how it is translated, sent and measured, and how the German Rote-Hand-Brief, Informationsbrief and Blaue Hand fit in*
+
+Schilling Vigilance White Paper No. 30, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp30-dhpc-rote-hand-brief_en.pdf`](en/2026-12_wp30-dhpc-rote-hand-brief_en.pdf) · German edition: [Rote-Hand-Brief und DHPC](#wp30-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126815.svg)](https://doi.org/10.5281/zenodo.25126815)
+
+A direct healthcare professional communication (DHPC) is the safety tool that reaches the individual doctor or pharmacist directly; in Germany it carries the red hand. GVP Module XV sets the rules. A DHPC should be sent when immediate action is needed, such as a suspension, a new contraindication, a dose change or a supply problem that harms care, and should be considered for new major warnings, new or changed risks, lower efficacy or risks still under assessment. Content and communication plan are agreed with the EMA, the reference member state or the national authorities before sending. The MAH allows at least two working days for comments, gets translations reviewed within four to five working days, sends on the agreed date and reports how many professionals received it. This paper covers the process, the Annex II templates, several MAHs sharing one letter, the German Rote-Hand-Brief, Informationsbrief and Blaue Hand, metrics, common mistakes and a self-check.
+
+**Keywords:** pharmacovigilance · DHPC · Rote-Hand-Brief · safety communication · GVP Module XV · risk minimisation · BfArM · PEI
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). DHPC and Rote-Hand-Brief: Direct healthcare professional communications under GVP Module XV: when a letter is needed, who agrees it, how it is translated, sent and measured, and how the German Rote-Hand-Brief, Informationsbrief and Blaue Hand fit in (Schilling Vigilance White Paper No. 30, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25126815
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp31-en"></a>
+
+### 31. Pharmacovigilance KPIs
+
+*A catalogue of 40 performance indicators for the pharmacovigilance system, with formulas, data sources, proposed targets and the escalation logic that EU inspectors expect to see in the PSMF*
+
+Schilling Vigilance White Paper No. 31, Version 1.0 · 12 December 2026 · PDF: [`en/2026-12_wp31-pharmacovigilance-kpis_en.pdf`](en/2026-12_wp31-pharmacovigilance-kpis_en.pdf) · German edition: [Kennzahlen in der Pharmakovigilanz](#wp31-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126823.svg)](https://doi.org/10.5281/zenodo.25126823)
+
+Every PSMF must list performance indicators and their results, but inspectors often find indicators that measure activity, percentages without a denominator and red figures without corrective action. Under Implementing Regulation 520/2012, indicators may be used to monitor PV performance continuously, and their list and actual results belong in the PSMF annex, with targets described and explained. As a minimum the PSMF shows 15-day and 90-day ICSR timeliness over the past year, submission quality, PSUR timeliness, tracking of safety variations and adherence to RMP commitments. This paper gives a working catalogue of 40 KPIs in five process groups, each with formula, data source and proposed target, a ten-field KPI passport, an escalation logic for misses, the PSMF content, the eight most common mistakes and a self-check.
+
+**Keywords:** pharmacovigilance · KPI · performance indicators · PSMF · GVP Module I · quality system · compliance · inspection readiness
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). Pharmacovigilance KPIs: A catalogue of 40 performance indicators for the pharmacovigilance system, with formulas, data sources, proposed targets and the escalation logic that EU inspectors expect to see in the PSMF (Schilling Vigilance White Paper No. 31, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25126823
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
 ## License
 
 All white papers in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may share and adapt them for any purpose, provided you give appropriate credit.
@@ -549,6 +669,12 @@ Website: [schilling-vigilance.com](https://schilling-vigilance.com) · ORCID: [0
 | 23 | [EudraVigilance-Monitoring durch Zulassungsinhaber](de/2026-12_wp23-eudravigilance-monitoring-mahs_de.pdf)<br><sub>Englisch: [Monitoring EudraVigilance as a Marketing Authorisation Holder](en/2026-12_wp23-eudravigilance-monitoring-mahs_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25118179.svg)](https://doi.org/10.5281/zenodo.25118179)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25118177.svg)](https://doi.org/10.5281/zenodo.25118177) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 24 | [Das Risiko in risikobasierten PV-Audits festlegen](de/2026-12_wp24-risk-based-pv-audit-risk-assessment_de.pdf)<br><sub>Englisch: [Setting the Risk in Risk-Based Pharmacovigilance Audits](en/2026-12_wp24-risk-based-pv-audit-risk-assessment_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25119962.svg)](https://doi.org/10.5281/zenodo.25119962)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25119957.svg)](https://doi.org/10.5281/zenodo.25119957) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 25 | [Archivierung von Pharmakovigilanz-Unterlagen](de/2026-12_wp25-archiving-pharmacovigilance-records_de.pdf)<br><sub>Englisch: [Archiving Pharmacovigilance Records](en/2026-12_wp25-archiving-pharmacovigilance-records_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25121956.svg)](https://doi.org/10.5281/zenodo.25121956)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25121954.svg)](https://doi.org/10.5281/zenodo.25121954) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 26 | [ICH E2D(R1) in der Praxis](de/2026-12_wp26-ich-e2d-r1-in-practice_de.pdf)<br><sub>Englisch: [ICH E2D(R1) in Practice](en/2026-12_wp26-ich-e2d-r1-in-practice_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126799.svg)](https://doi.org/10.5281/zenodo.25126799)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126797.svg)](https://doi.org/10.5281/zenodo.25126797) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 27 | [ICSR-Meldefristen in der EU, im Vereinigten Königreich, in den USA und in der Schweiz](de/2026-12_wp27-icsr-reporting-deadlines_de.pdf)<br><sub>Englisch: [ICSR Reporting Deadlines in the EU, UK, US and Switzerland](en/2026-12_wp27-icsr-reporting-deadlines_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126805.svg)](https://doi.org/10.5281/zenodo.25126805)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126803.svg)](https://doi.org/10.5281/zenodo.25126803) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 28 | [ICH M14 in der Praxis: Sicherheitsstudien mit Real-World-Daten](de/2026-12_wp28-ich-m14-real-world-data_de.pdf)<br><sub>Englisch: [ICH M14 in Practice: Safety Studies with Real-World Data](en/2026-12_wp28-ich-m14-real-world-data_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126809.svg)](https://doi.org/10.5281/zenodo.25126809)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126807.svg)](https://doi.org/10.5281/zenodo.25126807) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 29 | [Schwangerschaft und Stillzeit in der Pharmakovigilanz](de/2026-12_wp29-pregnancy-breastfeeding-gvp-p-iii_de.pdf)<br><sub>Englisch: [Pregnancy and Breastfeeding in Pharmacovigilance](en/2026-12_wp29-pregnancy-breastfeeding-gvp-p-iii_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126813.svg)](https://doi.org/10.5281/zenodo.25126813)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126811.svg)](https://doi.org/10.5281/zenodo.25126811) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 30 | [Rote-Hand-Brief und DHPC](de/2026-12_wp30-dhpc-rote-hand-brief_de.pdf)<br><sub>Englisch: [DHPC and Rote-Hand-Brief](en/2026-12_wp30-dhpc-rote-hand-brief_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126821.svg)](https://doi.org/10.5281/zenodo.25126821)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126815.svg)](https://doi.org/10.5281/zenodo.25126815) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 31 | [Kennzahlen in der Pharmakovigilanz](de/2026-12_wp31-pharmacovigilance-kpis_de.pdf)<br><sub>Englisch: [Pharmacovigilance KPIs](en/2026-12_wp31-pharmacovigilance-kpis_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126825.svg)](https://doi.org/10.5281/zenodo.25126825)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126823.svg)](https://doi.org/10.5281/zenodo.25126823) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 
 ## Kurzfassungen und Zitierhinweise (deutsche Fassungen)
 
@@ -1005,6 +1131,120 @@ Art. 12 der Durchführungsverordnung (EU) Nr. 520/2012 verlangt von Zulassungsin
 
 ```text
 Schilling, R. J. (2026). Archivierung von Pharmakovigilanz-Unterlagen: Eine Praxisanleitung in sieben Schritten: was wie lange aufbewahrt wird, wie man es vorbereitet, lagert und wiederfindet und wie man es DSGVO-konform vernichtet (Schilling Vigilance White Paper Nr. 25, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25121956
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp26-de"></a>
+
+### 26. ICH E2D(R1) in der Praxis
+
+*Spontan oder solicited, Patientenunterstützungsprogramme, Social Media, Literatur und Day Zero: was die revidierte ICSR-Leitlinie für Zulassungsinhaber in der EU ändert, anwendbar seit 18. September 2026*
+
+Schilling Vigilance White Paper Nr. 26, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp26-ich-e2d-r1-in-practice_de.pdf`](de/2026-12_wp26-ich-e2d-r1-in-practice_de.pdf) · Englische Originalfassung: [ICH E2D(R1) in Practice](#wp26-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126799.svg)](https://doi.org/10.5281/zenodo.25126799)
+
+Zwanzig Jahre lang entschied die ICH-E2D-Leitlinie von 2003, wie ein Unternehmen eine Meldung nach der Zulassung einordnet: spontan oder solicited, gültig oder nicht, und wann die Uhr läuft. Patientenprogramme, Social Listening, Apps und Studien mit Gesundheitsdaten kamen später. ICH E2D(R1) schließt diese Lücke; in der EU gilt sie seit 18. März 2026 und nach sechs Monaten Übergang seit 18. September 2026 vollständig. Das Whitepaper erklärt die fünf Änderungen, die im Alltag zählen: das organisierte Datenerhebungssystem (ODCS) als Prüfstein für solicited Reports, mit schriftlicher Dokumentation für ODCS ohne Protokoll; Patientenunterstützungsprogramme, definiert durch wechselseitige Kommunikation; digitale Plattformen in oder außerhalb der Verantwortung des ZI; die Trennung von Primärerhebung und Sekundärnutzung in nichtinterventionellen Studien; und klarere Regeln zur Literatur. Dazu kommen ein Entscheidungsbaum, eine ODCS-Vorlage, eine PSP-Einstufung, Day-Zero-Regeln je Quelle, ein Selbstcheck und ein 60-Tage-Plan.
+
+**Schlagwörter:** Pharmakovigilanz · ICH E2D(R1) · ICSR · Solicited Reports · Patientenunterstützungsprogramme · digitale Medien · GVP-Modul VI · Day Zero
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). ICH E2D(R1) in der Praxis: Spontan oder solicited, Patientenunterstützungsprogramme, Social Media, Literatur und Day Zero: was die revidierte ICSR-Leitlinie für Zulassungsinhaber in der EU ändert, anwendbar seit 18. September 2026 (Schilling Vigilance White Paper Nr. 26, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25126799
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp27-de"></a>
+
+### 27. ICSR-Meldefristen in der EU, im Vereinigten Königreich, in den USA und in der Schweiz
+
+*Ein Vergleich für zugelassene Arzneimittel und SUSARs aus klinischen Prüfungen: was zu melden ist, an wen, in wie vielen Tagen und wann Day Zero beginnt*
+
+Schilling Vigilance White Paper Nr. 27, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp27-icsr-reporting-deadlines_de.pdf`](de/2026-12_wp27-icsr-reporting-deadlines_de.pdf) · Englische Originalfassung: [ICSR Reporting Deadlines in the EU, UK, US and Switzerland](#wp27-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126805.svg)](https://doi.org/10.5281/zenodo.25126805)
+
+Fünfzehn Tage kennt jedes PV-Team, und gerade diese Frist erzeugt die meisten Compliance-Lücken, weil vier Behörden sie für Verschiedenes nutzen. Die EU zählt 15 Tage für jeden schwerwiegenden Fall weltweit und 90 Tage für nicht schwerwiegende Fälle aus dem EWR. Die USA zählen 15 Tage nur für schwerwiegende und unerwartete Fälle; der Rest geht in vierteljährliche oder jährliche periodische Berichte. Das Vereinigte Königreich folgt für UK-Fälle dem EU-Muster und ergänzt schwerwiegende Nicht-UK-Fälle, seit dem Windsor-Rahmen für viele Produkte mit der EMA als zweitem Empfänger. Die Schweiz zählt 15 Tage für schwerwiegende Schweizer Fälle und 60 Tage für nicht schwerwiegende, noch nicht bekannte Schweizer Fälle; Auslandsfälle gehen als Sicherheitssignale ein. SUSARs aus klinischen Prüfungen folgen überall 7 und 15 Tagen. Das Whitepaper bietet eine Gesamttabelle, je einen Abschnitt pro Rechtsraum, die SUSAR-Tabelle, Day-Zero-Regeln, ein internes 15-Tage-Budget, Partnerfristen und die acht häufigsten Ursachen verspäteter Meldungen.
+
+**Schlagwörter:** Pharmakovigilanz · ICSR · Meldefristen · SUSAR · EU · Vereinigtes Königreich · USA · Schweiz
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). ICSR-Meldefristen in der EU, im Vereinigten Königreich, in den USA und in der Schweiz: Ein Vergleich für zugelassene Arzneimittel und SUSARs aus klinischen Prüfungen: was zu melden ist, an wen, in wie vielen Tagen und wann Day Zero beginnt (Schilling Vigilance White Paper Nr. 27, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25126805
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp28-de"></a>
+
+### 28. ICH M14 in der Praxis: Sicherheitsstudien mit Real-World-Daten
+
+*Von der Forschungsfrage über geeignete Daten, Design und Bias-Kontrolle bis zur Berichterstattung: was die erste harmonisierte Leitlinie zu nichtinterventionellen Sicherheitsstudien erwartet, in der EU in Kraft seit 18. März 2026*
+
+Schilling Vigilance White Paper Nr. 28, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp28-ich-m14-real-world-data_de.pdf`](de/2026-12_wp28-ich-m14-real-world-data_de.pdf) · Englische Originalfassung: [ICH M14 in Practice: Safety Studies with Real-World Data](#wp28-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126809.svg)](https://doi.org/10.5281/zenodo.25126809)
+
+Braucht ein Sicherheitsbedenken mehr als Spontanmeldungen, lautet die Antwort oft: eine Studie mit Patientenakten, Abrechnungsdaten oder Registern. Bis 2026 hatte jede Region eigene Vorgaben, und Protokolle für eine Behörde wurden von der nächsten infrage gestellt. ICH M14 ist die erste harmonisierte Leitlinie für solche Studien und gilt in der EU seit 18. März 2026. Sie schreibt kein Design vor, sondern eine Denkweise: Die Studie beantwortet die Forschungsfrage, sie passt sich nicht einer Datenquelle an. Darum herum stehen ein Rahmen aus zehn Schritten, eine strukturierte Forschungsfrage etwa nach PICOTS, eine Machbarkeitsprüfung in mindestens zwei Phasen, die prüft, ob die Daten geeignet sind, ausdrückliche Designentscheidungen, ein schriftlicher Plan gegen Bias und Confounding, die Validierung zentraler Variablen und eine prüfbare Dokumentation. Das Whitepaper übersetzt M14 für PV-Teams: was ein PASS-Protokoll zeigen muss, was man eine CRO fragt, welche Ereignisse ICSRs werden und was der PRAC fragt, mit Protokoll-Checkliste und Selbstcheck.
+
+**Schlagwörter:** Pharmakovigilanz · ICH M14 · Real-World-Daten · PASS · Pharmakoepidemiologie · nichtinterventionelle Studien · Bias · GVP-Modul VIII
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). ICH M14 in der Praxis: Sicherheitsstudien mit Real-World-Daten: Von der Forschungsfrage über geeignete Daten, Design und Bias-Kontrolle bis zur Berichterstattung: was die erste harmonisierte Leitlinie zu nichtinterventionellen Sicherheitsstudien erwartet, in der EU in Kraft seit 18. März 2026 (Schilling Vigilance White Paper Nr. 28, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25126809
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp29-de"></a>
+
+### 29. Schwangerschaft und Stillzeit in der Pharmakovigilanz
+
+*GVP P.III in der Praxis (in Kraft seit 9. Februar 2026) und Modul XVI Addendum I zu embryofetalen Risiken: Fallbearbeitung, ICSR-Regeln, Nachverfolgung, PSUR-Tabellen, Signale, Studien und Schwangerschaftsverhütungsprogramme*
+
+Schilling Vigilance White Paper Nr. 29, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp29-pregnancy-breastfeeding-gvp-p-iii_de.pdf`](de/2026-12_wp29-pregnancy-breastfeeding-gvp-p-iii_de.pdf) · Englische Originalfassung: [Pregnancy and Breastfeeding in Pharmacovigilance](#wp29-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126813.svg)](https://doi.org/10.5281/zenodo.25126813)
+
+Schwangerschaftsfälle kommen oft ohne Nebenwirkung, betreffen mitunter zwei oder mehr Patienten und brauchen bis zur Klärung ein Jahr. Seit 9. Februar 2026 stehen die EU-Regeln dafür in einem Kapitel, GVP P.III, und seit 29. August 2025 beschreibt Modul XVI Addendum I die Risikominimierung bei embryofetalen Risiken bis hin zum Schwangerschaftsverhütungsprogramm. P.III legt die Begriffe fest, bestätigt, dass jede angeborene Fehlbildung schwerwiegend ist und eine Exposition mit normalem Ausgang kein ICSR ist, außer Zulassung oder RMP verlangen es, und regelt die Kodierung für Schwangerschaft und Stillzeit. Es empfiehlt Nachverfolgung bei der Geburt, nach drei Monaten und in besonderen Fällen nach zwölf Monaten, einen Standardfragebogen, eine feste PSUR-Tabelle und den Schwangerschafts-Algorithmus in EudraVigilance für die Signalerkennung. Das Whitepaper macht daraus Arbeitsregeln mit drei Abbildungen, fünfzehn Tabellen, einer Rollenverteilung und einem Selbstcheck.
+
+**Schlagwörter:** Pharmakovigilanz · Schwangerschaft · Stillzeit · GVP P.III · Schwangerschaftsverhütungsprogramm · embryofetales Risiko · ICSR · PSUR
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). Schwangerschaft und Stillzeit in der Pharmakovigilanz: GVP P.III in der Praxis (in Kraft seit 9. Februar 2026) und Modul XVI Addendum I zu embryofetalen Risiken: Fallbearbeitung, ICSR-Regeln, Nachverfolgung, PSUR-Tabellen, Signale, Studien und Schwangerschaftsverhütungsprogramme (Schilling Vigilance White Paper Nr. 29, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25126813
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp30-de"></a>
+
+### 30. Rote-Hand-Brief und DHPC
+
+*Direkte Information der Fachkreise nach GVP-Modul XV: wann ein Brief nötig ist, wer ihn abstimmt, wie er übersetzt, versandt und bewertet wird, und wo Rote-Hand-Brief, Informationsbrief und Blaue Hand ihren Platz haben*
+
+Schilling Vigilance White Paper Nr. 30, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp30-dhpc-rote-hand-brief_de.pdf`](de/2026-12_wp30-dhpc-rote-hand-brief_de.pdf) · Englische Originalfassung: [DHPC and Rote-Hand-Brief](#wp30-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126821.svg)](https://doi.org/10.5281/zenodo.25126821)
+
+Der Rote-Hand-Brief, international DHPC, ist das Sicherheitswerkzeug, das die einzelne Ärztin oder den einzelnen Apotheker direkt erreicht. GVP-Modul XV setzt die Regeln. Ein DHPC soll versandt werden, wenn sofortiges Handeln nötig ist, etwa bei Ruhen der Zulassung, neuer Kontraindikation, Dosisänderung oder einem Lieferproblem, das der Versorgung schadet, und er soll erwogen werden bei neuen wichtigen Warnhinweisen, neuen oder veränderten Risiken, geringerer Wirksamkeit oder Risiken in laufender Bewertung. Inhalt und Kommunikationsplan werden vor dem Versand mit EMA, Referenzmitgliedstaat oder nationalen Behörden abgestimmt. Der ZI lässt mindestens zwei Arbeitstage für Kommentare, lässt Übersetzungen in vier bis fünf Arbeitstagen prüfen, versendet zum vereinbarten Termin und meldet die Zahl der Empfänger. Das Whitepaper behandelt Verfahren, Vorlagen aus Annex II, gemeinsame Briefe mehrerer ZI, Rote-Hand-Brief, Informationsbrief und Blaue Hand, Kennzahlen, typische Fehler und einen Selbstcheck.
+
+**Schlagwörter:** Pharmakovigilanz · DHPC · Rote-Hand-Brief · Sicherheitskommunikation · GVP-Modul XV · Risikominimierung · BfArM · PEI
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). Rote-Hand-Brief und DHPC: Direkte Information der Fachkreise nach GVP-Modul XV: wann ein Brief nötig ist, wer ihn abstimmt, wie er übersetzt, versandt und bewertet wird, und wo Rote-Hand-Brief, Informationsbrief und Blaue Hand ihren Platz haben (Schilling Vigilance White Paper Nr. 30, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25126821
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp31-de"></a>
+
+### 31. Kennzahlen in der Pharmakovigilanz
+
+*Ein Katalog von 40 Leistungsindikatoren für das Pharmakovigilanz-System, mit Formeln, Datenquellen, vorgeschlagenen Zielwerten und der Eskalationslogik, die EU-Inspektoren im PSMF sehen wollen*
+
+Schilling Vigilance White Paper Nr. 31, Version 1.0 · 12. Dezember 2026 · PDF: [`de/2026-12_wp31-pharmacovigilance-kpis_de.pdf`](de/2026-12_wp31-pharmacovigilance-kpis_de.pdf) · Englische Originalfassung: [Pharmacovigilance KPIs](#wp31-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126825.svg)](https://doi.org/10.5281/zenodo.25126825)
+
+Jedes PSMF muss Leistungsindikatoren und ihre Ergebnisse auflisten, doch Inspektoren finden oft Kennzahlen, die Aktivität messen, Prozentwerte ohne Nenner und rote Zahlen ohne Korrekturmaßnahme. Nach der DVO 520/2012 können Indikatoren die PV-Leistung laufend überwachen, und ihre Liste und tatsächlichen Ergebnisse gehören in den PSMF-Anhang, mit beschriebenen und begründeten Zielwerten. Mindestens zeigt das PSMF die Fristtreue der 15- und 90-Tage-ICSRs im vergangenen Jahr, die Qualität der Einreichungen, die PSUR-Fristtreue, die Nachverfolgung sicherheitsbezogener Änderungen und die Einhaltung der RMP-Verpflichtungen. Das Whitepaper liefert einen Arbeitskatalog mit 40 Kennzahlen in fünf Prozessgruppen, jeweils mit Formel, Datenquelle und vorgeschlagenem Ziel, einen Kennzahlen-Steckbrief mit zehn Feldern, eine Eskalationslogik, den PSMF-Inhalt, die acht häufigsten Fehler und einen Selbstcheck.
+
+**Schlagwörter:** Pharmakovigilanz · Kennzahlen · Leistungsindikatoren · PSMF · GVP-Modul I · Qualitätssystem · Compliance · Inspektionsbereitschaft
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). Kennzahlen in der Pharmakovigilanz: Ein Katalog von 40 Leistungsindikatoren für das Pharmakovigilanz-System, mit Formeln, Datenquellen, vorgeschlagenen Zielwerten und der Eskalationslogik, die EU-Inspektoren im PSMF sehen wollen (Schilling Vigilance White Paper Nr. 31, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25126825
 ORCID: https://orcid.org/0009-0007-7827-3286
 ```
 
