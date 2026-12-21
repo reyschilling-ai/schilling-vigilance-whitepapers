@@ -1826,5 +1826,79 @@
         "Signal disproportionaler Meldungen"
       ]
     }
+  },
+  {
+    "no": 52,
+    "slug": "wp52-pv-otc-borderline-products",
+    "version": "Version 1.0",
+    "en": {
+      "date": "2026-12-21",
+      "title": "Pharmacovigilance for OTC and Borderline Products",
+      "subtitle": "Medicine, food supplement, medical device or cosmetic: which safety rules apply, who reports what, and where consumer health companies get caught",
+      "abstract": "An OTC medicine carries the same pharmacovigilance obligations as a prescription medicine under Title IX of Directive 2001/83/EC; only the sources of reports change. The harder problems sit at the border, where one company sells medicines, food supplements, medical devices and cosmetics side by side. This paper explains how classification decides which safety system applies, compares the duties of the four regimes (ICSRs to EudraVigilance under GVP Module VI, serious incident reports under Regulation (EU) 2017/745, serious undesirable effects under Regulation (EC) No 1223/2009, withdrawal and notification of unsafe food under Regulation (EC) No 178/2002), covers drug-device combinations under Article 117 MDR, proposes a routing for a shared consumer hotline, and lists the weaknesses audits and inspections find in mixed portfolios, with a self-check.",
+      "keywords": [
+        "pharmacovigilance",
+        "OTC medicines",
+        "borderline products",
+        "medical devices",
+        "cosmetovigilance",
+        "food supplements",
+        "drug-device combination",
+        "consumer health"
+      ]
+    },
+    "de": {
+      "date": "2026-12-21",
+      "title": "Pharmakovigilanz für OTC- und Grenzprodukte",
+      "subtitle": "Arzneimittel, Nahrungsergänzungsmittel, Medizinprodukt oder Kosmetikum: welche Sicherheitsregeln gelten, wer was meldet und woran Consumer-Health-Unternehmen scheitern",
+      "abstract": "Ein OTC-Arzneimittel hat nach Titel IX der Richtlinie 2001/83/EG dieselben Pharmakovigilanzpflichten wie ein verschreibungspflichtiges; anders sind nur die Quellen der Meldungen. Schwieriger wird es an den Grenzen, wo ein Unternehmen Arzneimittel, Nahrungsergänzungsmittel, Medizinprodukte und Kosmetika nebeneinander verkauft. Das Whitepaper erklärt, wie die Einstufung bestimmt, welches Sicherheitssystem gilt, vergleicht die Pflichten der vier Regelwerke (ICSRs an EudraVigilance nach GVP-Modul VI, Meldungen schwerwiegender Vorkommnisse nach Verordnung (EU) 2017/745, ernste unerwünschte Wirkungen nach Verordnung (EG) Nr. 1223/2009, Rücknahme und Information bei nicht sicheren Lebensmitteln nach Verordnung (EG) Nr. 178/2002), behandelt Kombinationen aus Arzneimittel und Medizinprodukt nach Artikel 117 MDR, schlägt ein Routing für eine gemeinsame Verbraucherhotline vor und nennt die Schwächen, die Audits und Inspektionen in gemischten Portfolios finden, mit einem Selbstcheck.",
+      "keywords": [
+        "Pharmakovigilanz",
+        "OTC-Arzneimittel",
+        "Grenzprodukte",
+        "Medizinprodukte",
+        "Kosmetovigilanz",
+        "Nahrungsergänzungsmittel",
+        "Kombinationsprodukt",
+        "Consumer Health"
+      ]
+    }
+  },
+  {
+    "no": 53,
+    "slug": "wp53-pv-business-continuity",
+    "version": "Version 1.0",
+    "en": {
+      "date": "2026-12-21",
+      "title": "Business Continuity in Pharmacovigilance",
+      "subtitle": "What happens when the safety database, a service provider or the QPPV fails: critical processes, minimum service, fall-back procedures and how to test them",
+      "abstract": "Reporting deadlines continue when systems fail. GVP Module I asks marketing authorisation holders to identify critical pharmacovigilance processes and to keep risk-based business continuity plans with back-up systems for the urgent exchange of information. This paper lists the critical processes and how long each can stop, describes six scenarios (safety database outage, EudraVigilance gateway failure, cyberattack, QPPV and deputy unavailable, service provider exit or insolvency, loss of a site) with the first 24 hours and the way back, sets out the exit clauses a PV service contract needs under Implementing Regulation (EU) 2025/1466, places the plan in the quality system next to NIS2 (Directive (EU) 2022/2555), and proposes a yearly test programme, with typical weaknesses and a self-check.",
+      "keywords": [
+        "pharmacovigilance",
+        "business continuity",
+        "GVP Module I",
+        "safety database",
+        "EudraVigilance",
+        "QPPV",
+        "service providers",
+        "PSMF"
+      ]
+    },
+    "de": {
+      "date": "2026-12-21",
+      "title": "Business Continuity in der Pharmakovigilanz",
+      "subtitle": "Was passiert, wenn Safety-Datenbank, Dienstleister oder QPPV ausfallen: kritische Prozesse, Mindestbetrieb, Notfallverfahren und wie man sie testet",
+      "abstract": "Meldefristen laufen weiter, wenn Systeme ausfallen. GVP-Modul I verlangt, dass Zulassungsinhaber kritische Pharmakovigilanzprozesse bestimmen und risikobasierte Business-Continuity-Pläne mit Ausweichsystemen für den dringenden Informationsaustausch vorhalten. Das Whitepaper nennt die kritischen Prozesse und wie lange jeder stillstehen darf, beschreibt sechs Szenarien (Ausfall der Safety-Datenbank, Störung des EudraVigilance-Gateways, Cyberangriff, QPPV und Stellvertretung nicht erreichbar, Ausstieg oder Insolvenz des Dienstleisters, Verlust eines Standorts) mit den ersten 24 Stunden und dem Weg zurück, beschreibt die Ausstiegsklauseln eines PV-Dienstleistungsvertrags nach Durchführungsverordnung (EU) 2025/1466, ordnet den Plan neben NIS2 (Richtlinie (EU) 2022/2555) ins Qualitätssystem ein und schlägt ein jährliches Testprogramm vor, mit typischen Schwächen und einem Selbstcheck.",
+      "keywords": [
+        "Pharmakovigilanz",
+        "Business Continuity",
+        "GVP-Modul I",
+        "Safety-Datenbank",
+        "EudraVigilance",
+        "QPPV",
+        "Dienstleister",
+        "PSMF"
+      ]
+    }
   }
 ]

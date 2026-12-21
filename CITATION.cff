@@ -326,3 +326,15 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25138384"
     description: "White Paper No. 51 (DE): PRR und ROR in der Signaldetektion"
+  - type: doi
+    value: "10.5281/zenodo.PENDING_ID_2026-12_wp52-pv-otc-borderline-products_en"
+    description: "White Paper No. 52 (EN): Pharmacovigilance for OTC and Borderline Products"
+  - type: doi
+    value: "10.5281/zenodo.PENDING_ID_2026-12_wp52-pv-otc-borderline-products_de"
+    description: "White Paper No. 52 (DE): Pharmakovigilanz für OTC- und Grenzprodukte"
+  - type: doi
+    value: "10.5281/zenodo.PENDING_ID_2026-12_wp53-pv-business-continuity_en"
+    description: "White Paper No. 53 (EN): Business Continuity in Pharmacovigilance"
+  - type: doi
+    value: "10.5281/zenodo.PENDING_ID_2026-12_wp53-pv-business-continuity_de"
+    description: "White Paper No. 53 (DE): Business Continuity in der Pharmakovigilanz"
