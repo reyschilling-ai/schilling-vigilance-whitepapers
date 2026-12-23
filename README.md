@@ -66,6 +66,8 @@ Website: [schilling-vigilance.com](https://schilling-vigilance.com) · ORCID: [0
 | 49 | [Additional Monitoring and the Black Triangle](en/2026-12_wp49-additional-monitoring_en.pdf)<br><sub>German: [Zusätzliche Überwachung und das schwarze Dreieck](de/2026-12_wp49-additional-monitoring_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135830.svg)](https://doi.org/10.5281/zenodo.25135830)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135832.svg)](https://doi.org/10.5281/zenodo.25135832) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 50 | [Pharmacovigilance Training](en/2026-12_wp50-pv-training_en.pdf)<br><sub>German: [Pharmakovigilanz-Schulungen](de/2026-12_wp50-pv-training_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135834.svg)](https://doi.org/10.5281/zenodo.25135834)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135838.svg)](https://doi.org/10.5281/zenodo.25135838) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 51 | [PRR and ROR in Signal Detection](en/2026-12_wp51-prr-ror-signal-detection_en.pdf)<br><sub>German: [PRR und ROR in der Signaldetektion](de/2026-12_wp51-prr-ror-signal-detection_de.pdf)</sub> | EN / DE | 2026-12-12 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25138381.svg)](https://doi.org/10.5281/zenodo.25138381)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25138384.svg)](https://doi.org/10.5281/zenodo.25138384) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 52 | [Pharmacovigilance for OTC and Borderline Products](en/2026-12_wp52-pv-otc-borderline-products_en.pdf)<br><sub>German: [Pharmakovigilanz für OTC- und Grenzprodukte](de/2026-12_wp52-pv-otc-borderline-products_de.pdf)</sub> | EN / DE | 2026-12-21 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505914.svg)](https://doi.org/10.5281/zenodo.25505914)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505920.svg)](https://doi.org/10.5281/zenodo.25505920) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 53 | [Business Continuity in Pharmacovigilance](en/2026-12_wp53-pv-business-continuity_en.pdf)<br><sub>German: [Business Continuity in der Pharmakovigilanz](de/2026-12_wp53-pv-business-continuity_de.pdf)</sub> | EN / DE | 2026-12-21 | EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505924.svg)](https://doi.org/10.5281/zenodo.25505924)<br>DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505928.svg)](https://doi.org/10.5281/zenodo.25505928) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 
 ## Abstracts and citations (English editions)
 
@@ -1019,6 +1021,44 @@ Schilling, R. J. (2026). PRR and ROR in Signal Detection: How EudraVigilance fla
 ORCID: https://orcid.org/0009-0007-7827-3286
 ```
 
+<a id="wp52-en"></a>
+
+### 52. Pharmacovigilance for OTC and Borderline Products
+
+*Medicine, food supplement, medical device or cosmetic: which safety rules apply, who reports what, and where consumer health companies get caught*
+
+Schilling Vigilance White Paper No. 52, Version 1.0 · 21 December 2026 · PDF: [`en/2026-12_wp52-pv-otc-borderline-products_en.pdf`](en/2026-12_wp52-pv-otc-borderline-products_en.pdf) · German edition: [Pharmakovigilanz für OTC- und Grenzprodukte](#wp52-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505914.svg)](https://doi.org/10.5281/zenodo.25505914)
+
+An OTC medicine carries the same pharmacovigilance obligations as a prescription medicine under Title IX of Directive 2001/83/EC; only the sources of reports change. The harder problems sit at the border, where one company sells medicines, food supplements, medical devices and cosmetics side by side. This paper explains how classification decides which safety system applies, compares the duties of the four regimes (ICSRs to EudraVigilance under GVP Module VI, serious incident reports under Regulation (EU) 2017/745, serious undesirable effects under Regulation (EC) No 1223/2009, withdrawal and notification of unsafe food under Regulation (EC) No 178/2002), covers drug-device combinations under Article 117 MDR, proposes a routing for a shared consumer hotline, and lists the weaknesses audits and inspections find in mixed portfolios, with a self-check.
+
+**Keywords:** pharmacovigilance · OTC medicines · borderline products · medical devices · cosmetovigilance · food supplements · drug-device combination · consumer health
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). Pharmacovigilance for OTC and Borderline Products: Medicine, food supplement, medical device or cosmetic: which safety rules apply, who reports what, and where consumer health companies get caught (Schilling Vigilance White Paper No. 52, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25505914
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp53-en"></a>
+
+### 53. Business Continuity in Pharmacovigilance
+
+*What happens when the safety database, a service provider or the QPPV fails: critical processes, minimum service, fall-back procedures and how to test them*
+
+Schilling Vigilance White Paper No. 53, Version 1.0 · 21 December 2026 · PDF: [`en/2026-12_wp53-pv-business-continuity_en.pdf`](en/2026-12_wp53-pv-business-continuity_en.pdf) · German edition: [Business Continuity in der Pharmakovigilanz](#wp53-de) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505924.svg)](https://doi.org/10.5281/zenodo.25505924)
+
+Reporting deadlines continue when systems fail. GVP Module I asks marketing authorisation holders to identify critical pharmacovigilance processes and to keep risk-based business continuity plans with back-up systems for the urgent exchange of information. This paper lists the critical processes and how long each can stop, describes six scenarios (safety database outage, EudraVigilance gateway failure, cyberattack, QPPV and deputy unavailable, service provider exit or insolvency, loss of a site) with the first 24 hours and the way back, sets out the exit clauses a PV service contract needs under Implementing Regulation (EU) 2025/1466, places the plan in the quality system next to NIS2 (Directive (EU) 2022/2555), and proposes a yearly test programme, with typical weaknesses and a self-check.
+
+**Keywords:** pharmacovigilance · business continuity · GVP Module I · safety database · EudraVigilance · QPPV · service providers · PSMF
+
+**How to cite (APA 7):**
+
+```text
+Schilling, R. J. (2026). Business Continuity in Pharmacovigilance: What happens when the safety database, a service provider or the QPPV fails: critical processes, minimum service, fall-back procedures and how to test them (Schilling Vigilance White Paper No. 53, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25505924
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
 ## License
 
 All white papers in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may share and adapt them for any purpose, provided you give appropriate credit.
@@ -1095,6 +1135,8 @@ Website: [schilling-vigilance.com](https://schilling-vigilance.com) · ORCID: [0
 | 49 | [Zusätzliche Überwachung und das schwarze Dreieck](de/2026-12_wp49-additional-monitoring_de.pdf)<br><sub>Englisch: [Additional Monitoring and the Black Triangle](en/2026-12_wp49-additional-monitoring_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135832.svg)](https://doi.org/10.5281/zenodo.25135832)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135830.svg)](https://doi.org/10.5281/zenodo.25135830) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 50 | [Pharmakovigilanz-Schulungen](de/2026-12_wp50-pv-training_de.pdf)<br><sub>Englisch: [Pharmacovigilance Training](en/2026-12_wp50-pv-training_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135838.svg)](https://doi.org/10.5281/zenodo.25135838)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25135834.svg)](https://doi.org/10.5281/zenodo.25135834) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 | 51 | [PRR und ROR in der Signaldetektion](de/2026-12_wp51-prr-ror-signal-detection_de.pdf)<br><sub>Englisch: [PRR and ROR in Signal Detection](en/2026-12_wp51-prr-ror-signal-detection_en.pdf)</sub> | EN / DE | 2026-12-12 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25138384.svg)](https://doi.org/10.5281/zenodo.25138384)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25138381.svg)](https://doi.org/10.5281/zenodo.25138381) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 52 | [Pharmakovigilanz für OTC- und Grenzprodukte](de/2026-12_wp52-pv-otc-borderline-products_de.pdf)<br><sub>Englisch: [Pharmacovigilance for OTC and Borderline Products](en/2026-12_wp52-pv-otc-borderline-products_en.pdf)</sub> | EN / DE | 2026-12-21 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505920.svg)](https://doi.org/10.5281/zenodo.25505920)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505914.svg)](https://doi.org/10.5281/zenodo.25505914) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
+| 53 | [Business Continuity in der Pharmakovigilanz](de/2026-12_wp53-pv-business-continuity_de.pdf)<br><sub>Englisch: [Business Continuity in Pharmacovigilance](en/2026-12_wp53-pv-business-continuity_en.pdf)</sub> | EN / DE | 2026-12-21 | DE: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505928.svg)](https://doi.org/10.5281/zenodo.25505928)<br>EN: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505924.svg)](https://doi.org/10.5281/zenodo.25505924) | [schilling-vigilance.com](https://schilling-vigilance.com/publications/white-papers) |
 
 ## Kurzfassungen und Zitierhinweise (deutsche Fassungen)
 
@@ -2045,6 +2087,44 @@ Ein Signal disproportionaler Meldungen (SDR) ist ein statistischer Befund, kein 
 
 ```text
 Schilling, R. J. (2026). PRR und ROR in der Signaldetektion: Wie EudraVigilance Signale disproportionaler Meldungen erkennt, von der EMA-Leitlinie 2008 bis zu den heutigen ROR-Regeln, mit Rechenbeispielen, Schwellenwerten und den Grenzen der Zahlen (Schilling Vigilance White Paper Nr. 51, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25138384
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp52-de"></a>
+
+### 52. Pharmakovigilanz für OTC- und Grenzprodukte
+
+*Arzneimittel, Nahrungsergänzungsmittel, Medizinprodukt oder Kosmetikum: welche Sicherheitsregeln gelten, wer was meldet und woran Consumer-Health-Unternehmen scheitern*
+
+Schilling Vigilance White Paper Nr. 52, Version 1.0 · 21. Dezember 2026 · PDF: [`de/2026-12_wp52-pv-otc-borderline-products_de.pdf`](de/2026-12_wp52-pv-otc-borderline-products_de.pdf) · Englische Originalfassung: [Pharmacovigilance for OTC and Borderline Products](#wp52-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505920.svg)](https://doi.org/10.5281/zenodo.25505920)
+
+Ein OTC-Arzneimittel hat nach Titel IX der Richtlinie 2001/83/EG dieselben Pharmakovigilanzpflichten wie ein verschreibungspflichtiges; anders sind nur die Quellen der Meldungen. Schwieriger wird es an den Grenzen, wo ein Unternehmen Arzneimittel, Nahrungsergänzungsmittel, Medizinprodukte und Kosmetika nebeneinander verkauft. Das Whitepaper erklärt, wie die Einstufung bestimmt, welches Sicherheitssystem gilt, vergleicht die Pflichten der vier Regelwerke (ICSRs an EudraVigilance nach GVP-Modul VI, Meldungen schwerwiegender Vorkommnisse nach Verordnung (EU) 2017/745, ernste unerwünschte Wirkungen nach Verordnung (EG) Nr. 1223/2009, Rücknahme und Information bei nicht sicheren Lebensmitteln nach Verordnung (EG) Nr. 178/2002), behandelt Kombinationen aus Arzneimittel und Medizinprodukt nach Artikel 117 MDR, schlägt ein Routing für eine gemeinsame Verbraucherhotline vor und nennt die Schwächen, die Audits und Inspektionen in gemischten Portfolios finden, mit einem Selbstcheck.
+
+**Schlagwörter:** Pharmakovigilanz · OTC-Arzneimittel · Grenzprodukte · Medizinprodukte · Kosmetovigilanz · Nahrungsergänzungsmittel · Kombinationsprodukt · Consumer Health
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). Pharmakovigilanz für OTC- und Grenzprodukte: Arzneimittel, Nahrungsergänzungsmittel, Medizinprodukt oder Kosmetikum: welche Sicherheitsregeln gelten, wer was meldet und woran Consumer-Health-Unternehmen scheitern (Schilling Vigilance White Paper Nr. 52, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25505920
+ORCID: https://orcid.org/0009-0007-7827-3286
+```
+
+<a id="wp53-de"></a>
+
+### 53. Business Continuity in der Pharmakovigilanz
+
+*Was passiert, wenn Safety-Datenbank, Dienstleister oder QPPV ausfallen: kritische Prozesse, Mindestbetrieb, Notfallverfahren und wie man sie testet*
+
+Schilling Vigilance White Paper Nr. 53, Version 1.0 · 21. Dezember 2026 · PDF: [`de/2026-12_wp53-pv-business-continuity_de.pdf`](de/2026-12_wp53-pv-business-continuity_de.pdf) · Englische Originalfassung: [Business Continuity in Pharmacovigilance](#wp53-en) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505928.svg)](https://doi.org/10.5281/zenodo.25505928)
+
+Meldefristen laufen weiter, wenn Systeme ausfallen. GVP-Modul I verlangt, dass Zulassungsinhaber kritische Pharmakovigilanzprozesse bestimmen und risikobasierte Business-Continuity-Pläne mit Ausweichsystemen für den dringenden Informationsaustausch vorhalten. Das Whitepaper nennt die kritischen Prozesse und wie lange jeder stillstehen darf, beschreibt sechs Szenarien (Ausfall der Safety-Datenbank, Störung des EudraVigilance-Gateways, Cyberangriff, QPPV und Stellvertretung nicht erreichbar, Ausstieg oder Insolvenz des Dienstleisters, Verlust eines Standorts) mit den ersten 24 Stunden und dem Weg zurück, beschreibt die Ausstiegsklauseln eines PV-Dienstleistungsvertrags nach Durchführungsverordnung (EU) 2025/1466, ordnet den Plan neben NIS2 (Richtlinie (EU) 2022/2555) ins Qualitätssystem ein und schlägt ein jährliches Testprogramm vor, mit typischen Schwächen und einem Selbstcheck.
+
+**Schlagwörter:** Pharmakovigilanz · Business Continuity · GVP-Modul I · Safety-Datenbank · EudraVigilance · QPPV · Dienstleister · PSMF
+
+**Zitiervorschlag (APA 7):**
+
+```text
+Schilling, R. J. (2026). Business Continuity in der Pharmakovigilanz: Was passiert, wenn Safety-Datenbank, Dienstleister oder QPPV ausfallen: kritische Prozesse, Mindestbetrieb, Notfallverfahren und wie man sie testet (Schilling Vigilance White Paper Nr. 53, Version 1.0). Schilling Vigilance. https://doi.org/10.5281/zenodo.25505928
 ORCID: https://orcid.org/0009-0007-7827-3286
 ```
 
